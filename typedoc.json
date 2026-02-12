@@ -1,0 +1,31 @@
+{
+  "$schema": "https://typedoc.org/schema.json",
+  "entryPoints": ["../../src"],
+  "entryPointStrategy": "expand",
+  "tsconfig": "../../tsconfig.json",
+  "plugin": ["typedoc-plugin-markdown", "typedoc-plugin-frontmatter", "typedoc-plugin-merge-modules", "./custom-frontmatter.mjs"],
+  "out": "./content/documentation",
+  "hideGenerator": true,
+  "mergeModulesMergeMode": "module",
+  "mergeModulesRenameDefaults": true,
+  "cleanOutputDir": true,
+  "githubPages": false,
+  "basePath": "../../src",
+  "skipErrorChecking": true,
+  "readme": "README.md",
+  "frontmatterGlobals": {
+    "layout": "docs"
+  },
+  "parametersFormat": "table",
+  "readmeFrontmatter": {
+    "title": "Overview"
+  },
+  "disableSources": false,
+  "sourceLinkTemplate": "https://github.com/n-for-all/amerta/blob/main/{path}#L{line}",
+  "gitRevision": "main",
+  "expandObjects": true,"exclude": [
+    "**/payload.config.ts",
+    "**/*.spec.ts",
+    "**/node_modules/**"
+  ],
+}
