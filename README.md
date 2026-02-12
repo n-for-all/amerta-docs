@@ -1,36 +1,76 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+<div align="center">
+  <a href="https://amerta.io" target="_blank">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://storage.googleapis.com/ajaxy/amerta/amerta-logo-dark.svg">
+      <img alt="Amerta Logo" src="https://storage.googleapis.com/ajaxy/amerta/amerta-logo.svg" width="280"/>
+    </picture>
+  </a>
 
-## Getting Started
+  <br />
+  <br />
 
-First, run the development server:
+  <a href="https://opensource.org/licenses/MIT">
+    <img src="https://img.shields.io/badge/License-MIT-green.svg" alt="License">
+  </a>
+  <a href="https://www.npmjs.com/package/amerta">
+    <img src="https://img.shields.io/npm/v/amerta.svg" alt="npm version">
+  </a>
+  <a href="https://github.com/n-for-all/amerta/stargazers">
+    <img src="https://img.shields.io/github/stars/n-for-all/amerta.svg" alt="GitHub stars">
+  </a>
+
+  <br />
+  <br />
+
+  <h1>Amerta</h1>
+  
+  <strong>
+    A production-ready E-commerce starter built with Next.js 16 (App Router) and Payload CMS 3+.
+  </strong>
+  
+  <br />
+  <br />
+
+  <p>
+    Amerta combines a high-performance Next.js storefront with a powerful, headless Payload CMS backend. 
+    It features a custom authentication system, isolated admin panel, and a modular architecture designed for scale.
+  </p>
+
+  <p>
+    <a href="https://amerta.io/docs"><strong>Explore the docs »</strong></a>
+    <br />
+    <a href="https://amerta.io/demo">View Demo</a>
+    ·
+    <a href="https://github.com/n-for-all/amerta/issues">Report Bug</a>
+    ·
+    <a href="https://github.com/n-for-all/amerta/discussions">Request Feature</a>
+  </p>
+</div>
+
+<br />
+
+<p align="center">
+  <img src="https://storage.googleapis.com/ajaxy/amerta/amerta-screenshot.jpg" alt="Amerta Screenshot" width="100%" style="border-radius: 8px; box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);" />
+</p>
+
+## ✨ Features
+
+- **Modern Stack:** Built on Next.js 16 (App Router) & Payload CMS 3.7+.
+- **Dual Authentication:** Isolated sessions for Admin and Customers (Storefront).
+- **Type-Safe:** Full TypeScript support with auto-generated types.
+- **Database Agnostic:** Configured for MongoDB (Mongoose) but supports Postgres.
+- **E-commerce Ready:**
+  - Customer Accounts & Auth
+  - Product Catalog Management
+  - Shopping Cart Logic
+  - Address Book Management
+- **Custom Admin UI:** White-labeled dashboard with custom onboarding flow.
+- **Email Integration:** Built-in templates for verification and password resets.
+
+## 🚀 Quick Start
+
+The fastest way to get started is using our CLI tool. This will scaffold the project and install all dependencies for you.
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npx create-amerta-app my-store
 ```
-
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
