@@ -23,6 +23,10 @@ This documentation covers our modular architecture, API endpoints, and the integ
     Browse the full guide on setup, configuration, and Payload CMS integration.
   </div>
   <div className="p-4 border rounded-lg hover:bg-fd-accent transition-colors">
+    ### [Building sites on Amerta](/guides/building-sites.md)
+    Create a client site, give it its own theme, override any page, and keep receiving updates.
+  </div>
+  <div className="p-4 border rounded-lg hover:bg-fd-accent transition-colors">
     ### [GitHub Repository](https://github.com/n-for-all/amerta)
     Access the source code, contribute, or report issues directly on GitHub.
   </div>
