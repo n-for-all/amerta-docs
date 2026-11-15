@@ -10,9 +10,9 @@ Amerta is a **skeleton**. You don't change Amerta to build a shop. Each client s
 
 ```
 Amerta (skeleton)              ← shared code, never edited per client
- ├── client-a (git project)    ← src/themes/client-a/
- ├── client-b (git project)    ← src/themes/client-b/
- └── kopiluwak (git project)   ← src/themes/kopiluwak/
+ ├── client-a (git project)    ← its own src/theme/
+ ├── client-b (git project)    ← its own src/theme/
+ └── kopiluwak (git project)   ← its own src/theme/
 ```
 
 ## 1. Create a site
@@ -28,31 +28,31 @@ git push -u origin main
 
 ## 2. Create the theme
 
-Create a folder for the site's theme:
+Every site keeps its theme in one folder with a fixed name:
 
 ```
-src/themes/my-shop/
+src/theme/
 ```
 
-Then point Amerta's theme alias at it in `tsconfig.json`. This is the only Amerta file a site edits:
+There is nothing to configure: no `tsconfig.json` or other Amerta file to edit. Amerta's `tsconfig.json` already contains
 
 ```json
 "@/amerta/theme/*": [
-  "./src/themes/my-shop/*",
+  "./src/theme/*",
   "./src/amerta/theme/*"
 ],
 ```
 
-Amerta now looks for every theme file in `src/themes/my-shop/` first and falls back to `src/amerta/theme/` when the site doesn't have its own version. An empty theme folder therefore gives you an unchanged Amerta site. You add only the files you want to change.
+so every theme file is looked up in `src/theme/` first, falling back to Amerta's own `src/amerta/theme/` when the site doesn't have its own version. A site with no `src/theme/` folder (or an empty one) is an unchanged Amerta site. You add only the files you want to change.
 
-Restart the dev server after editing `tsconfig.json`. Next.js reads the aliases at startup.
+Restart the dev server after creating `src/theme/` for the first time, so Next.js picks the folder up.
 
 ### Using the original from inside your override
 
 `@/amerta/parent-theme/*` always points at Amerta's own theme. Use it to wrap or extend an original instead of copying it whole:
 
 ```tsx
-// src/themes/my-shop/blocks/index.ts — keep every Amerta block and add your own
+// src/theme/blocks/index.ts — keep every Amerta block and add your own
 import AmertaBlocks from "@/amerta/parent-theme/blocks";
 import { MyHeroBlock } from "./my-hero/config";
 
@@ -61,16 +61,16 @@ export default [MyHeroBlock, ...AmertaBlocks];
 
 ## 3. What a theme can override
 
-To override something, copy the file from `src/amerta/theme/` to the **same path** under `src/themes/my-shop/`, then edit the copy.
+To override something, copy the file from `src/amerta/theme/` to the **same path** under `src/theme/`, then edit the copy.
 
 | What | Amerta file | Your override |
 |---|---|---|
-| **Any page or layout** | `src/amerta/theme/routes/…/page.tsx` | `src/themes/my-shop/routes/…/page.tsx` |
-| A component | `src/amerta/theme/components/ProductCard/index.tsx` | `src/themes/my-shop/components/ProductCard/index.tsx` |
-| The block list (admin) | `src/amerta/theme/blocks/index.ts` | `src/themes/my-shop/blocks/index.ts` |
-| The block renderer (site) | `src/amerta/theme/blocks/Blocks.tsx` | `src/themes/my-shop/blocks/Blocks.tsx` |
-| Site layout (header, footer, announcement bar) | `src/amerta/theme/layout.tsx` | `src/themes/my-shop/layout.tsx` |
-| Styles | `src/amerta/theme/css/app.scss` | `src/themes/my-shop/css/app.scss` |
+| **Any page or layout** | `src/amerta/theme/routes/…/page.tsx` | `src/theme/routes/…/page.tsx` |
+| A component | `src/amerta/theme/components/ProductCard/index.tsx` | `src/theme/components/ProductCard/index.tsx` |
+| The block list (admin) | `src/amerta/theme/blocks/index.ts` | `src/theme/blocks/index.ts` |
+| The block renderer (site) | `src/amerta/theme/blocks/Blocks.tsx` | `src/theme/blocks/Blocks.tsx` |
+| Site layout (header, footer, announcement bar) | `src/amerta/theme/layout.tsx` | `src/theme/layout.tsx` |
+| Styles | `src/amerta/theme/css/app.scss` | `src/theme/css/app.scss` |
 
 ### Pages
 
@@ -90,7 +90,7 @@ src/amerta/theme/routes/(ecommerce)/[locale]/(main)/products/page.tsx
 to
 
 ```
-src/themes/my-shop/routes/(ecommerce)/[locale]/(main)/products/page.tsx
+src/theme/routes/(ecommerce)/[locale]/(main)/products/page.tsx
 ```
 
 and edit it. The page's metadata (`generateMetadata`) and static params come from your copy too.
@@ -108,8 +108,8 @@ Payload's generator and CLI follow the same aliases, so overridden blocks also s
 Load Amerta's stylesheet, then add yours:
 
 ```scss
-// src/themes/my-shop/css/app.scss
-@import "../../../amerta/theme/css/app.scss";
+// src/theme/css/app.scss
+@import "../../amerta/theme/css/app.scss";
 @import "./my-shop.scss";
 ```
 
@@ -135,7 +135,7 @@ npm run system:upgrade
 
 `system:upgrade` fetches Amerta and **merges** it into the site, then installs, builds and starts the site. Your commits and your theme are kept.
 
-- **Files in `src/themes/my-shop/`** never conflict: Amerta doesn't have them.
+- **Files in `src/theme/`** never conflict: Amerta doesn't have them.
 - **Amerta files you didn't override** update normally.
 - **Files you overrode** keep your version. Amerta's improvements to that file **won't reach your copy** automatically. To see what changed in Amerta's original since the last upgrade:
 
@@ -143,12 +143,13 @@ npm run system:upgrade
   git diff ORIG_HEAD HEAD -- "src/amerta/theme/routes/(ecommerce)/[locale]/(main)/products/page.tsx"
   ```
 
-- **Amerta files you edited directly** (only `tsconfig.json`, if you follow this guide) are merged by git. If Amerta changed the same lines, git stops with a normal merge conflict. Resolve it, commit, then run `npm install && npm run build`.
+- **Amerta files you edited directly** are merged by git; if Amerta changed the same lines, git stops with a merge conflict. If you follow this guide there are none: a site never edits `tsconfig.json`, `src/app/` or `src/amerta/`.
 - **`src/payload-types.ts`** is generated. If it conflicts, take either version and run `npm run generate:types`.
 
 ## Rules that keep upgrades painless
 
-1. **Don't edit `src/amerta/` or `src/app/` in a site.** Override in the theme instead. If something can't be overridden, add the hook to Amerta itself, so every site gets it.
+1. **Don't edit `src/amerta/`, `src/app/` or `tsconfig.json` in a site.** Override in `src/theme/` instead. If something can't be overridden, add the hook to Amerta itself, so every site gets it.
 2. **Override the smallest thing you can.** Prefer one component over a whole page. You keep receiving Amerta's updates for everything you didn't copy.
 3. **Commit before upgrading.** Git won't merge over uncommitted changes to files Amerta also changed.
-4. **Uploaded files are per project.** Media and product images live in each site's `public/` folders, not in git. Copy them when moving a site to a new server.
+4. **Deploy the theme with the code.** The server runs a production build, so after uploading or pulling `src/theme/` run `npm run build` and restart the site.
+5. **Uploaded files are per project.** Media and product images live in each site's `public/` folders, not in git. Copy them when moving a site to a new server.
