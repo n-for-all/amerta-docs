@@ -11,7 +11,7 @@ layout: docs
 
 # Interface: PayloadLockedDocumentsSelect\<T\>
 
-Defined in: [payload-types.ts:5315](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5315)
+Defined in: [payload-types.ts:5264](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5264)
 
 This interface was referenced by `Config`'s JSON-Schema
 via the `definition` "payload-locked-documents_select".
@@ -28,7 +28,7 @@ via the `definition` "payload-locked-documents_select".
 
 > `optional` **createdAt**: `T`
 
-Defined in: [payload-types.ts:5320](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5320)
+Defined in: [payload-types.ts:5269](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5269)
 
 ***
 
@@ -36,7 +36,7 @@ Defined in: [payload-types.ts:5320](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **document**: `T`
 
-Defined in: [payload-types.ts:5316](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5316)
+Defined in: [payload-types.ts:5265](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5265)
 
 ***
 
@@ -44,7 +44,7 @@ Defined in: [payload-types.ts:5316](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **globalSlug**: `T`
 
-Defined in: [payload-types.ts:5317](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5317)
+Defined in: [payload-types.ts:5266](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5266)
 
 ***
 
@@ -52,7 +52,7 @@ Defined in: [payload-types.ts:5317](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **updatedAt**: `T`
 
-Defined in: [payload-types.ts:5319](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5319)
+Defined in: [payload-types.ts:5268](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5268)
 
 ***
 
@@ -60,4 +60,4 @@ Defined in: [payload-types.ts:5319](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **user**: `T`
 
-Defined in: [payload-types.ts:5318](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5318)
+Defined in: [payload-types.ts:5267](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5267)

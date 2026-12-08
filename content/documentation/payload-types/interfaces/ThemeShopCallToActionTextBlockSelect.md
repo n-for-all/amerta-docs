@@ -11,7 +11,7 @@ layout: docs
 
 # Interface: ThemeShopCallToActionTextBlockSelect\<T\>
 
-Defined in: [payload-types.ts:3940](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3940)
+Defined in: [payload-types.ts:3904](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3904)
 
 This interface was referenced by `Config`'s JSON-Schema
 via the `definition` "ThemeShopCallToActionTextBlock_select".
@@ -28,7 +28,7 @@ via the `definition` "ThemeShopCallToActionTextBlock_select".
 
 > `optional` **blockName**: `T`
 
-Defined in: [payload-types.ts:3960](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3960)
+Defined in: [payload-types.ts:3924](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3924)
 
 ***
 
@@ -36,7 +36,7 @@ Defined in: [payload-types.ts:3960](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **hideOnFrontend**: `T`
 
-Defined in: [payload-types.ts:3941](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3941)
+Defined in: [payload-types.ts:3905](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3905)
 
 ***
 
@@ -44,7 +44,7 @@ Defined in: [payload-types.ts:3941](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **id**: `T`
 
-Defined in: [payload-types.ts:3959](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3959)
+Defined in: [payload-types.ts:3923](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3923)
 
 ***
 
@@ -52,7 +52,7 @@ Defined in: [payload-types.ts:3959](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **links**: `T` \| \{ `id?`: `T`; `link?`: `T` \| \{ `appearance?`: `T`; `label?`: `T`; `newTab?`: `T`; `reference?`: `T`; `size?`: `T`; `type?`: `T`; `url?`: `T`; \}; \}
 
-Defined in: [payload-types.ts:3943](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3943)
+Defined in: [payload-types.ts:3907](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3907)
 
 ***
 
@@ -60,4 +60,4 @@ Defined in: [payload-types.ts:3943](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **richText**: `T`
 
-Defined in: [payload-types.ts:3942](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3942)
+Defined in: [payload-types.ts:3906](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3906)

@@ -11,7 +11,7 @@ layout: docs
 
 # Interface: EmailTemplate
 
-Defined in: [payload-types.ts:3197](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3197)
+Defined in: [payload-types.ts:3201](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3201)
 
 Manage transactional emails.
 
@@ -24,7 +24,7 @@ via the `definition` "email-templates".
 
 > `optional` **bccAddress**: `string` \| `null`
 
-Defined in: [payload-types.ts:3229](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3229)
+Defined in: [payload-types.ts:3233](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3233)
 
 comma separated email addresses to BCC on this email
 
@@ -34,7 +34,7 @@ comma separated email addresses to BCC on this email
 
 > **body**: `string`
 
-Defined in: [payload-types.ts:3199](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3199)
+Defined in: [payload-types.ts:3203](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3203)
 
 ***
 
@@ -42,7 +42,7 @@ Defined in: [payload-types.ts:3199](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **category**: `string` \| `null`
 
-Defined in: [payload-types.ts:3200](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3200)
+Defined in: [payload-types.ts:3204](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3204)
 
 ***
 
@@ -50,7 +50,7 @@ Defined in: [payload-types.ts:3200](https://github.com/n-for-all/amerta/blob/mai
 
 > **createdAt**: `string`
 
-Defined in: [payload-types.ts:3231](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3231)
+Defined in: [payload-types.ts:3235](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3235)
 
 ***
 
@@ -58,7 +58,7 @@ Defined in: [payload-types.ts:3231](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **enabled**: `boolean` \| `null`
 
-Defined in: [payload-types.ts:3201](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3201)
+Defined in: [payload-types.ts:3205](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3205)
 
 ***
 
@@ -66,7 +66,7 @@ Defined in: [payload-types.ts:3201](https://github.com/n-for-all/amerta/blob/mai
 
 > **id**: `string`
 
-Defined in: [payload-types.ts:3198](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3198)
+Defined in: [payload-types.ts:3202](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3202)
 
 ***
 
@@ -74,7 +74,7 @@ Defined in: [payload-types.ts:3198](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **staffRecipients**: (`string` \| [`User`](User.md))[] \| `null`
 
-Defined in: [payload-types.ts:3225](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3225)
+Defined in: [payload-types.ts:3229](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3229)
 
 Who receives this alert?
 
@@ -84,7 +84,7 @@ Who receives this alert?
 
 > **subject**: `string`
 
-Defined in: [payload-types.ts:3221](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3221)
+Defined in: [payload-types.ts:3225](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3225)
 
 ***
 
@@ -92,7 +92,7 @@ Defined in: [payload-types.ts:3221](https://github.com/n-for-all/amerta/blob/mai
 
 > **type**: `"new_order"` \| `"cancelled_order"` \| `"failed_order"` \| `"new_account"` \| `"customer_cancelled_order"` \| `"customer_failed_order"` \| `"customer_on_hold_order"` \| `"customer_processing_order"` \| `"customer_completed_order"` \| `"customer_shipped_order"` \| `"customer_refunded_order"` \| `"customer_invoice"` \| `"customer_new_account"` \| `"customer_verify_email"` \| `"customer_reset_password"`
 
-Defined in: [payload-types.ts:3205](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3205)
+Defined in: [payload-types.ts:3209](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3209)
 
 Determines when this email is sent.
 
@@ -102,4 +102,4 @@ Determines when this email is sent.
 
 > **updatedAt**: `string`
 
-Defined in: [payload-types.ts:3230](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3230)
+Defined in: [payload-types.ts:3234](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3234)

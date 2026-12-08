@@ -11,7 +11,7 @@ layout: docs
 
 # Function: getCollections()
 
-> **getCollections**(`__namedParameters`, `salesChannel`): `Promise`\<`PaginatedDocs`\<`Collection`\>\>
+> **getCollections**(`__namedParameters`, `salesChannel`): `Promise`\<`PaginatedDocs`\<[`Collection`](../../../../../payload-types/interfaces/Collection.md)\>\>
 
 Defined in: [amerta/theme/utilities/get-collections.ts:6](https://github.com/n-for-all/amerta/blob/main/src/amerta/theme/utilities/get-collections.ts#L6)
 
@@ -27,4 +27,4 @@ Defined in: [amerta/theme/utilities/get-collections.ts:6](https://github.com/n-f
 
 ## Returns
 
-`Promise`\<`PaginatedDocs`\<`Collection`\>\>
+`Promise`\<`PaginatedDocs`\<[`Collection`](../../../../../payload-types/interfaces/Collection.md)\>\>

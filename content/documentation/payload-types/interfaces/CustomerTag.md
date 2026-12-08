@@ -11,7 +11,7 @@ layout: docs
 
 # Interface: CustomerTag
 
-Defined in: [payload-types.ts:2607](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2607)
+Defined in: [payload-types.ts:2611](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2611)
 
 This interface was referenced by `Config`'s JSON-Schema
 via the `definition` "customer-tags".
@@ -22,7 +22,7 @@ via the `definition` "customer-tags".
 
 > **createdAt**: `string`
 
-Defined in: [payload-types.ts:2612](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2612)
+Defined in: [payload-types.ts:2616](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2616)
 
 ***
 
@@ -30,7 +30,7 @@ Defined in: [payload-types.ts:2612](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **description**: `string` \| `null`
 
-Defined in: [payload-types.ts:2610](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2610)
+Defined in: [payload-types.ts:2614](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2614)
 
 ***
 
@@ -38,7 +38,7 @@ Defined in: [payload-types.ts:2610](https://github.com/n-for-all/amerta/blob/mai
 
 > **id**: `string`
 
-Defined in: [payload-types.ts:2608](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2608)
+Defined in: [payload-types.ts:2612](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2612)
 
 ***
 
@@ -46,7 +46,7 @@ Defined in: [payload-types.ts:2608](https://github.com/n-for-all/amerta/blob/mai
 
 > **name**: `string`
 
-Defined in: [payload-types.ts:2609](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2609)
+Defined in: [payload-types.ts:2613](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2613)
 
 ***
 
@@ -54,4 +54,4 @@ Defined in: [payload-types.ts:2609](https://github.com/n-for-all/amerta/blob/mai
 
 > **updatedAt**: `string`
 
-Defined in: [payload-types.ts:2611](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2611)
+Defined in: [payload-types.ts:2615](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2615)

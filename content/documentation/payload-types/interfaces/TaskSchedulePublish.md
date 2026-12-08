@@ -11,7 +11,7 @@ layout: docs
 
 # Interface: TaskSchedulePublish
 
-Defined in: [payload-types.ts:6375](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L6375)
+Defined in: [payload-types.ts:6360](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L6360)
 
 This interface was referenced by `Config`'s JSON-Schema
 via the `definition` "TaskSchedulePublish".
@@ -22,7 +22,7 @@ via the `definition` "TaskSchedulePublish".
 
 > **input**: \{ `doc?`: \{ `relationTo`: `"pages"`; `value`: `string` \| [`Page`](Page.md); \} \| \{ `relationTo`: `"posts"`; `value`: `string` \| [`Post`](Post.md); \} \| `null`; `global?`: `string` \| `null`; `locale?`: `string` \| `null`; `type?`: `"publish"` \| `"unpublish"` \| `null`; `user?`: `string` \| [`User`](User.md) \| `null`; \}
 
-Defined in: [payload-types.ts:6376](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L6376)
+Defined in: [payload-types.ts:6361](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L6361)
 
 #### doc?
 
@@ -50,4 +50,4 @@ Defined in: [payload-types.ts:6376](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **output**: `unknown`
 
-Defined in: [payload-types.ts:6391](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L6391)
+Defined in: [payload-types.ts:6376](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L6376)

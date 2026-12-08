@@ -11,7 +11,7 @@ layout: docs
 
 # Function: syncLocalWishlist()
 
-> **syncLocalWishlist**(`localItems`): `Promise`\<`Wishlist` \| `null`\>
+> **syncLocalWishlist**(`localItems`): `Promise`\<[`Wishlist`](../../../../../payload-types/interfaces/Wishlist.md) \| `null`\>
 
 Defined in: [amerta/theme/utilities/wishlist.ts:67](https://github.com/n-for-all/amerta/blob/main/src/amerta/theme/utilities/wishlist.ts#L67)
 
@@ -23,4 +23,4 @@ Defined in: [amerta/theme/utilities/wishlist.ts:67](https://github.com/n-for-all
 
 ## Returns
 
-`Promise`\<`Wishlist` \| `null`\>
+`Promise`\<[`Wishlist`](../../../../../payload-types/interfaces/Wishlist.md) \| `null`\>

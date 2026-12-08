@@ -11,7 +11,7 @@ layout: docs
 
 # Interface: UsersSelect\<T\>
 
-Defined in: [payload-types.ts:4699](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4699)
+Defined in: [payload-types.ts:4665](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4665)
 
 This interface was referenced by `Config`'s JSON-Schema
 via the `definition` "users_select".
@@ -28,7 +28,7 @@ via the `definition` "users_select".
 
 > `optional` **createdAt**: `T`
 
-Defined in: [payload-types.ts:4704](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4704)
+Defined in: [payload-types.ts:4670](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4670)
 
 ***
 
@@ -36,7 +36,7 @@ Defined in: [payload-types.ts:4704](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **email**: `T`
 
-Defined in: [payload-types.ts:4705](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4705)
+Defined in: [payload-types.ts:4671](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4671)
 
 ***
 
@@ -44,7 +44,7 @@ Defined in: [payload-types.ts:4705](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **hash**: `T`
 
-Defined in: [payload-types.ts:4709](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4709)
+Defined in: [payload-types.ts:4675](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4675)
 
 ***
 
@@ -52,7 +52,7 @@ Defined in: [payload-types.ts:4709](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **lockUntil**: `T`
 
-Defined in: [payload-types.ts:4711](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4711)
+Defined in: [payload-types.ts:4677](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4677)
 
 ***
 
@@ -60,7 +60,7 @@ Defined in: [payload-types.ts:4711](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **loginAttempts**: `T`
 
-Defined in: [payload-types.ts:4710](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4710)
+Defined in: [payload-types.ts:4676](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4676)
 
 ***
 
@@ -68,7 +68,7 @@ Defined in: [payload-types.ts:4710](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **name**: `T`
 
-Defined in: [payload-types.ts:4700](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4700)
+Defined in: [payload-types.ts:4666](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4666)
 
 ***
 
@@ -76,7 +76,7 @@ Defined in: [payload-types.ts:4700](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **resetPasswordExpiration**: `T`
 
-Defined in: [payload-types.ts:4707](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4707)
+Defined in: [payload-types.ts:4673](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4673)
 
 ***
 
@@ -84,7 +84,7 @@ Defined in: [payload-types.ts:4707](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **resetPasswordToken**: `T`
 
-Defined in: [payload-types.ts:4706](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4706)
+Defined in: [payload-types.ts:4672](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4672)
 
 ***
 
@@ -92,7 +92,7 @@ Defined in: [payload-types.ts:4706](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **roles**: `T`
 
-Defined in: [payload-types.ts:4701](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4701)
+Defined in: [payload-types.ts:4667](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4667)
 
 ***
 
@@ -100,7 +100,7 @@ Defined in: [payload-types.ts:4701](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **salt**: `T`
 
-Defined in: [payload-types.ts:4708](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4708)
+Defined in: [payload-types.ts:4674](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4674)
 
 ***
 
@@ -108,7 +108,7 @@ Defined in: [payload-types.ts:4708](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **sessions**: `T` \| \{ `createdAt?`: `T`; `expiresAt?`: `T`; `id?`: `T`; \}
 
-Defined in: [payload-types.ts:4712](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4712)
+Defined in: [payload-types.ts:4678](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4678)
 
 ***
 
@@ -116,7 +116,7 @@ Defined in: [payload-types.ts:4712](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **skipSync**: `T`
 
-Defined in: [payload-types.ts:4702](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4702)
+Defined in: [payload-types.ts:4668](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4668)
 
 ***
 
@@ -124,4 +124,4 @@ Defined in: [payload-types.ts:4702](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **updatedAt**: `T`
 
-Defined in: [payload-types.ts:4703](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4703)
+Defined in: [payload-types.ts:4669](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4669)

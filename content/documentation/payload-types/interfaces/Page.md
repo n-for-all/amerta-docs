@@ -11,7 +11,7 @@ layout: docs
 
 # Interface: Page
 
-Defined in: [payload-types.ts:819](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L819)
+Defined in: [payload-types.ts:813](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L813)
 
 This interface was referenced by `Config`'s JSON-Schema
 via the `definition` "pages".
@@ -22,7 +22,7 @@ via the `definition` "pages".
 
 > `optional` **\_status**: `"draft"` \| `"published"` \| `null`
 
-Defined in: [payload-types.ts:862](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L862)
+Defined in: [payload-types.ts:856](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L856)
 
 ***
 
@@ -30,7 +30,7 @@ Defined in: [payload-types.ts:862](https://github.com/n-for-all/amerta/blob/main
 
 > **createdAt**: `string`
 
-Defined in: [payload-types.ts:860](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L860)
+Defined in: [payload-types.ts:854](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L854)
 
 ***
 
@@ -38,7 +38,7 @@ Defined in: [payload-types.ts:860](https://github.com/n-for-all/amerta/blob/main
 
 > `optional` **deletedAt**: `string` \| `null`
 
-Defined in: [payload-types.ts:861](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L861)
+Defined in: [payload-types.ts:855](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L855)
 
 ***
 
@@ -46,7 +46,7 @@ Defined in: [payload-types.ts:861](https://github.com/n-for-all/amerta/blob/main
 
 > **id**: `string`
 
-Defined in: [payload-types.ts:820](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L820)
+Defined in: [payload-types.ts:814](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L814)
 
 ***
 
@@ -54,7 +54,7 @@ Defined in: [payload-types.ts:820](https://github.com/n-for-all/amerta/blob/main
 
 > `optional` **isFrontPage**: `boolean` \| `null`
 
-Defined in: [payload-types.ts:850](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L850)
+Defined in: [payload-types.ts:844](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L844)
 
 ***
 
@@ -62,7 +62,7 @@ Defined in: [payload-types.ts:850](https://github.com/n-for-all/amerta/blob/main
 
 > `optional` **layout**: ([`ThemeShopHeroBlock`](ThemeShopHeroBlock.md) \| [`ThemeShopHeroVideoBlock`](ThemeShopHeroVideoBlock.md) \| [`ThemeShopCollectionShowcaseBlock`](ThemeShopCollectionShowcaseBlock.md) \| [`ThemeShopCTAFeatureBlock`](ThemeShopCTAFeatureBlock.md) \| [`ThemeShopGridShowcaseBlock`](ThemeShopGridShowcaseBlock.md) \| [`ThemeShopMediaBlock`](ThemeShopMediaBlock.md) \| [`ThemeShopBannerBlock`](ThemeShopBannerBlock.md) \| [`ThemeShopCodeBlock`](ThemeShopCodeBlock.md) \| [`ThemeShopCallToActionTextBlock`](ThemeShopCallToActionTextBlock.md) \| [`ThemeShopNewsletterBlock`](ThemeShopNewsletterBlock.md) \| [`ThemeShopCollectionArchiveBlock`](ThemeShopCollectionArchiveBlock.md) \| [`ThemeShopFeaturesBlock`](ThemeShopFeaturesBlock.md) \| [`ThemeShopBenefitsBlock`](ThemeShopBenefitsBlock.md) \| [`ThemeShopBlogPostsBlock`](ThemeShopBlogPostsBlock.md) \| [`ThemeShopContactUsBlock`](ThemeShopContactUsBlock.md) \| [`ThemeShopContentBlock`](ThemeShopContentBlock.md) \| [`ThemeShopImageBlock`](ThemeShopImageBlock.md) \| [`ThemeShopSpacerBlock`](ThemeShopSpacerBlock.md))[] \| `null`
 
-Defined in: [payload-types.ts:826](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L826)
+Defined in: [payload-types.ts:820](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L820)
 
 ***
 
@@ -70,7 +70,7 @@ Defined in: [payload-types.ts:826](https://github.com/n-for-all/amerta/blob/main
 
 > `optional` **meta**: \{ `description?`: `string` \| `null`; `image?`: `string` \| [`Media`](Media.md) \| `null`; `title?`: `string` \| `null`; \}
 
-Defined in: [payload-types.ts:851](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L851)
+Defined in: [payload-types.ts:845](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L845)
 
 #### description?
 
@@ -92,7 +92,7 @@ Maximum upload file size: 12MB. Recommended file size for images is <500KB.
 
 > `optional` **publishedOn**: `string` \| `null`
 
-Defined in: [payload-types.ts:825](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L825)
+Defined in: [payload-types.ts:819](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L819)
 
 ***
 
@@ -100,7 +100,7 @@ Defined in: [payload-types.ts:825](https://github.com/n-for-all/amerta/blob/main
 
 > `optional` **slug**: `string` \| `null`
 
-Defined in: [payload-types.ts:848](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L848)
+Defined in: [payload-types.ts:842](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L842)
 
 ***
 
@@ -108,7 +108,7 @@ Defined in: [payload-types.ts:848](https://github.com/n-for-all/amerta/blob/main
 
 > `optional` **slugLock**: `boolean` \| `null`
 
-Defined in: [payload-types.ts:849](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L849)
+Defined in: [payload-types.ts:843](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L843)
 
 ***
 
@@ -116,7 +116,7 @@ Defined in: [payload-types.ts:849](https://github.com/n-for-all/amerta/blob/main
 
 > **title**: `string`
 
-Defined in: [payload-types.ts:824](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L824)
+Defined in: [payload-types.ts:818](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L818)
 
 Title for the page
 
@@ -126,4 +126,4 @@ Title for the page
 
 > **updatedAt**: `string`
 
-Defined in: [payload-types.ts:859](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L859)
+Defined in: [payload-types.ts:853](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L853)

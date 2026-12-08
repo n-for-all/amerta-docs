@@ -13,7 +13,7 @@ layout: docs
 
 > **ArticlePage**(`__namedParameters`): `Promise`\<`Element`\>
 
-Defined in: [app/(ecommerce)/\[locale\]/blog/article/\[slug\]/page.tsx:17](https://github.com/n-for-all/amerta/blob/main/src/app/(ecommerce)/[locale]/blog/article/[slug]/page.tsx#L17)
+Defined in: [app/(ecommerce)/\[locale\]/blog/article/\[slug\]/page.tsx:19](https://github.com/n-for-all/amerta/blob/main/src/app/(ecommerce)/[locale]/blog/article/[slug]/page.tsx#L19)
 
 ## Parameters
 

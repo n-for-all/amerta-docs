@@ -11,7 +11,7 @@ layout: docs
 
 # Interface: TaxRate
 
-Defined in: [payload-types.ts:2849](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2849)
+Defined in: [payload-types.ts:2853](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2853)
 
 This interface was referenced by `Config`'s JSON-Schema
 via the `definition` "tax-rate".
@@ -22,7 +22,7 @@ via the `definition` "tax-rate".
 
 > `optional` **code**: `string` \| `null`
 
-Defined in: [payload-types.ts:2861](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2861)
+Defined in: [payload-types.ts:2865](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2865)
 
 ***
 
@@ -30,7 +30,7 @@ Defined in: [payload-types.ts:2861](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **countries**: (`string` \| [`Country`](Country.md))[] \| `null`
 
-Defined in: [payload-types.ts:2859](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2859)
+Defined in: [payload-types.ts:2863](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2863)
 
 Select countries from shipping methods
 
@@ -40,7 +40,7 @@ Select countries from shipping methods
 
 > **createdAt**: `string`
 
-Defined in: [payload-types.ts:2862](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2862)
+Defined in: [payload-types.ts:2866](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2866)
 
 ***
 
@@ -48,7 +48,7 @@ Defined in: [payload-types.ts:2862](https://github.com/n-for-all/amerta/blob/mai
 
 > **id**: `string`
 
-Defined in: [payload-types.ts:2850](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2850)
+Defined in: [payload-types.ts:2854](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2854)
 
 ***
 
@@ -56,7 +56,7 @@ Defined in: [payload-types.ts:2850](https://github.com/n-for-all/amerta/blob/mai
 
 > **name**: `string`
 
-Defined in: [payload-types.ts:2851](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2851)
+Defined in: [payload-types.ts:2855](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2855)
 
 ***
 
@@ -64,7 +64,7 @@ Defined in: [payload-types.ts:2851](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **rate**: `number` \| `null`
 
-Defined in: [payload-types.ts:2860](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2860)
+Defined in: [payload-types.ts:2864](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2864)
 
 ***
 
@@ -72,7 +72,7 @@ Defined in: [payload-types.ts:2860](https://github.com/n-for-all/amerta/blob/mai
 
 > **taxType**: `"default"` \| `"specific"`
 
-Defined in: [payload-types.ts:2855](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2855)
+Defined in: [payload-types.ts:2859](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2859)
 
 Choose if this is a default tax rate or specific to certain shipping countries
 
@@ -82,4 +82,4 @@ Choose if this is a default tax rate or specific to certain shipping countries
 
 > **updatedAt**: `string`
 
-Defined in: [payload-types.ts:2863](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2863)
+Defined in: [payload-types.ts:2867](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2867)

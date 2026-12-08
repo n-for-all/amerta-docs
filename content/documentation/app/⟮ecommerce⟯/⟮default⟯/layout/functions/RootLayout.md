@@ -13,7 +13,7 @@ layout: docs
 
 > **RootLayout**(`__namedParameters`): `Promise`\<`Element`\>
 
-Defined in: [app/(ecommerce)/(default)/layout.tsx:16](https://github.com/n-for-all/amerta/blob/main/src/app/(ecommerce)/(default)/layout.tsx#L16)
+Defined in: [app/(ecommerce)/(default)/layout.tsx:18](https://github.com/n-for-all/amerta/blob/main/src/app/(ecommerce)/(default)/layout.tsx#L18)
 
 ## Parameters
 

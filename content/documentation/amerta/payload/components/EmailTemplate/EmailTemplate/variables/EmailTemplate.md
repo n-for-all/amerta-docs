@@ -13,4 +13,4 @@ layout: docs
 
 > `const` **EmailTemplate**: `React.FC`\<`EmailTemplateProps`\>
 
-Defined in: [amerta/payload/components/EmailTemplate/EmailTemplate.tsx:169](https://github.com/n-for-all/amerta/blob/main/src/amerta/payload/components/EmailTemplate/EmailTemplate.tsx#L169)
+Defined in: [amerta/payload/components/EmailTemplate/EmailTemplate.tsx:171](https://github.com/n-for-all/amerta/blob/main/src/amerta/payload/components/EmailTemplate/EmailTemplate.tsx#L171)

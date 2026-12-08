@@ -11,7 +11,7 @@ layout: docs
 
 # Interface: Settings
 
-Defined in: [payload-types.ts:5641](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5641)
+Defined in: [payload-types.ts:5384](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5384)
 
 This interface was referenced by `Config`'s JSON-Schema
 via the `definition` "settings".
@@ -22,7 +22,7 @@ via the `definition` "settings".
 
 > `optional` **accountPageDescription**: `string` \| `null`
 
-Defined in: [payload-types.ts:5810](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5810)
+Defined in: [payload-types.ts:5557](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5557)
 
 SEO description for the account page
 
@@ -32,7 +32,7 @@ SEO description for the account page
 
 > `optional` **accountPageTitle**: `string` \| `null`
 
-Defined in: [payload-types.ts:5806](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5806)
+Defined in: [payload-types.ts:5553](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5553)
 
 SEO title for the account page
 
@@ -42,7 +42,7 @@ SEO title for the account page
 
 > `optional` **addressesPageDescription**: `string` \| `null`
 
-Defined in: [payload-types.ts:5818](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5818)
+Defined in: [payload-types.ts:5565](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5565)
 
 SEO description for the addresses page
 
@@ -52,7 +52,7 @@ SEO description for the addresses page
 
 > `optional` **addressesPageTitle**: `string` \| `null`
 
-Defined in: [payload-types.ts:5814](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5814)
+Defined in: [payload-types.ts:5561](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5561)
 
 SEO title for the addresses page
 
@@ -62,7 +62,7 @@ SEO title for the addresses page
 
 > `optional` **aiModel**: `"gemini-2.0-flash"` \| `"gemini-2.5-flash"` \| `"gemini-2.0-flash-lite"` \| `"gemini-flash-latest"` \| `"gemini-pro-latest"` \| `null`
 
-Defined in: [payload-types.ts:6052](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L6052)
+Defined in: [payload-types.ts:5799](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5799)
 
 Select the AI model to use for content generation
 
@@ -72,7 +72,7 @@ Select the AI model to use for content generation
 
 > `optional` **androidIcon**: `string` \| [`Media`](Media.md) \| `null`
 
-Defined in: [payload-types.ts:5726](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5726)
+Defined in: [payload-types.ts:5469](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5469)
 
 Android icon for home screen (192x192 pixels recommended)
 
@@ -82,7 +82,7 @@ Android icon for home screen (192x192 pixels recommended)
 
 > `optional` **appleSettings**: \{ `clientId?`: `string` \| `null`; `enabled?`: `boolean` \| `null`; `keyId?`: `string` \| `null`; `privateKey?`: `string` \| `null`; `teamId?`: `string` \| `null`; \}
 
-Defined in: [payload-types.ts:6037](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L6037)
+Defined in: [payload-types.ts:5784](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5784)
 
 #### clientId?
 
@@ -110,7 +110,7 @@ Defined in: [payload-types.ts:6037](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **appleTouchIcon**: `string` \| [`Media`](Media.md) \| `null`
 
-Defined in: [payload-types.ts:5722](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5722)
+Defined in: [payload-types.ts:5465](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5465)
 
 Apple touch icon for iOS devices (180x180 pixels recommended)
 
@@ -120,7 +120,7 @@ Apple touch icon for iOS devices (180x180 pixels recommended)
 
 > `optional` **backgroundColor**: `string` \| `null`
 
-Defined in: [payload-types.ts:6094](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L6094)
+Defined in: [payload-types.ts:5841](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5841)
 
 Background color for PWA (e.g., #ffffff)
 
@@ -130,7 +130,7 @@ Background color for PWA (e.g., #ffffff)
 
 > `optional` **blogPageDescription**: `string` \| `null`
 
-Defined in: [payload-types.ts:5754](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5754)
+Defined in: [payload-types.ts:5501](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5501)
 
 SEO description for the blog page
 
@@ -140,7 +140,7 @@ SEO description for the blog page
 
 > `optional` **blogPageTitle**: `string` \| `null`
 
-Defined in: [payload-types.ts:5750](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5750)
+Defined in: [payload-types.ts:5497](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5497)
 
 SEO title for the blog page
 
@@ -150,7 +150,7 @@ SEO title for the blog page
 
 > `optional` **brandsPageDescription**: `string` \| `null`
 
-Defined in: [payload-types.ts:5850](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5850)
+Defined in: [payload-types.ts:5597](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5597)
 
 SEO description for the brands page
 
@@ -160,7 +160,7 @@ SEO description for the brands page
 
 > `optional` **brandsPageTitle**: `string` \| `null`
 
-Defined in: [payload-types.ts:5846](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5846)
+Defined in: [payload-types.ts:5593](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5593)
 
 SEO title for the brands page
 
@@ -170,7 +170,7 @@ SEO title for the brands page
 
 > `optional` **cartPageDescription**: `string` \| `null`
 
-Defined in: [payload-types.ts:5890](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5890)
+Defined in: [payload-types.ts:5637](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5637)
 
 SEO description for the cart page
 
@@ -180,7 +180,7 @@ SEO description for the cart page
 
 > `optional` **cartPageTitle**: `string` \| `null`
 
-Defined in: [payload-types.ts:5886](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5886)
+Defined in: [payload-types.ts:5633](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5633)
 
 SEO title for the cart page
 
@@ -190,7 +190,7 @@ SEO title for the cart page
 
 > `optional` **categoriesPageDescription**: `string` \| `null`
 
-Defined in: [payload-types.ts:5874](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5874)
+Defined in: [payload-types.ts:5621](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5621)
 
 SEO description for the categories page
 
@@ -200,7 +200,7 @@ SEO description for the categories page
 
 > `optional` **categoriesPageTitle**: `string` \| `null`
 
-Defined in: [payload-types.ts:5870](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5870)
+Defined in: [payload-types.ts:5617](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5617)
 
 SEO title for the categories page
 
@@ -210,7 +210,7 @@ SEO title for the categories page
 
 > `optional` **checkoutPageDescription**: `string` \| `null`
 
-Defined in: [payload-types.ts:5898](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5898)
+Defined in: [payload-types.ts:5645](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5645)
 
 SEO description for the checkout page
 
@@ -220,7 +220,7 @@ SEO description for the checkout page
 
 > `optional` **checkoutPageTitle**: `string` \| `null`
 
-Defined in: [payload-types.ts:5894](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5894)
+Defined in: [payload-types.ts:5641](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5641)
 
 SEO title for the checkout page
 
@@ -230,7 +230,7 @@ SEO title for the checkout page
 
 > `optional` **collectionsPageDescription**: `string` \| `null`
 
-Defined in: [payload-types.ts:5842](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5842)
+Defined in: [payload-types.ts:5589](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5589)
 
 SEO description for the collections page
 
@@ -240,7 +240,7 @@ SEO description for the collections page
 
 > `optional` **collectionsPageTitle**: `string` \| `null`
 
-Defined in: [payload-types.ts:5838](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5838)
+Defined in: [payload-types.ts:5585](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5585)
 
 SEO title for the collections page
 
@@ -250,7 +250,7 @@ SEO title for the collections page
 
 > `optional` **consentPrivacyPolicy**: `string` \| [`Page`](Page.md) \| `null`
 
-Defined in: [payload-types.ts:6074](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L6074)
+Defined in: [payload-types.ts:5821](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5821)
 
 URL to your privacy policy for consent purposes
 
@@ -260,7 +260,7 @@ URL to your privacy policy for consent purposes
 
 > `optional` **createAccountPageDescription**: `string` \| `null`
 
-Defined in: [payload-types.ts:5762](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5762)
+Defined in: [payload-types.ts:5509](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5509)
 
 SEO description for the create account page
 
@@ -270,7 +270,7 @@ SEO description for the create account page
 
 > `optional` **createAccountPageTitle**: `string` \| `null`
 
-Defined in: [payload-types.ts:5758](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5758)
+Defined in: [payload-types.ts:5505](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5505)
 
 SEO title for the create account page
 
@@ -280,7 +280,7 @@ SEO title for the create account page
 
 > `optional` **createdAt**: `string` \| `null`
 
-Defined in: [payload-types.ts:6112](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L6112)
+Defined in: [payload-types.ts:5859](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5859)
 
 ***
 
@@ -288,7 +288,7 @@ Defined in: [payload-types.ts:6112](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **dateFormat**: `string` \| `null`
 
-Defined in: [payload-types.ts:5658](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5658)
+Defined in: [payload-types.ts:5401](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5401)
 
 Format for displaying dates throughout the site (e.g., 'MMM dd, yyyy')
 
@@ -298,7 +298,7 @@ Format for displaying dates throughout the site (e.g., 'MMM dd, yyyy')
 
 > `optional` **defaultPhoneCountryCode**: `"+1"` \| `"+44"` \| `"+61"` \| `"+91"` \| `"+86"` \| `"+81"` \| `"+82"` \| `"+33"` \| `"+49"` \| `"+39"` \| `"+34"` \| `"+31"` \| `"+46"` \| `"+41"` \| `"+43"` \| `"+47"` \| `"+45"` \| `"+358"` \| `"+48"` \| `"+421"` \| `"+385"` \| `"+36"` \| `"+40"` \| `"+359"` \| `"+30"` \| `"+213"` \| `"+20"` \| `"+27"` \| `"+55"` \| `"+57"` \| `"+56"` \| `"+54"` \| `"+51"` \| `"+52"` \| `"+506"` \| `"+966"` \| `"+971"` \| `"+974"` \| `"+965"` \| `"+968"` \| `"+92"` \| `"+880"` \| `"+66"` \| `"+60"` \| `"+65"` \| `"+63"` \| `"+84"` \| `"+62"` \| `"+64"` \| `null`
 
-Defined in: [payload-types.ts:5662](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5662)
+Defined in: [payload-types.ts:5405](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5405)
 
 Default country code for phone number inputs (e.g., '+1' for USA)
 
@@ -308,7 +308,7 @@ Default country code for phone number inputs (e.g., '+1' for USA)
 
 > `optional` **defaultSeoDescription**: `string` \| `null`
 
-Defined in: [payload-types.ts:5738](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5738)
+Defined in: [payload-types.ts:5481](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5481)
 
 Default description when no specific description is set
 
@@ -318,7 +318,7 @@ Default description when no specific description is set
 
 > `optional` **defaultSeoImage**: `string` \| [`Media`](Media.md) \| `null`
 
-Defined in: [payload-types.ts:5742](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5742)
+Defined in: [payload-types.ts:5485](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5485)
 
 Default image for social media sharing (1200x630 recommended)
 
@@ -328,7 +328,7 @@ Default image for social media sharing (1200x630 recommended)
 
 > `optional` **defaultSeoPaginationTitle**: `string` \| `null`
 
-Defined in: [payload-types.ts:5746](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5746)
+Defined in: [payload-types.ts:5489](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5489)
 
 Don't add {siteName} here, it will be appended automatically from the SEO Title Template setting. Use %s for the base title and %d for the page number
 
@@ -338,7 +338,7 @@ Don't add {siteName} here, it will be appended automatically from the SEO Title 
 
 > `optional` **defaultSeoTitle**: `string` \| `null`
 
-Defined in: [payload-types.ts:5734](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5734)
+Defined in: [payload-types.ts:5477](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5477)
 
 Default title when no specific title is set
 
@@ -348,7 +348,7 @@ Default title when no specific title is set
 
 > `optional` **desktopScreenshot**: `string` \| [`Media`](Media.md) \| `null`
 
-Defined in: [payload-types.ts:6082](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L6082)
+Defined in: [payload-types.ts:5829](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5829)
 
 Desktop PWA screenshot (must be exactly 1920x1080 pixels, landscape)
 
@@ -358,7 +358,7 @@ Desktop PWA screenshot (must be exactly 1920x1080 pixels, landscape)
 
 > `optional` **dir**: `"rtl"` \| `"ltr"` \| `null`
 
-Defined in: [payload-types.ts:6106](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L6106)
+Defined in: [payload-types.ts:5853](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5853)
 
 Text direction for the PWA
 
@@ -368,7 +368,7 @@ Text direction for the PWA
 
 > `optional` **emailFooterAddress**: `string` \| `null`
 
-Defined in: [payload-types.ts:5950](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5950)
+Defined in: [payload-types.ts:5697](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5697)
 
 Business address to display in email footer
 
@@ -378,7 +378,7 @@ Business address to display in email footer
 
 > `optional` **emailFooterEmail**: `string` \| `null`
 
-Defined in: [payload-types.ts:5954](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5954)
+Defined in: [payload-types.ts:5701](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5701)
 
 Contact email to display in email footer
 
@@ -388,7 +388,7 @@ Contact email to display in email footer
 
 > `optional` **emailFooterHtml**: \{\[`k`: `string`\]: `unknown`; `root`: \{ `children`: \{\[`k`: `string`\]: `unknown`; `type`: `any`; `version`: `number`; \}[]; `direction`: `"rtl"` \| `"ltr"` \| `null`; `format`: `""` \| `"center"` \| `"left"` \| `"start"` \| `"right"` \| `"end"` \| `"justify"`; `indent`: `number`; `type`: `string`; `version`: `number`; \}; \} \| `null`
 
-Defined in: [payload-types.ts:5962](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5962)
+Defined in: [payload-types.ts:5709](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5709)
 
 Additional custom HTML to append at the end of all emails (e.g., social media links, legal text)
 
@@ -398,7 +398,7 @@ Additional custom HTML to append at the end of all emails (e.g., social media li
 
 > `optional` **emailFooterPhone**: `string` \| `null`
 
-Defined in: [payload-types.ts:5958](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5958)
+Defined in: [payload-types.ts:5705](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5705)
 
 Phone number to display in email footer
 
@@ -408,7 +408,7 @@ Phone number to display in email footer
 
 > `optional` **emailLogo**: `string` \| [`Media`](Media.md) \| `null`
 
-Defined in: [payload-types.ts:5942](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5942)
+Defined in: [payload-types.ts:5689](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5689)
 
 Logo to display at the top of emails (recommended: max 600px wide, optimal height: 80-100px)
 
@@ -418,7 +418,7 @@ Logo to display at the top of emails (recommended: max 600px wide, optimal heigh
 
 > `optional` **emailThemeColor**: `string` \| `null`
 
-Defined in: [payload-types.ts:5946](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5946)
+Defined in: [payload-types.ts:5693](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5693)
 
 Choose a color for this email theme
 
@@ -428,7 +428,7 @@ Choose a color for this email theme
 
 > `optional` **enableWhatsappChat**: `boolean` \| `null`
 
-Defined in: [payload-types.ts:6024](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L6024)
+Defined in: [payload-types.ts:5771](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5771)
 
 Toggle to enable or disable WhatsApp chat support on the site
 
@@ -438,7 +438,7 @@ Toggle to enable or disable WhatsApp chat support on the site
 
 > `optional` **facebookAppId**: `string` \| `null`
 
-Defined in: [payload-types.ts:6019](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L6019)
+Defined in: [payload-types.ts:5766](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5766)
 
 Facebook App ID for Open Graph
 
@@ -448,7 +448,7 @@ Facebook App ID for Open Graph
 
 > `optional` **facebookSettings**: \{ `clientId?`: `string` \| `null`; `clientSecret?`: `string` \| `null`; `enabled?`: `boolean` \| `null`; \}
 
-Defined in: [payload-types.ts:6044](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L6044)
+Defined in: [payload-types.ts:5791](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5791)
 
 #### clientId?
 
@@ -468,7 +468,7 @@ Defined in: [payload-types.ts:6044](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **favicon**: `string` \| [`Media`](Media.md) \| `null`
 
-Defined in: [payload-types.ts:5718](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5718)
+Defined in: [payload-types.ts:5461](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5461)
 
 Site favicon (.ico, .png, or .svg format, 32x32 pixels recommended)
 
@@ -478,7 +478,7 @@ Site favicon (.ico, .png, or .svg format, 32x32 pixels recommended)
 
 > `optional` **fromEmail**: `string` \| `null`
 
-Defined in: [payload-types.ts:5910](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5910)
+Defined in: [payload-types.ts:5657](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5657)
 
 Default sender email address for all outgoing emails
 
@@ -488,7 +488,7 @@ Default sender email address for all outgoing emails
 
 > `optional` **fromName**: `string` \| `null`
 
-Defined in: [payload-types.ts:5914](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5914)
+Defined in: [payload-types.ts:5661](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5661)
 
 Default sender name for all outgoing emails
 
@@ -498,7 +498,7 @@ Default sender name for all outgoing emails
 
 > `optional` **geminiTranslateApiKey**: `string` \| `null`
 
-Defined in: [payload-types.ts:6058](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L6058)
+Defined in: [payload-types.ts:5805](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5805)
 
 API key for the selected AI service
 
@@ -508,7 +508,7 @@ API key for the selected AI service
 
 > `optional` **googleSettings**: \{ `clientId?`: `string` \| `null`; `clientSecret?`: `string` \| `null`; `enabled?`: `boolean` \| `null`; \}
 
-Defined in: [payload-types.ts:6029](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L6029)
+Defined in: [payload-types.ts:5776](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5776)
 
 #### clientId?
 
@@ -530,7 +530,7 @@ From Google Cloud Console
 
 > `optional` **gtagConsentEnabled**: `boolean` \| `null`
 
-Defined in: [payload-types.ts:6066](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L6066)
+Defined in: [payload-types.ts:5813](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5813)
 
 Enable Google Consent Mode for GDPR compliance
 
@@ -540,7 +540,7 @@ Enable Google Consent Mode for GDPR compliance
 
 > `optional` **gtagEnabled**: `boolean` \| `null`
 
-Defined in: [payload-types.ts:6062](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L6062)
+Defined in: [payload-types.ts:5809](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5809)
 
 Enable Google Analytics 4 tracking via GTag
 
@@ -550,7 +550,7 @@ Enable Google Analytics 4 tracking via GTag
 
 > `optional` **gtagId**: `string` \| `null`
 
-Defined in: [payload-types.ts:6070](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L6070)
+Defined in: [payload-types.ts:5817](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5817)
 
 Your Google Analytics 4 Measurement ID (e.g., GTM-XXXXXXXX)
 
@@ -560,7 +560,7 @@ Your Google Analytics 4 Measurement ID (e.g., GTM-XXXXXXXX)
 
 > **id**: `string`
 
-Defined in: [payload-types.ts:5642](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5642)
+Defined in: [payload-types.ts:5385](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5385)
 
 ***
 
@@ -568,7 +568,7 @@ Defined in: [payload-types.ts:5642](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **lang**: `string` \| `null`
 
-Defined in: [payload-types.ts:6102](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L6102)
+Defined in: [payload-types.ts:5849](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5849)
 
 Primary language for the PWA (default: en)
 
@@ -578,7 +578,7 @@ Primary language for the PWA (default: en)
 
 > `optional` **locales**: `string`[]
 
-Defined in: [payload-types.ts:5980](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5980)
+Defined in: [payload-types.ts:5727](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5727)
 
 Simple list of variant values
 
@@ -588,7 +588,7 @@ Simple list of variant values
 
 > `optional` **loginPageDescription**: `string` \| `null`
 
-Defined in: [payload-types.ts:5770](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5770)
+Defined in: [payload-types.ts:5517](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5517)
 
 SEO description for the login page
 
@@ -598,7 +598,7 @@ SEO description for the login page
 
 > `optional` **loginPageTitle**: `string` \| `null`
 
-Defined in: [payload-types.ts:5766](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5766)
+Defined in: [payload-types.ts:5513](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5513)
 
 SEO title for the login page
 
@@ -608,7 +608,7 @@ SEO title for the login page
 
 > `optional` **logoutPageDescription**: `string` \| `null`
 
-Defined in: [payload-types.ts:5906](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5906)
+Defined in: [payload-types.ts:5653](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5653)
 
 SEO description for the logout page
 
@@ -618,7 +618,7 @@ SEO description for the logout page
 
 > `optional` **logoutPageTitle**: `string` \| `null`
 
-Defined in: [payload-types.ts:5902](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5902)
+Defined in: [payload-types.ts:5649](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5649)
 
 SEO title for the logout page
 
@@ -628,7 +628,7 @@ SEO title for the logout page
 
 > `optional` **manifestIcon**: `string` \| [`Media`](Media.md) \| `null`
 
-Defined in: [payload-types.ts:6078](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L6078)
+Defined in: [payload-types.ts:5825](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5825)
 
 PWA icon image (must be exactly 512x512 pixels, SVG/PNG/WebP only)
 
@@ -638,9 +638,19 @@ PWA icon image (must be exactly 512x512 pixels, SVG/PNG/WebP only)
 
 > `optional` **mobileScreenshot**: `string` \| [`Media`](Media.md) \| `null`
 
-Defined in: [payload-types.ts:6086](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L6086)
+Defined in: [payload-types.ts:5833](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5833)
 
 Mobile PWA screenshot (must be exactly 1080x1920 pixels, portrait)
+
+***
+
+### noIndex?
+
+> `optional` **noIndex**: `boolean` \| `null`
+
+Defined in: [payload-types.ts:5493](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5493)
+
+If enabled, this website will be marked with noindex for search engines
 
 ***
 
@@ -648,7 +658,7 @@ Mobile PWA screenshot (must be exactly 1080x1920 pixels, portrait)
 
 > `optional` **ogType**: `"article"` \| `"website"` \| `null`
 
-Defined in: [payload-types.ts:6020](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L6020)
+Defined in: [payload-types.ts:5767](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5767)
 
 ***
 
@@ -656,7 +666,7 @@ Defined in: [payload-types.ts:6020](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **ordersPageDescription**: `string` \| `null`
 
-Defined in: [payload-types.ts:5826](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5826)
+Defined in: [payload-types.ts:5573](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5573)
 
 SEO description for the orders page
 
@@ -666,7 +676,7 @@ SEO description for the orders page
 
 > `optional` **ordersPageTitle**: `string` \| `null`
 
-Defined in: [payload-types.ts:5822](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5822)
+Defined in: [payload-types.ts:5569](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5569)
 
 SEO title for the orders page
 
@@ -676,7 +686,7 @@ SEO title for the orders page
 
 > `optional` **productsPageDescription**: `string` \| `null`
 
-Defined in: [payload-types.ts:5858](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5858)
+Defined in: [payload-types.ts:5605](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5605)
 
 SEO description for the products page
 
@@ -686,7 +696,7 @@ SEO description for the products page
 
 > `optional` **productsPageTitle**: `string` \| `null`
 
-Defined in: [payload-types.ts:5854](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5854)
+Defined in: [payload-types.ts:5601](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5601)
 
 SEO title for the products page
 
@@ -696,7 +706,7 @@ SEO title for the products page
 
 > `optional` **productTagsPageDescription**: `string` \| `null`
 
-Defined in: [payload-types.ts:5866](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5866)
+Defined in: [payload-types.ts:5613](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5613)
 
 SEO description for the product tags page
 
@@ -706,7 +716,7 @@ SEO description for the product tags page
 
 > `optional` **productTagsPageTitle**: `string` \| `null`
 
-Defined in: [payload-types.ts:5862](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5862)
+Defined in: [payload-types.ts:5609](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5609)
 
 SEO title for the product tags page
 
@@ -716,7 +726,7 @@ SEO title for the product tags page
 
 > `optional` **profilePageDescription**: `string` \| `null`
 
-Defined in: [payload-types.ts:5834](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5834)
+Defined in: [payload-types.ts:5581](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5581)
 
 SEO description for the profile page
 
@@ -726,7 +736,7 @@ SEO description for the profile page
 
 > `optional` **profilePageTitle**: `string` \| `null`
 
-Defined in: [payload-types.ts:5830](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5830)
+Defined in: [payload-types.ts:5577](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5577)
 
 SEO title for the profile page
 
@@ -736,7 +746,7 @@ SEO title for the profile page
 
 > `optional` **pwaId**: `string` \| `null`
 
-Defined in: [payload-types.ts:6110](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L6110)
+Defined in: [payload-types.ts:5857](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5857)
 
 Unique identifier for the PWA
 
@@ -746,7 +756,7 @@ Unique identifier for the PWA
 
 > `optional` **recoverPasswordPageDescription**: `string` \| `null`
 
-Defined in: [payload-types.ts:5778](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5778)
+Defined in: [payload-types.ts:5525](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5525)
 
 SEO description for the recover password page
 
@@ -756,7 +766,7 @@ SEO description for the recover password page
 
 > `optional` **recoverPasswordPageTitle**: `string` \| `null`
 
-Defined in: [payload-types.ts:5774](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5774)
+Defined in: [payload-types.ts:5521](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5521)
 
 SEO title for the recover password page
 
@@ -766,7 +776,7 @@ SEO title for the recover password page
 
 > `optional` **resendVerificationEmailPageDescription**: `string` \| `null`
 
-Defined in: [payload-types.ts:5786](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5786)
+Defined in: [payload-types.ts:5533](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5533)
 
 SEO description for the resend verification email page
 
@@ -776,7 +786,7 @@ SEO description for the resend verification email page
 
 > `optional` **resendVerificationEmailPageTitle**: `string` \| `null`
 
-Defined in: [payload-types.ts:5782](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5782)
+Defined in: [payload-types.ts:5529](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5529)
 
 SEO title for the resend verification email page
 
@@ -786,7 +796,7 @@ SEO title for the resend verification email page
 
 > `optional` **resetPasswordPageDescription**: `string` \| `null`
 
-Defined in: [payload-types.ts:5794](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5794)
+Defined in: [payload-types.ts:5541](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5541)
 
 SEO description for the reset password page
 
@@ -796,7 +806,7 @@ SEO description for the reset password page
 
 > `optional` **resetPasswordPageTitle**: `string` \| `null`
 
-Defined in: [payload-types.ts:5790](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5790)
+Defined in: [payload-types.ts:5537](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5537)
 
 SEO title for the reset password page
 
@@ -806,7 +816,7 @@ SEO title for the reset password page
 
 > `optional` **reviewNotificationEmails**: \{ `email`: `string`; `id?`: `string` \| `null`; \}[] \| `null`
 
-Defined in: [payload-types.ts:5988](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5988)
+Defined in: [payload-types.ts:5735](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5735)
 
 Add email addresses that should receive product review notifications
 
@@ -816,7 +826,7 @@ Add email addresses that should receive product review notifications
 
 > `optional` **reviewNotificationsEnabled**: `boolean` \| `null`
 
-Defined in: [payload-types.ts:5984](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5984)
+Defined in: [payload-types.ts:5731](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5731)
 
 Enable email notifications when product reviews are submitted
 
@@ -826,7 +836,7 @@ Enable email notifications when product reviews are submitted
 
 > `optional` **reviewNotificationTemplate**: \{\[`k`: `string`\]: `unknown`; `root`: \{ `children`: \{\[`k`: `string`\]: `unknown`; `type`: `any`; `version`: `number`; \}[]; `direction`: `"rtl"` \| `"ltr"` \| `null`; `format`: `""` \| `"center"` \| `"left"` \| `"start"` \| `"right"` \| `"end"` \| `"justify"`; `indent`: `number`; `type`: `string`; `version`: `number`; \}; \} \| `null`
 
-Defined in: [payload-types.ts:5997](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5997)
+Defined in: [payload-types.ts:5744](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5744)
 
 Template for review notification emails. Use {productName}, {reviewAuthor}, {reviewRating}, {reviewContent}, {timestamp} as placeholders
 
@@ -836,7 +846,7 @@ Template for review notification emails. Use {productName}, {reviewAuthor}, {rev
 
 > `optional` **scope**: `string` \| `null`
 
-Defined in: [payload-types.ts:6098](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L6098)
+Defined in: [payload-types.ts:5845](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5845)
 
 Navigation scope for the PWA (default: /)
 
@@ -846,7 +856,7 @@ Navigation scope for the PWA (default: /)
 
 > `optional` **seoTitleTemplate**: `string` \| `null`
 
-Defined in: [payload-types.ts:5730](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5730)
+Defined in: [payload-types.ts:5473](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5473)
 
 Template for page titles. Use %s as placeholder for page title and {siteName} for site name
 
@@ -856,7 +866,7 @@ Template for page titles. Use %s as placeholder for page title and {siteName} fo
 
 > **siteDescription**: `string`
 
-Defined in: [payload-types.ts:5650](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5650)
+Defined in: [payload-types.ts:5393](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5393)
 
 A brief description of your website for search engines and social media
 
@@ -866,7 +876,7 @@ A brief description of your website for search engines and social media
 
 > `optional` **siteKeywords**: `string` \| `null`
 
-Defined in: [payload-types.ts:5654](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5654)
+Defined in: [payload-types.ts:5397](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5397)
 
 Comma-separated keywords relevant to your site (e.g., 'ecommerce, fashion, clothing')
 
@@ -876,7 +886,7 @@ Comma-separated keywords relevant to your site (e.g., 'ecommerce, fashion, cloth
 
 > **siteTitle**: `string`
 
-Defined in: [payload-types.ts:5646](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5646)
+Defined in: [payload-types.ts:5389](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5389)
 
 The main title of your website
 
@@ -886,7 +896,7 @@ The main title of your website
 
 > `optional` **smtpEnabled**: `boolean` \| `null`
 
-Defined in: [payload-types.ts:5918](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5918)
+Defined in: [payload-types.ts:5665](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5665)
 
 Enable SMTP to send emails
 
@@ -896,7 +906,7 @@ Enable SMTP to send emails
 
 > `optional` **smtpHost**: `string` \| `null`
 
-Defined in: [payload-types.ts:5922](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5922)
+Defined in: [payload-types.ts:5669](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5669)
 
 SMTP server hostname (e.g., smtp.gmail.com)
 
@@ -906,7 +916,7 @@ SMTP server hostname (e.g., smtp.gmail.com)
 
 > `optional` **smtpPassword**: `string` \| `null`
 
-Defined in: [payload-types.ts:5938](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5938)
+Defined in: [payload-types.ts:5685](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5685)
 
 Password for SMTP authentication
 
@@ -916,7 +926,7 @@ Password for SMTP authentication
 
 > `optional` **smtpPort**: `number` \| `null`
 
-Defined in: [payload-types.ts:5926](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5926)
+Defined in: [payload-types.ts:5673](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5673)
 
 SMTP port number (typically 587 for TLS or 465 for SSL)
 
@@ -926,7 +936,7 @@ SMTP port number (typically 587 for TLS or 465 for SSL)
 
 > `optional` **smtpSecure**: `boolean` \| `null`
 
-Defined in: [payload-types.ts:5930](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5930)
+Defined in: [payload-types.ts:5677](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5677)
 
 Enable SSL/TLS encryption for SMTP connection
 
@@ -936,7 +946,7 @@ Enable SSL/TLS encryption for SMTP connection
 
 > `optional` **smtpUsername**: `string` \| `null`
 
-Defined in: [payload-types.ts:5934](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5934)
+Defined in: [payload-types.ts:5681](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5681)
 
 Username for SMTP authentication
 
@@ -946,7 +956,7 @@ Username for SMTP authentication
 
 > `optional` **tagsPageDescription**: `string` \| `null`
 
-Defined in: [payload-types.ts:5882](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5882)
+Defined in: [payload-types.ts:5629](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5629)
 
 SEO description for the tags page
 
@@ -956,7 +966,7 @@ SEO description for the tags page
 
 > `optional` **tagsPageTitle**: `string` \| `null`
 
-Defined in: [payload-types.ts:5878](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5878)
+Defined in: [payload-types.ts:5625](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5625)
 
 SEO title for the tags page
 
@@ -966,7 +976,7 @@ SEO title for the tags page
 
 > `optional` **themeColor**: `string` \| `null`
 
-Defined in: [payload-types.ts:6090](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L6090)
+Defined in: [payload-types.ts:5837](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5837)
 
 Primary theme color for PWA (e.g., #000000)
 
@@ -976,7 +986,7 @@ Primary theme color for PWA (e.g., #000000)
 
 > `optional` **twitterHandle**: `string` \| `null`
 
-Defined in: [payload-types.ts:6015](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L6015)
+Defined in: [payload-types.ts:5762](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5762)
 
 Your Twitter username (without @)
 
@@ -986,7 +996,7 @@ Your Twitter username (without @)
 
 > `optional` **updatedAt**: `string` \| `null`
 
-Defined in: [payload-types.ts:6111](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L6111)
+Defined in: [payload-types.ts:5858](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5858)
 
 ***
 
@@ -994,7 +1004,7 @@ Defined in: [payload-types.ts:6111](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **verifyEmailPageDescription**: `string` \| `null`
 
-Defined in: [payload-types.ts:5802](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5802)
+Defined in: [payload-types.ts:5549](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5549)
 
 SEO description for the verify email page
 
@@ -1004,7 +1014,7 @@ SEO description for the verify email page
 
 > `optional` **verifyEmailPageTitle**: `string` \| `null`
 
-Defined in: [payload-types.ts:5798](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5798)
+Defined in: [payload-types.ts:5545](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5545)
 
 SEO title for the verify email page
 
@@ -1014,6 +1024,6 @@ SEO title for the verify email page
 
 > `optional` **whatsappChatLink**: `string` \| `null`
 
-Defined in: [payload-types.ts:6028](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L6028)
+Defined in: [payload-types.ts:5775](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5775)
 
 Link to enable WhatsApp chat support on the site

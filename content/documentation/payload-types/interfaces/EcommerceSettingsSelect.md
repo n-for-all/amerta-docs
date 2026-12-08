@@ -11,7 +11,7 @@ layout: docs
 
 # Interface: EcommerceSettingsSelect\<T\>
 
-Defined in: [payload-types.ts:6118](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L6118)
+Defined in: [payload-types.ts:6088](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L6088)
 
 This interface was referenced by `Config`'s JSON-Schema
 via the `definition` "ecommerce-settings_select".
@@ -28,7 +28,7 @@ via the `definition` "ecommerce-settings_select".
 
 > `optional` **allowOrderNotes**: `T`
 
-Defined in: [payload-types.ts:6122](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L6122)
+Defined in: [payload-types.ts:6092](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L6092)
 
 ***
 
@@ -36,7 +36,7 @@ Defined in: [payload-types.ts:6122](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **announcementBar**: `T` \| \{ `announcements?`: `T` \| \{ `id?`: `T`; `link?`: `T` \| \{ `appearance?`: `T`; `label?`: `T`; `newTab?`: `T`; `reference?`: `T`; `size?`: `T`; `type?`: `T`; `url?`: `T`; \}; `text?`: `T`; \}; `autoRotate?`: `T`; `direction?`: `T`; `enabled?`: `T`; `showButtons?`: `T`; `showSocial?`: `T`; `socialLinks?`: `T` \| \{ `id?`: `T`; `platform?`: `T`; `url?`: `T`; \}; `speed?`: `T`; \}
 
-Defined in: [payload-types.ts:6123](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L6123)
+Defined in: [payload-types.ts:6093](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L6093)
 
 ***
 
@@ -44,7 +44,7 @@ Defined in: [payload-types.ts:6123](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **createdAt**: `T`
 
-Defined in: [payload-types.ts:6158](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L6158)
+Defined in: [payload-types.ts:6128](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L6128)
 
 ***
 
@@ -52,7 +52,7 @@ Defined in: [payload-types.ts:6158](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **enableGuestCheckout**: `T`
 
-Defined in: [payload-types.ts:6119](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L6119)
+Defined in: [payload-types.ts:6089](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L6089)
 
 ***
 
@@ -60,7 +60,7 @@ Defined in: [payload-types.ts:6119](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **globalType**: `T`
 
-Defined in: [payload-types.ts:6159](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L6159)
+Defined in: [payload-types.ts:6129](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L6129)
 
 ***
 
@@ -68,7 +68,7 @@ Defined in: [payload-types.ts:6159](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **orderIdTemplate**: `T`
 
-Defined in: [payload-types.ts:6120](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L6120)
+Defined in: [payload-types.ts:6090](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L6090)
 
 ***
 
@@ -76,7 +76,7 @@ Defined in: [payload-types.ts:6120](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **startOrderIdFrom**: `T`
 
-Defined in: [payload-types.ts:6121](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L6121)
+Defined in: [payload-types.ts:6091](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L6091)
 
 ***
 
@@ -84,4 +84,4 @@ Defined in: [payload-types.ts:6121](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **updatedAt**: `T`
 
-Defined in: [payload-types.ts:6157](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L6157)
+Defined in: [payload-types.ts:6127](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L6127)

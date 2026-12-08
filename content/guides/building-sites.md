@@ -1,10 +1,8 @@
 ---
-title: Building sites on Amerta
-description: Create a client site from the Amerta skeleton, give it its own theme, override any page or component, and keep receiving Amerta updates.
+title: Theme files
+description: How a theme in src/theme overrides Amerta's pages, components, blocks and styles. The same on the Amerta platform and on a self-hosted site.
 layout: docs
 ---
-
-# Building sites on Amerta
 
 Amerta is a **skeleton**. You don't change Amerta to build a shop. Each client site is its own project, created from Amerta and linked back to it, with everything site-specific in a **theme**. Amerta's own files stay untouched, so every site can keep pulling in Amerta updates.
 
@@ -12,10 +10,12 @@ Amerta is a **skeleton**. You don't change Amerta to build a shop. Each client s
 Amerta (skeleton)              ← shared code, never edited per client
  ├── client-a (git project)    ← its own src/theme/
  ├── client-b (git project)    ← its own src/theme/
- └── kopiluwak (git project)   ← its own src/theme/
+ └── client-c (git project)    ← its own src/theme/
 ```
 
-## 1. Create a site
+> **On the Amerta platform?** Sections 2 and 3 apply to you as they are. Skip section 1 (`amerta dev` creates the folder) and section 4 (Amerta updates are chosen on the store's page in your account). See [Themes on the Amerta platform](/guides/amerta-platform.md).
+
+## 1. Create a site (self-hosting)
 
 ```bash
 npx create-amerta-app my-shop
@@ -126,7 +126,24 @@ Widgets that apps add to pages are rendered by `AppSlot`. Each one is wrapped wi
 }
 ```
 
-## 4. Getting Amerta updates
+### Languages
+
+A site chooses its main language and the language of the admin's screens in `src/theme/extend.ts`:
+
+```ts
+const extension: ThemeExtension = {
+  languages: { default: "ar", admin: "en" },
+};
+```
+
+- `default` is served without a prefix: with `"ar"` the Arabic shop is at `/` and English at `/en`. Without it, English.
+- `admin` is the language of the admin's screens, `en` or `ar`, whatever the browser asks for. Without it, English.
+- Both are fixed when the shop is compiled. The file is read as text, not run, so write them as plain quoted values. `DEFAULT_LOCALE` and `ADMIN_LANGUAGE` in the environment win over the file.
+- Which languages are turned on is chosen in the admin, under Settings, Localization, with no rebuild. The main language is always on.
+
+Choose the main language when the site starts: changing it later moves every address (`/` becomes the other language).
+
+## 4. Getting Amerta updates (self-hosting)
 
 ```bash
 git add -A && git commit -m "Site changes"   # commit first

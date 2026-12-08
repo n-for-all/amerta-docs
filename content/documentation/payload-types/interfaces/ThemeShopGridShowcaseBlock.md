@@ -11,7 +11,7 @@ layout: docs
 
 # Interface: ThemeShopGridShowcaseBlock
 
-Defined in: [payload-types.ts:1433](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1433)
+Defined in: [payload-types.ts:1428](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1428)
 
 This interface was referenced by `Config`'s JSON-Schema
 via the `definition` "ThemeShopGridShowcaseBlock".
@@ -22,7 +22,7 @@ via the `definition` "ThemeShopGridShowcaseBlock".
 
 > `optional` **blockName**: `string` \| `null`
 
-Defined in: [payload-types.ts:1520](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1520)
+Defined in: [payload-types.ts:1515](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1515)
 
 ***
 
@@ -30,7 +30,7 @@ Defined in: [payload-types.ts:1520](https://github.com/n-for-all/amerta/blob/mai
 
 > **blockType**: `"themeShopGridShowcase"`
 
-Defined in: [payload-types.ts:1521](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1521)
+Defined in: [payload-types.ts:1516](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1516)
 
 ***
 
@@ -38,7 +38,7 @@ Defined in: [payload-types.ts:1521](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **centerImage**: `string` \| [`Media`](Media.md) \| `null`
 
-Defined in: [payload-types.ts:1457](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1457)
+Defined in: [payload-types.ts:1452](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1452)
 
 Main hero image in center (square aspect ratio recommended)
 
@@ -48,7 +48,7 @@ Main hero image in center (square aspect ratio recommended)
 
 > `optional` **className**: `string` \| `null`
 
-Defined in: [payload-types.ts:1518](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1518)
+Defined in: [payload-types.ts:1513](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1513)
 
 Additional Tailwind classes for custom styling
 
@@ -58,7 +58,7 @@ Additional Tailwind classes for custom styling
 
 > `optional` **hideOnFrontend**: `boolean` \| `null`
 
-Defined in: [payload-types.ts:1437](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1437)
+Defined in: [payload-types.ts:1432](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1432)
 
 Toggle to hide this section from the live website.
 
@@ -68,7 +68,7 @@ Toggle to hide this section from the live website.
 
 > `optional` **id**: `string` \| `null`
 
-Defined in: [payload-types.ts:1519](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1519)
+Defined in: [payload-types.ts:1514](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1514)
 
 ***
 
@@ -76,7 +76,7 @@ Defined in: [payload-types.ts:1519](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **leftBackgroundColor**: `string` \| `null`
 
-Defined in: [payload-types.ts:1453](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1453)
+Defined in: [payload-types.ts:1448](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1448)
 
 Hex color code for background
 
@@ -86,7 +86,7 @@ Hex color code for background
 
 > `optional` **leftDescription**: `string` \| `null`
 
-Defined in: [payload-types.ts:1445](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1445)
+Defined in: [payload-types.ts:1440](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1440)
 
 Description text below title
 
@@ -96,7 +96,7 @@ Description text below title
 
 > `optional` **leftImage**: `string` \| [`Media`](Media.md) \| `null`
 
-Defined in: [payload-types.ts:1449](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1449)
+Defined in: [payload-types.ts:1444](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1444)
 
 Decorative image (e.g., circle-line pattern)
 
@@ -106,7 +106,7 @@ Decorative image (e.g., circle-line pattern)
 
 > `optional` **leftTitle**: `string` \| `null`
 
-Defined in: [payload-types.ts:1441](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1441)
+Defined in: [payload-types.ts:1436](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1436)
 
 Main title for the left section
 
@@ -116,7 +116,7 @@ Main title for the left section
 
 > **link**: \{ `appearance?`: `"default"` \| `null`; `label`: `string`; `newTab?`: `boolean` \| `null`; `reference?`: \{ `relationTo`: `"pages"`; `value`: `string` \| [`Page`](Page.md); \} \| \{ `relationTo`: `"posts"`; `value`: `string` \| [`Post`](Post.md); \} \| \{ `relationTo`: `"categories"`; `value`: `string` \| [`Category`](Category.md); \} \| \{ `relationTo`: `"products"`; `value`: `string` \| [`Product`](Product.md); \} \| \{ `relationTo`: `"collections"`; `value`: `string` \| [`Collection`](Collection.md); \} \| \{ `relationTo`: `"product-brands"`; `value`: `string` \| [`ProductBrand`](ProductBrand.md); \} \| `null`; `size?`: `"default"` \| `"sm"` \| `"lg"` \| `"xs"` \| `null`; `type?`: `"custom"` \| `"reference"` \| `null`; `url?`: `string` \| `null`; \}
 
-Defined in: [payload-types.ts:1473](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1473)
+Defined in: [payload-types.ts:1468](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1468)
 
 Optional button link for right section
 
@@ -160,7 +160,7 @@ use {locale} to insert the current locale code into the URL
 
 > `optional` **rightBottomDescription**: `string` \| `null`
 
-Defined in: [payload-types.ts:1469](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1469)
+Defined in: [payload-types.ts:1464](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1464)
 
 Description text for bottom right section
 
@@ -170,7 +170,7 @@ Description text for bottom right section
 
 > `optional` **rightBottomTitle**: `string` \| `null`
 
-Defined in: [payload-types.ts:1465](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1465)
+Defined in: [payload-types.ts:1460](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1460)
 
 Title for the bottom right content
 
@@ -180,6 +180,6 @@ Title for the bottom right content
 
 > `optional` **rightTopImage**: `string` \| [`Media`](Media.md) \| `null`
 
-Defined in: [payload-types.ts:1461](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1461)
+Defined in: [payload-types.ts:1456](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1456)
 
 Top image on right side

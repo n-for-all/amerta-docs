@@ -13,7 +13,7 @@ layout: docs
 
 > **getProductOptionsByType**(`type`): `Promise`\<[`ProductOption`](../../../../../payload-types/interfaces/ProductOption.md)[]\>
 
-Defined in: [amerta/theme/utilities/get-product-options.ts:77](https://github.com/n-for-all/amerta/blob/main/src/amerta/theme/utilities/get-product-options.ts#L77)
+Defined in: [amerta/theme/utilities/get-product-options.ts:85](https://github.com/n-for-all/amerta/blob/main/src/amerta/theme/utilities/get-product-options.ts#L85)
 
 Fetches product options filtered by type
 
@@ -21,7 +21,7 @@ Fetches product options filtered by type
 
 | Parameter | Type | Description |
 | ------ | ------ | ------ |
-| `type` | `"text"` \| `"image"` \| `"dropdown"` \| `"radio"` \| `"color"` | Option type (text, image, dropdown, radio, color) |
+| `type` | `"text"` \| `"image"` \| `"color"` \| `"dropdown"` \| `"radio"` | Option type (text, image, dropdown, radio, color) |
 
 ## Returns
 

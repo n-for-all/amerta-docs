@@ -13,7 +13,7 @@ layout: docs
 
 > **getSearchProductOptions**(): `Promise`\<[`ProductOption`](../../../../../payload-types/interfaces/ProductOption.md)[]\>
 
-Defined in: [amerta/theme/utilities/get-product-options.ts:117](https://github.com/n-for-all/amerta/blob/main/src/amerta/theme/utilities/get-product-options.ts#L117)
+Defined in: [amerta/theme/utilities/get-product-options.ts:131](https://github.com/n-for-all/amerta/blob/main/src/amerta/theme/utilities/get-product-options.ts#L131)
 
 Fetches product options that are shown in search
 

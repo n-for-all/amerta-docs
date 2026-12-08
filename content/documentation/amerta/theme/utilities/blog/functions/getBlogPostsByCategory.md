@@ -11,9 +11,9 @@ layout: docs
 
 # Function: getBlogPostsByCategory()
 
-> **getBlogPostsByCategory**(`limit`): `Promise`\<`PaginatedDocs`\<`Post`\>\>
+> **getBlogPostsByCategory**(`limit`): `Promise`\<`PaginatedDocs`\<[`Post`](../../../../../payload-types/interfaces/Post.md)\>\>
 
-Defined in: [amerta/theme/utilities/blog.ts:62](https://github.com/n-for-all/amerta/blob/main/src/amerta/theme/utilities/blog.ts#L62)
+Defined in: [amerta/theme/utilities/blog.ts:67](https://github.com/n-for-all/amerta/blob/main/src/amerta/theme/utilities/blog.ts#L67)
 
 Retrieves blog posts filtered by a specific category.
 
@@ -31,7 +31,7 @@ Retrieves blog posts filtered by a specific category.
 
 ## Returns
 
-`Promise`\<`PaginatedDocs`\<`Post`\>\>
+`Promise`\<`PaginatedDocs`\<[`Post`](../../../../../payload-types/interfaces/Post.md)\>\>
 
 Paginated posts result filtered by category.
 

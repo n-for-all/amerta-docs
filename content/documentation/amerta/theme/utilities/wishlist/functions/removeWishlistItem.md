@@ -11,7 +11,7 @@ layout: docs
 
 # Function: removeWishlistItem()
 
-> **removeWishlistItem**(`productId`): `Promise`\<`Wishlist` \| `null`\>
+> **removeWishlistItem**(`productId`): `Promise`\<[`Wishlist`](../../../../../payload-types/interfaces/Wishlist.md) \| `null`\>
 
 Defined in: [amerta/theme/utilities/wishlist.ts:27](https://github.com/n-for-all/amerta/blob/main/src/amerta/theme/utilities/wishlist.ts#L27)
 
@@ -23,4 +23,4 @@ Defined in: [amerta/theme/utilities/wishlist.ts:27](https://github.com/n-for-all
 
 ## Returns
 
-`Promise`\<`Wishlist` \| `null`\>
+`Promise`\<[`Wishlist`](../../../../../payload-types/interfaces/Wishlist.md) \| `null`\>

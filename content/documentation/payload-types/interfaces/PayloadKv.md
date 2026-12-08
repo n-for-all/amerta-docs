@@ -11,7 +11,7 @@ layout: docs
 
 # Interface: PayloadKv
 
-Defined in: [payload-types.ts:3290](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3290)
+Defined in: [payload-types.ts:3258](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3258)
 
 This interface was referenced by `Config`'s JSON-Schema
 via the `definition` "payload-kv".
@@ -22,7 +22,7 @@ via the `definition` "payload-kv".
 
 > **data**: `string` \| `number` \| `boolean` \| `unknown`[] \| \{\[`k`: `string`\]: `unknown`; \} \| `null`
 
-Defined in: [payload-types.ts:3293](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3293)
+Defined in: [payload-types.ts:3261](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3261)
 
 ***
 
@@ -30,7 +30,7 @@ Defined in: [payload-types.ts:3293](https://github.com/n-for-all/amerta/blob/mai
 
 > **id**: `string`
 
-Defined in: [payload-types.ts:3291](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3291)
+Defined in: [payload-types.ts:3259](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3259)
 
 ***
 
@@ -38,4 +38,4 @@ Defined in: [payload-types.ts:3291](https://github.com/n-for-all/amerta/blob/mai
 
 > **key**: `string`
 
-Defined in: [payload-types.ts:3292](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3292)
+Defined in: [payload-types.ts:3260](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3260)

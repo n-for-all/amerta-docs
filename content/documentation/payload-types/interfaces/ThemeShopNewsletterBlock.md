@@ -11,7 +11,7 @@ layout: docs
 
 # Interface: ThemeShopNewsletterBlock
 
-Defined in: [payload-types.ts:1649](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1649)
+Defined in: [payload-types.ts:1644](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1644)
 
 This interface was referenced by `Config`'s JSON-Schema
 via the `definition` "ThemeShopNewsletterBlock".
@@ -22,7 +22,7 @@ via the `definition` "ThemeShopNewsletterBlock".
 
 > `optional` **baseForm**: \{ `description?`: `string` \| `null`; `form?`: `string` \| [`Form`](Form.md) \| `null`; `title?`: `string` \| `null`; \}
 
-Defined in: [payload-types.ts:1669](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1669)
+Defined in: [payload-types.ts:1664](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1664)
 
 #### description?
 
@@ -44,7 +44,7 @@ Optional description text above the form
 
 > `optional` **blockName**: `string` \| `null`
 
-Defined in: [payload-types.ts:1693](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1693)
+Defined in: [payload-types.ts:1688](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1688)
 
 ***
 
@@ -52,7 +52,7 @@ Defined in: [payload-types.ts:1693](https://github.com/n-for-all/amerta/blob/mai
 
 > **blockType**: `"themeShopNewsletterBlock"`
 
-Defined in: [payload-types.ts:1694](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1694)
+Defined in: [payload-types.ts:1689](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1689)
 
 ***
 
@@ -60,7 +60,7 @@ Defined in: [payload-types.ts:1694](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **formText**: \{\[`k`: `string`\]: `unknown`; `root`: \{ `children`: \{\[`k`: `string`\]: `unknown`; `type`: `any`; `version`: `number`; \}[]; `direction`: `"rtl"` \| `"ltr"` \| `null`; `format`: `""` \| `"center"` \| `"left"` \| `"start"` \| `"right"` \| `"end"` \| `"justify"`; `indent`: `number`; `type`: `string`; `version`: `number`; \}; \} \| `null`
 
-Defined in: [payload-types.ts:1677](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1677)
+Defined in: [payload-types.ts:1672](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1672)
 
 ***
 
@@ -68,7 +68,7 @@ Defined in: [payload-types.ts:1677](https://github.com/n-for-all/amerta/blob/mai
 
 > **headline**: \{\[`k`: `string`\]: `unknown`; `root`: \{ `children`: \{\[`k`: `string`\]: `unknown`; `type`: `any`; `version`: `number`; \}[]; `direction`: `"rtl"` \| `"ltr"` \| `null`; `format`: `""` \| `"center"` \| `"left"` \| `"start"` \| `"right"` \| `"end"` \| `"justify"`; `indent`: `number`; `type`: `string`; `version`: `number`; \}; \}
 
-Defined in: [payload-types.ts:1654](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1654)
+Defined in: [payload-types.ts:1649](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1649)
 
 #### Index Signature
 
@@ -112,7 +112,7 @@ Defined in: [payload-types.ts:1654](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **hideOnFrontend**: `boolean` \| `null`
 
-Defined in: [payload-types.ts:1653](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1653)
+Defined in: [payload-types.ts:1648](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1648)
 
 Toggle to hide this section from the live website.
 
@@ -122,4 +122,4 @@ Toggle to hide this section from the live website.
 
 > `optional` **id**: `string` \| `null`
 
-Defined in: [payload-types.ts:1692](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1692)
+Defined in: [payload-types.ts:1687](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1687)

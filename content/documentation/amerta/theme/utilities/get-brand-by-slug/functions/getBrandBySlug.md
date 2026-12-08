@@ -11,7 +11,7 @@ layout: docs
 
 # Function: getBrandBySlug()
 
-> **getBrandBySlug**(`slug`, `locale`, `enabled?`): `Promise`\<`ProductBrand` \| `null`\>
+> **getBrandBySlug**(`slug`, `locale`, `enabled?`): `Promise`\<[`ProductBrand`](../../../../../payload-types/interfaces/ProductBrand.md) \| `null`\>
 
 Defined in: [amerta/theme/utilities/get-brand-by-slug.ts:5](https://github.com/n-for-all/amerta/blob/main/src/amerta/theme/utilities/get-brand-by-slug.ts#L5)
 
@@ -25,4 +25,4 @@ Defined in: [amerta/theme/utilities/get-brand-by-slug.ts:5](https://github.com/n
 
 ## Returns
 
-`Promise`\<`ProductBrand` \| `null`\>
+`Promise`\<[`ProductBrand`](../../../../../payload-types/interfaces/ProductBrand.md) \| `null`\>

@@ -11,7 +11,7 @@ layout: docs
 
 # Function: getAllSalesChannels()
 
-> **getAllSalesChannels**(`enabledOnly?`): `Promise`\<`SalesChannel`[]\>
+> **getAllSalesChannels**(`enabledOnly?`): `Promise`\<[`SalesChannel`](../../../../../payload-types/interfaces/SalesChannel.md)[]\>
 
 Defined in: [amerta/theme/utilities/get-all-sales-channels.ts:4](https://github.com/n-for-all/amerta/blob/main/src/amerta/theme/utilities/get-all-sales-channels.ts#L4)
 
@@ -23,4 +23,4 @@ Defined in: [amerta/theme/utilities/get-all-sales-channels.ts:4](https://github.
 
 ## Returns
 
-`Promise`\<`SalesChannel`[]\>
+`Promise`\<[`SalesChannel`](../../../../../payload-types/interfaces/SalesChannel.md)[]\>

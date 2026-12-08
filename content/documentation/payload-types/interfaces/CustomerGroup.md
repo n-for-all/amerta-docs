@@ -11,7 +11,7 @@ layout: docs
 
 # Interface: CustomerGroup
 
-Defined in: [payload-types.ts:2597](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2597)
+Defined in: [payload-types.ts:2601](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2601)
 
 This interface was referenced by `Config`'s JSON-Schema
 via the `definition` "customer-groups".
@@ -22,7 +22,7 @@ via the `definition` "customer-groups".
 
 > **createdAt**: `string`
 
-Defined in: [payload-types.ts:2601](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2601)
+Defined in: [payload-types.ts:2605](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2605)
 
 ***
 
@@ -30,7 +30,7 @@ Defined in: [payload-types.ts:2601](https://github.com/n-for-all/amerta/blob/mai
 
 > **id**: `string`
 
-Defined in: [payload-types.ts:2598](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2598)
+Defined in: [payload-types.ts:2602](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2602)
 
 ***
 
@@ -38,7 +38,7 @@ Defined in: [payload-types.ts:2598](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **name**: `string` \| `null`
 
-Defined in: [payload-types.ts:2599](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2599)
+Defined in: [payload-types.ts:2603](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2603)
 
 ***
 
@@ -46,4 +46,4 @@ Defined in: [payload-types.ts:2599](https://github.com/n-for-all/amerta/blob/mai
 
 > **updatedAt**: `string`
 
-Defined in: [payload-types.ts:2600](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2600)
+Defined in: [payload-types.ts:2604](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2604)

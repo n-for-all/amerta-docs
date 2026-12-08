@@ -11,7 +11,7 @@ layout: docs
 
 # Interface: ThemeShopBannerBlock
 
-Defined in: [payload-types.ts:1538](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1538)
+Defined in: [payload-types.ts:1533](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1533)
 
 This interface was referenced by `Config`'s JSON-Schema
 via the `definition` "ThemeShopBannerBlock".
@@ -22,7 +22,7 @@ via the `definition` "ThemeShopBannerBlock".
 
 > `optional` **blockName**: `string` \| `null`
 
-Defined in: [payload-types.ts:1556](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1556)
+Defined in: [payload-types.ts:1551](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1551)
 
 ***
 
@@ -30,7 +30,7 @@ Defined in: [payload-types.ts:1556](https://github.com/n-for-all/amerta/blob/mai
 
 > **blockType**: `"themeShopBanner"`
 
-Defined in: [payload-types.ts:1557](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1557)
+Defined in: [payload-types.ts:1552](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1552)
 
 ***
 
@@ -38,7 +38,7 @@ Defined in: [payload-types.ts:1557](https://github.com/n-for-all/amerta/blob/mai
 
 > **content**: \{\[`k`: `string`\]: `unknown`; `root`: \{ `children`: \{\[`k`: `string`\]: `unknown`; `type`: `any`; `version`: `number`; \}[]; `direction`: `"rtl"` \| `"ltr"` \| `null`; `format`: `""` \| `"center"` \| `"left"` \| `"start"` \| `"right"` \| `"end"` \| `"justify"`; `indent`: `number`; `type`: `string`; `version`: `number`; \}; \}
 
-Defined in: [payload-types.ts:1540](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1540)
+Defined in: [payload-types.ts:1535](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1535)
 
 #### Index Signature
 
@@ -82,7 +82,7 @@ Defined in: [payload-types.ts:1540](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **id**: `string` \| `null`
 
-Defined in: [payload-types.ts:1555](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1555)
+Defined in: [payload-types.ts:1550](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1550)
 
 ***
 
@@ -90,4 +90,4 @@ Defined in: [payload-types.ts:1555](https://github.com/n-for-all/amerta/blob/mai
 
 > **style**: `"success"` \| `"error"` \| `"info"` \| `"warning"`
 
-Defined in: [payload-types.ts:1539](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1539)
+Defined in: [payload-types.ts:1534](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1534)

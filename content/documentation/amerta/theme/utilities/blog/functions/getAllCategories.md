@@ -11,9 +11,9 @@ layout: docs
 
 # Function: getAllCategories()
 
-> **getAllCategories**(`locale?`): `Promise`\<`Category`[]\>
+> **getAllCategories**(`locale?`): `Promise`\<[`Category`](../../../../../payload-types/interfaces/Category.md)[]\>
 
-Defined in: [amerta/theme/utilities/blog.ts:101](https://github.com/n-for-all/amerta/blob/main/src/amerta/theme/utilities/blog.ts#L101)
+Defined in: [amerta/theme/utilities/blog.ts:106](https://github.com/n-for-all/amerta/blob/main/src/amerta/theme/utilities/blog.ts#L106)
 
 Retrieves all published categories.
 
@@ -25,7 +25,7 @@ Retrieves all published categories.
 
 ## Returns
 
-`Promise`\<`Category`[]\>
+`Promise`\<[`Category`](../../../../../payload-types/interfaces/Category.md)[]\>
 
 Array of all categories.
 

@@ -13,7 +13,7 @@ layout: docs
 
 > **getCartHandler**(`req`): `Promise`\<`Response`\>
 
-Defined in: [amerta/payload/collections/Cart/handlers/get-cart.ts:10](https://github.com/n-for-all/amerta/blob/main/src/amerta/payload/collections/Cart/handlers/get-cart.ts#L10)
+Defined in: [amerta/payload/collections/Cart/handlers/get-cart.ts:11](https://github.com/n-for-all/amerta/blob/main/src/amerta/payload/collections/Cart/handlers/get-cart.ts#L11)
 
 ## Parameters
 

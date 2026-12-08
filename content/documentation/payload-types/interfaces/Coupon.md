@@ -11,7 +11,7 @@ layout: docs
 
 # Interface: Coupon
 
-Defined in: [payload-types.ts:2977](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2977)
+Defined in: [payload-types.ts:2981](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2981)
 
 This interface was referenced by `Config`'s JSON-Schema
 via the `definition` "coupons".
@@ -22,7 +22,7 @@ via the `definition` "coupons".
 
 > **applicability**: `"all"` \| `"specific_customers"` \| `"customer_groups"`
 
-Defined in: [payload-types.ts:2998](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2998)
+Defined in: [payload-types.ts:3002](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3002)
 
 Who can use this coupon
 
@@ -32,7 +32,7 @@ Who can use this coupon
 
 > **canCombineWithProductDiscounts**: `boolean`
 
-Defined in: [payload-types.ts:3014](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3014)
+Defined in: [payload-types.ts:3018](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3018)
 
 Allow this coupon to be combined with product discounts
 
@@ -42,7 +42,7 @@ Allow this coupon to be combined with product discounts
 
 > **code**: `string`
 
-Defined in: [payload-types.ts:2982](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2982)
+Defined in: [payload-types.ts:2986](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2986)
 
 Coupon code (e.g., SUMMER20)
 
@@ -52,7 +52,7 @@ Coupon code (e.g., SUMMER20)
 
 > **createdAt**: `string`
 
-Defined in: [payload-types.ts:3040](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3040)
+Defined in: [payload-types.ts:3044](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3044)
 
 ***
 
@@ -60,7 +60,7 @@ Defined in: [payload-types.ts:3040](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **customerGroups**: (`string` \| [`CustomerGroup`](CustomerGroup.md))[] \| `null`
 
-Defined in: [payload-types.ts:3006](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3006)
+Defined in: [payload-types.ts:3010](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3010)
 
 Select customer groups that can use this coupon
 
@@ -70,7 +70,7 @@ Select customer groups that can use this coupon
 
 > `optional` **customers**: (`string` \| [`User`](User.md))[] \| `null`
 
-Defined in: [payload-types.ts:3002](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3002)
+Defined in: [payload-types.ts:3006](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3006)
 
 Select specific customers who can use this coupon
 
@@ -80,7 +80,7 @@ Select specific customers who can use this coupon
 
 > `optional` **description**: `string` \| `null`
 
-Defined in: [payload-types.ts:2986](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2986)
+Defined in: [payload-types.ts:2990](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2990)
 
 Internal description of the coupon
 
@@ -90,7 +90,7 @@ Internal description of the coupon
 
 > **discountType**: `"fixed"` \| `"percentage"`
 
-Defined in: [payload-types.ts:2990](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2990)
+Defined in: [payload-types.ts:2994](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2994)
 
 Type of discount
 
@@ -100,7 +100,7 @@ Type of discount
 
 > **discountValue**: `number`
 
-Defined in: [payload-types.ts:2994](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2994)
+Defined in: [payload-types.ts:2998](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2998)
 
 Discount amount (fixed currency) or percentage (0-100)
 
@@ -110,7 +110,7 @@ Discount amount (fixed currency) or percentage (0-100)
 
 > `optional` **expiryDate**: `string` \| `null`
 
-Defined in: [payload-types.ts:3038](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3038)
+Defined in: [payload-types.ts:3042](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3042)
 
 Date when coupon expires (leave empty for no expiry)
 
@@ -120,7 +120,7 @@ Date when coupon expires (leave empty for no expiry)
 
 > **id**: `string`
 
-Defined in: [payload-types.ts:2978](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2978)
+Defined in: [payload-types.ts:2982](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2982)
 
 ***
 
@@ -128,7 +128,7 @@ Defined in: [payload-types.ts:2978](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **minimumPurchase**: `number` \| `null`
 
-Defined in: [payload-types.ts:3010](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3010)
+Defined in: [payload-types.ts:3014](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3014)
 
 Minimum cart total to apply coupon (leave empty for no minimum)
 
@@ -138,7 +138,7 @@ Minimum cart total to apply coupon (leave empty for no minimum)
 
 > **startDate**: `string`
 
-Defined in: [payload-types.ts:3034](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3034)
+Defined in: [payload-types.ts:3038](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3038)
 
 Date when coupon becomes active
 
@@ -148,7 +148,7 @@ Date when coupon becomes active
 
 > **status**: `"active"` \| `"inactive"` \| `"expired"`
 
-Defined in: [payload-types.ts:3030](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3030)
+Defined in: [payload-types.ts:3034](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3034)
 
 Coupon status
 
@@ -158,7 +158,7 @@ Coupon status
 
 > **timesUsed**: `number`
 
-Defined in: [payload-types.ts:3026](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3026)
+Defined in: [payload-types.ts:3030](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3030)
 
 Number of times this coupon has been used
 
@@ -168,7 +168,7 @@ Number of times this coupon has been used
 
 > **updatedAt**: `string`
 
-Defined in: [payload-types.ts:3039](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3039)
+Defined in: [payload-types.ts:3043](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3043)
 
 ***
 
@@ -176,7 +176,7 @@ Defined in: [payload-types.ts:3039](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **usageLimit**: `number` \| `null`
 
-Defined in: [payload-types.ts:3018](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3018)
+Defined in: [payload-types.ts:3022](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3022)
 
 Total number of times coupon can be used (leave empty for unlimited)
 
@@ -186,6 +186,6 @@ Total number of times coupon can be used (leave empty for unlimited)
 
 > `optional` **usagePerCustomer**: `number` \| `null`
 
-Defined in: [payload-types.ts:3022](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3022)
+Defined in: [payload-types.ts:3026](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3026)
 
 How many times a single customer can use this coupon

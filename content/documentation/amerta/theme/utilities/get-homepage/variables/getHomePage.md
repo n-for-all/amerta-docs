@@ -11,7 +11,7 @@ layout: docs
 
 # Variable: getHomePage()
 
-> `const` **getHomePage**: (`locale?`) => `Promise`\<`Page` \| `null`\>
+> `const` **getHomePage**: (`locale?`) => `Promise`\<[`Page`](../../../../../payload-types/interfaces/Page.md) \| `null`\>
 
 Defined in: [amerta/theme/utilities/get-homepage.ts:7](https://github.com/n-for-all/amerta/blob/main/src/amerta/theme/utilities/get-homepage.ts#L7)
 
@@ -23,4 +23,4 @@ Defined in: [amerta/theme/utilities/get-homepage.ts:7](https://github.com/n-for-
 
 ## Returns
 
-`Promise`\<`Page` \| `null`\>
+`Promise`\<[`Page`](../../../../../payload-types/interfaces/Page.md) \| `null`\>

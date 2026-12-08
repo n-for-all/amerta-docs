@@ -11,7 +11,7 @@ layout: docs
 
 # Interface: ThemeShopBenefitsBlock
 
-Defined in: [payload-types.ts:2012](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2012)
+Defined in: [payload-types.ts:2007](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2007)
 
 This interface was referenced by `Config`'s JSON-Schema
 via the `definition` "ThemeShopBenefitsBlock".
@@ -22,7 +22,7 @@ via the `definition` "ThemeShopBenefitsBlock".
 
 > `optional` **blockName**: `string` \| `null`
 
-Defined in: [payload-types.ts:2026](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2026)
+Defined in: [payload-types.ts:2021](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2021)
 
 ***
 
@@ -30,7 +30,7 @@ Defined in: [payload-types.ts:2026](https://github.com/n-for-all/amerta/blob/mai
 
 > **blockType**: `"themeShopBenefitsBlock"`
 
-Defined in: [payload-types.ts:2027](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2027)
+Defined in: [payload-types.ts:2022](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2022)
 
 ***
 
@@ -38,7 +38,7 @@ Defined in: [payload-types.ts:2027](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **hideOnFrontend**: `boolean` \| `null`
 
-Defined in: [payload-types.ts:2016](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2016)
+Defined in: [payload-types.ts:2011](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2011)
 
 Toggle to hide this section from the live website.
 
@@ -48,7 +48,7 @@ Toggle to hide this section from the live website.
 
 > `optional` **id**: `string` \| `null`
 
-Defined in: [payload-types.ts:2025](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2025)
+Defined in: [payload-types.ts:2020](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2020)
 
 ***
 
@@ -56,4 +56,4 @@ Defined in: [payload-types.ts:2025](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **items**: \{ `description`: `string`; `icon?`: `string` \| `null`; `id?`: `string` \| `null`; `title`: `string`; \}[] \| `null`
 
-Defined in: [payload-types.ts:2017](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2017)
+Defined in: [payload-types.ts:2012](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2012)

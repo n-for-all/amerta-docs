@@ -1,6 +1,8 @@
 // @ts-check
 import { ReflectionKind, Application } from "typedoc";
 import { MarkdownPageEvent } from "typedoc-plugin-markdown";
+import { writeFile } from "node:fs/promises";
+import path from "node:path";
 
 /**
  * Convert camelCase to Title Case (e.g., addToCart -> Add To Cart, JSONParser -> JSON Parser)
@@ -19,6 +21,11 @@ function camelToTitleCase(str) {
  * @param {import('typedoc-plugin-markdown').MarkdownApplication} app
  */
 export function load(app) {
+  // TypeDoc empties the output folder on every run, so write the sidebar tab definition back afterwards.
+  app.renderer.postRenderAsyncJobs.push(async () => {
+    const meta = { title: "Reference", description: "Generated from the source code", icon: "Code", root: true };
+    await writeFile(path.join(app.options.getValue("out"), "meta.json"), JSON.stringify(meta, null, 2) + "\n");
+  });
   app.converter.on("end", (context) => {
     const project = context.project;
 

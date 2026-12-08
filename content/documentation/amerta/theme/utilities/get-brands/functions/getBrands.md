@@ -11,7 +11,7 @@ layout: docs
 
 # Function: getBrands()
 
-> **getBrands**(`__namedParameters`, `salesChannel`): `Promise`\<`PaginatedDocs`\<`ProductBrand`\>\>
+> **getBrands**(`__namedParameters`, `salesChannel`): `Promise`\<`PaginatedDocs`\<[`ProductBrand`](../../../../../payload-types/interfaces/ProductBrand.md)\>\>
 
 Defined in: [amerta/theme/utilities/get-brands.ts:6](https://github.com/n-for-all/amerta/blob/main/src/amerta/theme/utilities/get-brands.ts#L6)
 
@@ -27,4 +27,4 @@ Defined in: [amerta/theme/utilities/get-brands.ts:6](https://github.com/n-for-al
 
 ## Returns
 
-`Promise`\<`PaginatedDocs`\<`ProductBrand`\>\>
+`Promise`\<`PaginatedDocs`\<[`ProductBrand`](../../../../../payload-types/interfaces/ProductBrand.md)\>\>

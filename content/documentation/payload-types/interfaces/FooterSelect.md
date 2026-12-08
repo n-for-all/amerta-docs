@@ -11,7 +11,7 @@ layout: docs
 
 # Interface: FooterSelect\<T\>
 
-Defined in: [payload-types.ts:6193](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L6193)
+Defined in: [payload-types.ts:6292](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L6292)
 
 This interface was referenced by `Config`'s JSON-Schema
 via the `definition` "footer_select".
@@ -28,7 +28,7 @@ via the `definition` "footer_select".
 
 > `optional` **className**: `T`
 
-Defined in: [payload-types.ts:6238](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L6238)
+Defined in: [payload-types.ts:6337](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L6337)
 
 ***
 
@@ -36,7 +36,7 @@ Defined in: [payload-types.ts:6238](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **copyright**: `T`
 
-Defined in: [payload-types.ts:6237](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L6237)
+Defined in: [payload-types.ts:6336](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L6336)
 
 ***
 
@@ -44,7 +44,7 @@ Defined in: [payload-types.ts:6237](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **createdAt**: `T`
 
-Defined in: [payload-types.ts:6240](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L6240)
+Defined in: [payload-types.ts:6339](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L6339)
 
 ***
 
@@ -52,7 +52,7 @@ Defined in: [payload-types.ts:6240](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **description**: `T`
 
-Defined in: [payload-types.ts:6198](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L6198)
+Defined in: [payload-types.ts:6297](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L6297)
 
 ***
 
@@ -60,7 +60,7 @@ Defined in: [payload-types.ts:6198](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **footerBottomMenu**: `T` \| \{ `menu?`: `T`; \}
 
-Defined in: [payload-types.ts:6217](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L6217)
+Defined in: [payload-types.ts:6316](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L6316)
 
 ***
 
@@ -68,7 +68,7 @@ Defined in: [payload-types.ts:6217](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **footerButton**: `T` \| \{ `appearance?`: `T`; `label?`: `T`; `newTab?`: `T`; `reference?`: `T`; `size?`: `T`; `type?`: `T`; `url?`: `T`; \}
 
-Defined in: [payload-types.ts:6199](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L6199)
+Defined in: [payload-types.ts:6298](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L6298)
 
 ***
 
@@ -76,7 +76,7 @@ Defined in: [payload-types.ts:6199](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **footerForm**: `T` \| \{ `description?`: `T`; `enable?`: `T`; `form?`: `T`; `title?`: `T`; \}
 
-Defined in: [payload-types.ts:6222](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L6222)
+Defined in: [payload-types.ts:6321](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L6321)
 
 ***
 
@@ -84,7 +84,7 @@ Defined in: [payload-types.ts:6222](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **footerMenus**: `T` \| \{ `id?`: `T`; `menu?`: `T`; `title?`: `T`; \}
 
-Defined in: [payload-types.ts:6210](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L6210)
+Defined in: [payload-types.ts:6309](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L6309)
 
 ***
 
@@ -92,7 +92,7 @@ Defined in: [payload-types.ts:6210](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **globalType**: `T`
 
-Defined in: [payload-types.ts:6241](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L6241)
+Defined in: [payload-types.ts:6340](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L6340)
 
 ***
 
@@ -100,7 +100,7 @@ Defined in: [payload-types.ts:6241](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **logoClassName**: `T`
 
-Defined in: [payload-types.ts:6197](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L6197)
+Defined in: [payload-types.ts:6296](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L6296)
 
 ***
 
@@ -108,7 +108,7 @@ Defined in: [payload-types.ts:6197](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **logoDark**: `T`
 
-Defined in: [payload-types.ts:6196](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L6196)
+Defined in: [payload-types.ts:6295](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L6295)
 
 ***
 
@@ -116,7 +116,7 @@ Defined in: [payload-types.ts:6196](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **logoLight**: `T`
 
-Defined in: [payload-types.ts:6195](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L6195)
+Defined in: [payload-types.ts:6294](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L6294)
 
 ***
 
@@ -124,7 +124,7 @@ Defined in: [payload-types.ts:6195](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **socialMedia**: `T` \| \{ `id?`: `T`; `platform?`: `T`; `url?`: `T`; \}
 
-Defined in: [payload-types.ts:6230](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L6230)
+Defined in: [payload-types.ts:6329](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L6329)
 
 ***
 
@@ -132,7 +132,7 @@ Defined in: [payload-types.ts:6230](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **title**: `T`
 
-Defined in: [payload-types.ts:6194](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L6194)
+Defined in: [payload-types.ts:6293](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L6293)
 
 ***
 
@@ -140,4 +140,4 @@ Defined in: [payload-types.ts:6194](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **updatedAt**: `T`
 
-Defined in: [payload-types.ts:6239](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L6239)
+Defined in: [payload-types.ts:6338](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L6338)

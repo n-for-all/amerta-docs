@@ -13,7 +13,7 @@ layout: docs
 
 > **removeCartItem**(`req`): `Promise`\<`Response`\>
 
-Defined in: [amerta/payload/collections/Cart/handlers/remove-cart-item.ts:19](https://github.com/n-for-all/amerta/blob/main/src/amerta/payload/collections/Cart/handlers/remove-cart-item.ts#L19)
+Defined in: [amerta/payload/collections/Cart/handlers/remove-cart-item.ts:18](https://github.com/n-for-all/amerta/blob/main/src/amerta/payload/collections/Cart/handlers/remove-cart-item.ts#L18)
 
 ## Parameters
 

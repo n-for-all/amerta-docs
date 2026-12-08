@@ -11,9 +11,9 @@ layout: docs
 
 # Function: getTagBySlug()
 
-> **getTagBySlug**(`slug`, `locale?`): `Promise`\<`Tag` \| `null`\>
+> **getTagBySlug**(`slug`, `locale?`): `Promise`\<[`Tag`](../../../../../payload-types/interfaces/Tag.md) \| `null`\>
 
-Defined in: [amerta/theme/utilities/blog.ts:191](https://github.com/n-for-all/amerta/blob/main/src/amerta/theme/utilities/blog.ts#L191)
+Defined in: [amerta/theme/utilities/blog.ts:196](https://github.com/n-for-all/amerta/blob/main/src/amerta/theme/utilities/blog.ts#L196)
 
 Retrieves a tag by its slug.
 
@@ -26,7 +26,7 @@ Retrieves a tag by its slug.
 
 ## Returns
 
-`Promise`\<`Tag` \| `null`\>
+`Promise`\<[`Tag`](../../../../../payload-types/interfaces/Tag.md) \| `null`\>
 
 The tag or null if not found.
 

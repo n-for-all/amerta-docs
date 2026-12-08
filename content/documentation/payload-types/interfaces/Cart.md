@@ -11,7 +11,7 @@ layout: docs
 
 # Interface: Cart
 
-Defined in: [payload-types.ts:2912](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2912)
+Defined in: [payload-types.ts:2916](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2916)
 
 This interface was referenced by `Config`'s JSON-Schema
 via the `definition` "cart".
@@ -22,7 +22,7 @@ via the `definition` "cart".
 
 > `optional` **appliedCoupon**: `string` \| [`Coupon`](Coupon.md) \| `null`
 
-Defined in: [payload-types.ts:2965](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2965)
+Defined in: [payload-types.ts:2969](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2969)
 
 Applied coupon code
 
@@ -32,7 +32,7 @@ Applied coupon code
 
 > `optional` **appliedRules**: (`string` \| [`CartRule`](CartRule.md))[] \| `null`
 
-Defined in: [payload-types.ts:2969](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2969)
+Defined in: [payload-types.ts:2973](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2973)
 
 Applied cart rules
 
@@ -42,7 +42,7 @@ Applied cart rules
 
 > **cartId**: `string`
 
-Defined in: [payload-types.ts:2945](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2945)
+Defined in: [payload-types.ts:2949](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2949)
 
 Unique cart identifier (generated automatically)
 
@@ -52,7 +52,7 @@ Unique cart identifier (generated automatically)
 
 > **createdAt**: `string`
 
-Defined in: [payload-types.ts:2971](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2971)
+Defined in: [payload-types.ts:2975](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2975)
 
 ***
 
@@ -60,7 +60,7 @@ Defined in: [payload-types.ts:2971](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **customer**: `string` \| [`Customer`](Customer.md) \| `null`
 
-Defined in: [payload-types.ts:2949](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2949)
+Defined in: [payload-types.ts:2953](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2953)
 
 Customer linked when logged in
 
@@ -70,7 +70,7 @@ Customer linked when logged in
 
 > **expiryDate**: `string`
 
-Defined in: [payload-types.ts:2961](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2961)
+Defined in: [payload-types.ts:2965](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2965)
 
 Date when cart expires and becomes abandoned
 
@@ -80,7 +80,7 @@ Date when cart expires and becomes abandoned
 
 > **id**: `string`
 
-Defined in: [payload-types.ts:2913](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2913)
+Defined in: [payload-types.ts:2917](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2917)
 
 ***
 
@@ -88,7 +88,7 @@ Defined in: [payload-types.ts:2913](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **items**: \{ `id?`: `string` \| `null`; `price`: `number`; `product`: `string` \| [`Product`](Product.md); `quantity`: `number`; `salePrice?`: `number` \| `null`; `variantOptions?`: \{ `id?`: `string` \| `null`; `option`: `string` \| [`ProductOption`](ProductOption.md); `value`: `string`; \}[] \| `null`; \}[] \| `null`
 
-Defined in: [payload-types.ts:2914](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2914)
+Defined in: [payload-types.ts:2918](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2918)
 
 ***
 
@@ -96,7 +96,7 @@ Defined in: [payload-types.ts:2914](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **sessionId**: `string` \| `null`
 
-Defined in: [payload-types.ts:2953](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2953)
+Defined in: [payload-types.ts:2957](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2957)
 
 Unique session identifier for anonymous carts
 
@@ -104,9 +104,9 @@ Unique session identifier for anonymous carts
 
 ### status
 
-> **status**: `"active"` \| `"completed"` \| `"abandoned"`
+> **status**: `"active"` \| `"abandoned"` \| `"completed"`
 
-Defined in: [payload-types.ts:2957](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2957)
+Defined in: [payload-types.ts:2961](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2961)
 
 Cart status
 
@@ -116,4 +116,4 @@ Cart status
 
 > **updatedAt**: `string`
 
-Defined in: [payload-types.ts:2970](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2970)
+Defined in: [payload-types.ts:2974](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2974)

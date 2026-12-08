@@ -11,7 +11,7 @@ layout: docs
 
 # Variable: getPageBySlug()
 
-> `const` **getPageBySlug**: (`__namedParameters`) => `Promise`\<`Page` \| `null`\>
+> `const` **getPageBySlug**: (`__namedParameters`) => `Promise`\<[`Page`](../../../../../payload-types/interfaces/Page.md) \| `null`\>
 
 Defined in: [amerta/theme/utilities/get-page-by-slug.ts:7](https://github.com/n-for-all/amerta/blob/main/src/amerta/theme/utilities/get-page-by-slug.ts#L7)
 
@@ -25,4 +25,4 @@ Defined in: [amerta/theme/utilities/get-page-by-slug.ts:7](https://github.com/n-
 
 ## Returns
 
-`Promise`\<`Page` \| `null`\>
+`Promise`\<[`Page`](../../../../../payload-types/interfaces/Page.md) \| `null`\>

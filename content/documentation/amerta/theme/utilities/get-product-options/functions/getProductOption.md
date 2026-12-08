@@ -13,7 +13,7 @@ layout: docs
 
 > **getProductOption**(`optionId`): `Promise`\<[`ProductOption`](../../../../../payload-types/interfaces/ProductOption.md) \| `null`\>
 
-Defined in: [amerta/theme/utilities/get-product-options.ts:36](https://github.com/n-for-all/amerta/blob/main/src/amerta/theme/utilities/get-product-options.ts#L36)
+Defined in: [amerta/theme/utilities/get-product-options.ts:39](https://github.com/n-for-all/amerta/blob/main/src/amerta/theme/utilities/get-product-options.ts#L39)
 
 Fetches a single product option by ID
 

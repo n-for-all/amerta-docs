@@ -13,11 +13,11 @@ export function getMDXComponents(components?: MDXComponents): MDXComponents {
       if (isExternal) {
         // Use standard HTML img for external badges to skip width/height requirements
         // eslint-disable-next-line @next/next/no-img-element
-        return <img {...(props as any)} className="inline-block mr-1" />;
+        return <img {...(props)} className="inline-block mr-1" />;
       }
 
       // Use ImageZoom for internal/local images
-      return <ImageZoom {...(props as any)} />;
+      return <ImageZoom {...(props)} />;
     },
     ...components,
   };

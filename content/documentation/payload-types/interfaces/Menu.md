@@ -11,7 +11,7 @@ layout: docs
 
 # Interface: Menu
 
-Defined in: [payload-types.ts:2794](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2794)
+Defined in: [payload-types.ts:2798](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2798)
 
 This interface was referenced by `Config`'s JSON-Schema
 via the `definition` "menu".
@@ -22,7 +22,7 @@ via the `definition` "menu".
 
 > **createdAt**: `string`
 
-Defined in: [payload-types.ts:2843](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2843)
+Defined in: [payload-types.ts:2847](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2847)
 
 ***
 
@@ -30,7 +30,7 @@ Defined in: [payload-types.ts:2843](https://github.com/n-for-all/amerta/blob/mai
 
 > **id**: `string`
 
-Defined in: [payload-types.ts:2795](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2795)
+Defined in: [payload-types.ts:2799](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2799)
 
 ***
 
@@ -38,7 +38,7 @@ Defined in: [payload-types.ts:2795](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **navItems**: \{ `id?`: `string` \| `null`; `link`: \{ `label`: `string`; `newTab?`: `boolean` \| `null`; `reference?`: \{ `relationTo`: `"pages"`; `value`: `string` \| [`Page`](Page.md); \} \| \{ `relationTo`: `"posts"`; `value`: `string` \| [`Post`](Post.md); \} \| \{ `relationTo`: `"categories"`; `value`: `string` \| [`Category`](Category.md); \} \| \{ `relationTo`: `"products"`; `value`: `string` \| [`Product`](Product.md); \} \| \{ `relationTo`: `"collections"`; `value`: `string` \| [`Collection`](Collection.md); \} \| \{ `relationTo`: `"product-brands"`; `value`: `string` \| [`ProductBrand`](ProductBrand.md); \} \| `null`; `type?`: `"custom"` \| `"reference"` \| `null`; `url?`: `string` \| `null`; \}; \}[] \| `null`
 
-Defined in: [payload-types.ts:2803](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2803)
+Defined in: [payload-types.ts:2807](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2807)
 
 Use {locale} in custom URLs to have them adapt based on the current locale
 
@@ -48,7 +48,7 @@ Use {locale} in custom URLs to have them adapt based on the current locale
 
 > `optional` **publishedOn**: `string` \| `null`
 
-Defined in: [payload-types.ts:2799](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2799)
+Defined in: [payload-types.ts:2803](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2803)
 
 ***
 
@@ -56,7 +56,7 @@ Defined in: [payload-types.ts:2799](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **slug**: `string` \| `null`
 
-Defined in: [payload-types.ts:2797](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2797)
+Defined in: [payload-types.ts:2801](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2801)
 
 ***
 
@@ -64,7 +64,7 @@ Defined in: [payload-types.ts:2797](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **slugLock**: `boolean` \| `null`
 
-Defined in: [payload-types.ts:2798](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2798)
+Defined in: [payload-types.ts:2802](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2802)
 
 ***
 
@@ -72,7 +72,7 @@ Defined in: [payload-types.ts:2798](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **title**: `string` \| `null`
 
-Defined in: [payload-types.ts:2796](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2796)
+Defined in: [payload-types.ts:2800](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2800)
 
 ***
 
@@ -80,4 +80,4 @@ Defined in: [payload-types.ts:2796](https://github.com/n-for-all/amerta/blob/mai
 
 > **updatedAt**: `string`
 
-Defined in: [payload-types.ts:2842](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2842)
+Defined in: [payload-types.ts:2846](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2846)

@@ -11,7 +11,7 @@ layout: docs
 
 # Function: getProductPrice()
 
-> **getProductPrice**(`product`, `variantOptions?`): \{ `price`: `number`; `salePrice`: `number` \| `null`; `type`: `string`; \}
+> **getProductPrice**(`product`, `variantOptions?`, `options?`): \{ `price`: `number`; `salePrice`: `number` \| `null`; `type`: `string`; \}
 
 Defined in: [amerta/theme/utilities/get-product-price.ts:4](https://github.com/n-for-all/amerta/blob/main/src/amerta/theme/utilities/get-product-price.ts#L4)
 
@@ -21,6 +21,7 @@ Defined in: [amerta/theme/utilities/get-product-price.ts:4](https://github.com/n
 | ------ | ------ |
 | `product` | [`Product`](../../../../../payload-types/interfaces/Product.md) |
 | `variantOptions?` | \{ `option`: `string` \| [`ProductOption`](../../../../../payload-types/interfaces/ProductOption.md); `value`: `string`; \}[] |
+| `options?` | [`ProductOption`](../../../../../payload-types/interfaces/ProductOption.md)[] |
 
 ## Returns
 

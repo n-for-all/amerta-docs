@@ -11,7 +11,7 @@ layout: docs
 
 # Interface: Footer
 
-Defined in: [payload-types.ts:5515](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5515)
+Defined in: [payload-types.ts:5945](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5945)
 
 This interface was referenced by `Config`'s JSON-Schema
 via the `definition` "footer".
@@ -22,7 +22,7 @@ via the `definition` "footer".
 
 > `optional` **className**: `string` \| `null`
 
-Defined in: [payload-types.ts:5633](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5633)
+Defined in: [payload-types.ts:6063](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L6063)
 
 Custom CSS classes to apply to the footer element
 
@@ -32,7 +32,7 @@ Custom CSS classes to apply to the footer element
 
 > `optional` **copyright**: `string` \| `null`
 
-Defined in: [payload-types.ts:5629](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5629)
+Defined in: [payload-types.ts:6059](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L6059)
 
 Copyright notice displayed at the bottom of the footer
 
@@ -42,7 +42,7 @@ Copyright notice displayed at the bottom of the footer
 
 > `optional` **createdAt**: `string` \| `null`
 
-Defined in: [payload-types.ts:5635](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5635)
+Defined in: [payload-types.ts:6065](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L6065)
 
 ***
 
@@ -50,7 +50,7 @@ Defined in: [payload-types.ts:5635](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **description**: `string` \| `null`
 
-Defined in: [payload-types.ts:5536](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5536)
+Defined in: [payload-types.ts:5966](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5966)
 
 Description text to display under the logo
 
@@ -60,7 +60,7 @@ Description text to display under the logo
 
 > `optional` **footerBottomMenu**: \{ `menu?`: `string` \| [`Menu`](Menu.md) \| `null`; \}
 
-Defined in: [payload-types.ts:5592](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5592)
+Defined in: [payload-types.ts:6022](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L6022)
 
 #### menu?
 
@@ -74,7 +74,7 @@ Select a menu to display in this footer section
 
 > `optional` **footerButton**: \{ `appearance?`: `"default"` \| `"link"` \| `"outline"` \| `"destructive"` \| `"ghost"` \| `"secondary"` \| `null`; `label?`: `string` \| `null`; `newTab?`: `boolean` \| `null`; `reference?`: \{ `relationTo`: `"pages"`; `value`: `string` \| [`Page`](Page.md); \} \| \{ `relationTo`: `"posts"`; `value`: `string` \| [`Post`](Post.md); \} \| \{ `relationTo`: `"categories"`; `value`: `string` \| [`Category`](Category.md); \} \| \{ `relationTo`: `"products"`; `value`: `string` \| [`Product`](Product.md); \} \| \{ `relationTo`: `"collections"`; `value`: `string` \| [`Collection`](Collection.md); \} \| \{ `relationTo`: `"product-brands"`; `value`: `string` \| [`ProductBrand`](ProductBrand.md); \} \| `null`; `size?`: `"default"` \| `"sm"` \| `"lg"` \| `"xs"` \| `null`; `type?`: `"custom"` \| `"reference"` \| `null`; `url?`: `string` \| `null`; \}
 
-Defined in: [payload-types.ts:5537](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5537)
+Defined in: [payload-types.ts:5967](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5967)
 
 #### appearance?
 
@@ -116,7 +116,7 @@ use {locale} to insert the current locale code into the URL
 
 > `optional` **footerForm**: \{ `description?`: `string` \| `null`; `enable?`: `boolean` \| `null`; `form?`: `string` \| [`Form`](Form.md) \| `null`; `title?`: `string` \| `null`; \}
 
-Defined in: [payload-types.ts:5598](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5598)
+Defined in: [payload-types.ts:6028](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L6028)
 
 #### description?
 
@@ -148,7 +148,7 @@ Optional custom title for the form section
 
 > `optional` **footerMenus**: \{ `id?`: `string` \| `null`; `menu?`: `string` \| [`Menu`](Menu.md) \| `null`; `title`: `string`; \}[] \| `null`
 
-Defined in: [payload-types.ts:5579](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5579)
+Defined in: [payload-types.ts:6009](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L6009)
 
 ***
 
@@ -156,7 +156,7 @@ Defined in: [payload-types.ts:5579](https://github.com/n-for-all/amerta/blob/mai
 
 > **id**: `string`
 
-Defined in: [payload-types.ts:5516](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5516)
+Defined in: [payload-types.ts:5946](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5946)
 
 ***
 
@@ -164,7 +164,7 @@ Defined in: [payload-types.ts:5516](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **logoClassName**: `string` \| `null`
 
-Defined in: [payload-types.ts:5532](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5532)
+Defined in: [payload-types.ts:5962](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5962)
 
 Custom CSS classes to apply to the footer logo element
 
@@ -174,7 +174,7 @@ Custom CSS classes to apply to the footer logo element
 
 > `optional` **logoDark**: `string` \| [`Media`](Media.md) \| `null`
 
-Defined in: [payload-types.ts:5528](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5528)
+Defined in: [payload-types.ts:5958](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5958)
 
 Logo to display in dark mode. SVG recommended for best quality.
 
@@ -184,7 +184,7 @@ Logo to display in dark mode. SVG recommended for best quality.
 
 > `optional` **logoLight**: `string` \| [`Media`](Media.md) \| `null`
 
-Defined in: [payload-types.ts:5524](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5524)
+Defined in: [payload-types.ts:5954](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5954)
 
 Logo to display in light mode. SVG recommended for best quality.
 
@@ -194,7 +194,7 @@ Logo to display in light mode. SVG recommended for best quality.
 
 > `optional` **socialMedia**: \{ `id?`: `string` \| `null`; `platform`: `"facebook"` \| `"instagram"` \| `"github"` \| `"youtube"` \| `"twitter"` \| `"linkedin"` \| `"tiktok"` \| `"discord"`; `url`: `string`; \}[] \| `null`
 
-Defined in: [payload-types.ts:5619](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5619)
+Defined in: [payload-types.ts:6049](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L6049)
 
 Add links to your social media profiles to display in the footer
 
@@ -204,7 +204,7 @@ Add links to your social media profiles to display in the footer
 
 > `optional` **title**: `string` \| `null`
 
-Defined in: [payload-types.ts:5520](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5520)
+Defined in: [payload-types.ts:5950](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5950)
 
 Optional title to display above the logo
 
@@ -214,4 +214,4 @@ Optional title to display above the logo
 
 > `optional` **updatedAt**: `string` \| `null`
 
-Defined in: [payload-types.ts:5634](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5634)
+Defined in: [payload-types.ts:6064](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L6064)

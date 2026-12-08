@@ -11,18 +11,26 @@ layout: docs
 
 # Interface: User
 
-Defined in: [payload-types.ts:1092](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1092)
+Defined in: [payload-types.ts:1086](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1086)
 
 This interface was referenced by `Config`'s JSON-Schema
 via the `definition` "users".
 
 ## Properties
 
+### collection
+
+> **collection**: `"users"`
+
+Defined in: [payload-types.ts:1108](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1108)
+
+***
+
 ### createdAt
 
 > **createdAt**: `string`
 
-Defined in: [payload-types.ts:1098](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1098)
+Defined in: [payload-types.ts:1092](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1092)
 
 ***
 
@@ -30,7 +38,7 @@ Defined in: [payload-types.ts:1098](https://github.com/n-for-all/amerta/blob/mai
 
 > **email**: `string`
 
-Defined in: [payload-types.ts:1099](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1099)
+Defined in: [payload-types.ts:1093](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1093)
 
 ***
 
@@ -38,7 +46,7 @@ Defined in: [payload-types.ts:1099](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **hash**: `string` \| `null`
 
-Defined in: [payload-types.ts:1103](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1103)
+Defined in: [payload-types.ts:1097](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1097)
 
 ***
 
@@ -46,7 +54,7 @@ Defined in: [payload-types.ts:1103](https://github.com/n-for-all/amerta/blob/mai
 
 > **id**: `string`
 
-Defined in: [payload-types.ts:1093](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1093)
+Defined in: [payload-types.ts:1087](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1087)
 
 ***
 
@@ -54,7 +62,7 @@ Defined in: [payload-types.ts:1093](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **lockUntil**: `string` \| `null`
 
-Defined in: [payload-types.ts:1105](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1105)
+Defined in: [payload-types.ts:1099](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1099)
 
 ***
 
@@ -62,7 +70,7 @@ Defined in: [payload-types.ts:1105](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **loginAttempts**: `number` \| `null`
 
-Defined in: [payload-types.ts:1104](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1104)
+Defined in: [payload-types.ts:1098](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1098)
 
 ***
 
@@ -70,7 +78,7 @@ Defined in: [payload-types.ts:1104](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **name**: `string` \| `null`
 
-Defined in: [payload-types.ts:1094](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1094)
+Defined in: [payload-types.ts:1088](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1088)
 
 ***
 
@@ -78,7 +86,7 @@ Defined in: [payload-types.ts:1094](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **password**: `string` \| `null`
 
-Defined in: [payload-types.ts:1113](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1113)
+Defined in: [payload-types.ts:1107](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1107)
 
 ***
 
@@ -86,7 +94,7 @@ Defined in: [payload-types.ts:1113](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **resetPasswordExpiration**: `string` \| `null`
 
-Defined in: [payload-types.ts:1101](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1101)
+Defined in: [payload-types.ts:1095](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1095)
 
 ***
 
@@ -94,7 +102,7 @@ Defined in: [payload-types.ts:1101](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **resetPasswordToken**: `string` \| `null`
 
-Defined in: [payload-types.ts:1100](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1100)
+Defined in: [payload-types.ts:1094](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1094)
 
 ***
 
@@ -102,7 +110,7 @@ Defined in: [payload-types.ts:1100](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **roles**: (`"admin"` \| `"user"`)[] \| `null`
 
-Defined in: [payload-types.ts:1095](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1095)
+Defined in: [payload-types.ts:1089](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1089)
 
 ***
 
@@ -110,7 +118,7 @@ Defined in: [payload-types.ts:1095](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **salt**: `string` \| `null`
 
-Defined in: [payload-types.ts:1102](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1102)
+Defined in: [payload-types.ts:1096](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1096)
 
 ***
 
@@ -118,7 +126,7 @@ Defined in: [payload-types.ts:1102](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **sessions**: \{ `createdAt?`: `string` \| `null`; `expiresAt`: `string`; `id`: `string`; \}[] \| `null`
 
-Defined in: [payload-types.ts:1106](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1106)
+Defined in: [payload-types.ts:1100](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1100)
 
 ***
 
@@ -126,7 +134,7 @@ Defined in: [payload-types.ts:1106](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **skipSync**: `boolean` \| `null`
 
-Defined in: [payload-types.ts:1096](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1096)
+Defined in: [payload-types.ts:1090](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1090)
 
 ***
 
@@ -134,4 +142,4 @@ Defined in: [payload-types.ts:1096](https://github.com/n-for-all/amerta/blob/mai
 
 > **updatedAt**: `string`
 
-Defined in: [payload-types.ts:1097](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1097)
+Defined in: [payload-types.ts:1091](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1091)

@@ -11,7 +11,7 @@ layout: docs
 
 # Function: createCartIfNotExists()
 
-> **createCartIfNotExists**(`cartId`): `Promise`\<`Cart` \| `undefined`\>
+> **createCartIfNotExists**(`cartId`): `Promise`\<[`Cart`](../../../../../payload-types/interfaces/Cart.md) \| `undefined`\>
 
 Defined in: [amerta/theme/utilities/create-cart-if-not-exists.ts:11](https://github.com/n-for-all/amerta/blob/main/src/amerta/theme/utilities/create-cart-if-not-exists.ts#L11)
 
@@ -25,7 +25,7 @@ Creates a new cart if one does not already exist for the given cartId.
 
 ## Returns
 
-`Promise`\<`Cart` \| `undefined`\>
+`Promise`\<[`Cart`](../../../../../payload-types/interfaces/Cart.md) \| `undefined`\>
 
 The existing or newly created cart object.
 

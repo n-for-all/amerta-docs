@@ -1,18 +1,23 @@
-import { source } from '@/lib/source';
-import { createSearchAPI } from 'fumadocs-core/search/server';
+import { createSearchAPI } from "fumadocs-core/search/server";
+import { source } from "@/lib/source";
 
-export const revalidate = false;
-
-export const { staticGET: GET } = createSearchAPI('advanced', {
-  indexes: source.getPages().map((page) => ({
-    title: page.data.title,
-    content: page.data.description ?? '',
-    url: page.url,
-    id: page.url,
-    // Add a safety check for structuredData
-    structuredData: page.data.structuredData ?? {
-      headings: [],
-      contents: [],
-    },
-  })),
+export const { GET } = createSearchAPI("advanced", {
+    indexes: source
+        .getPages()
+        .map((page) => {
+            if (!page.data || page.data.info?.fullPath?.includes("payload-types")) {
+                return undefined;
+            }
+            return {
+                title: page.data.title,
+                description: page.data.description,
+                url: page.url,
+                id: page.url,
+                structuredData: {
+                    headings: page.data.structuredData?.headings || [],
+                    contents: page.data.structuredData?.contents || [],
+                },
+            };
+        })
+        .filter(x => x !== undefined),
 });

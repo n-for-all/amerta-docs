@@ -11,7 +11,7 @@ layout: docs
 
 # Interface: Payment
 
-Defined in: [payload-types.ts:2869](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2869)
+Defined in: [payload-types.ts:2873](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2873)
 
 This interface was referenced by `Config`'s JSON-Schema
 via the `definition` "payments".
@@ -22,7 +22,7 @@ via the `definition` "payments".
 
 > **amount**: `number`
 
-Defined in: [payload-types.ts:2875](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2875)
+Defined in: [payload-types.ts:2879](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2879)
 
 Amount paid in the customer currency
 
@@ -32,7 +32,7 @@ Amount paid in the customer currency
 
 > **amountInDefaultCurrency**: `number`
 
-Defined in: [payload-types.ts:2883](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2883)
+Defined in: [payload-types.ts:2887](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2887)
 
 Amount converted to sales channel's default currency
 
@@ -42,7 +42,7 @@ Amount converted to sales channel's default currency
 
 > **createdAt**: `string`
 
-Defined in: [payload-types.ts:2906](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2906)
+Defined in: [payload-types.ts:2910](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2910)
 
 ***
 
@@ -50,7 +50,7 @@ Defined in: [payload-types.ts:2906](https://github.com/n-for-all/amerta/blob/mai
 
 > **currency**: `string` \| [`Currency`](Currency.md)
 
-Defined in: [payload-types.ts:2879](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2879)
+Defined in: [payload-types.ts:2883](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2883)
 
 Customer currency used for this payment
 
@@ -60,7 +60,7 @@ Customer currency used for this payment
 
 > `optional` **defaultCurrency**: `string` \| [`Currency`](Currency.md) \| `null`
 
-Defined in: [payload-types.ts:2887](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2887)
+Defined in: [payload-types.ts:2891](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2891)
 
 Sales channel's default currency at time of payment
 
@@ -70,7 +70,7 @@ Sales channel's default currency at time of payment
 
 > `optional` **gateway**: `string` \| `null`
 
-Defined in: [payload-types.ts:2889](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2889)
+Defined in: [payload-types.ts:2893](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2893)
 
 ***
 
@@ -78,7 +78,7 @@ Defined in: [payload-types.ts:2889](https://github.com/n-for-all/amerta/blob/mai
 
 > **id**: `string`
 
-Defined in: [payload-types.ts:2870](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2870)
+Defined in: [payload-types.ts:2874](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2874)
 
 ***
 
@@ -86,7 +86,7 @@ Defined in: [payload-types.ts:2870](https://github.com/n-for-all/amerta/blob/mai
 
 > **order**: `string` \| [`Order`](Order.md)
 
-Defined in: [payload-types.ts:2871](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2871)
+Defined in: [payload-types.ts:2875](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2875)
 
 ***
 
@@ -94,7 +94,7 @@ Defined in: [payload-types.ts:2871](https://github.com/n-for-all/amerta/blob/mai
 
 > **paymentMethod**: `string` \| [`PaymentMethod`](PaymentMethod.md)
 
-Defined in: [payload-types.ts:2890](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2890)
+Defined in: [payload-types.ts:2894](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2894)
 
 ***
 
@@ -102,7 +102,7 @@ Defined in: [payload-types.ts:2890](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **rawResponse**: `string` \| `number` \| `boolean` \| `unknown`[] \| \{\[`k`: `string`\]: `unknown`; \} \| `null`
 
-Defined in: [payload-types.ts:2892](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2892)
+Defined in: [payload-types.ts:2896](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2896)
 
 ***
 
@@ -110,7 +110,7 @@ Defined in: [payload-types.ts:2892](https://github.com/n-for-all/amerta/blob/mai
 
 > **salesChannel**: `string` \| [`SalesChannel`](SalesChannel.md)
 
-Defined in: [payload-types.ts:2904](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2904)
+Defined in: [payload-types.ts:2908](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2908)
 
 This payment method will only be available in the selected sales channels.
 
@@ -120,7 +120,7 @@ This payment method will only be available in the selected sales channels.
 
 > `optional` **status**: `"success"` \| `"pending"` \| `"failed"` \| `"refunded"` \| `null`
 
-Defined in: [payload-types.ts:2888](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2888)
+Defined in: [payload-types.ts:2892](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2892)
 
 ***
 
@@ -128,7 +128,7 @@ Defined in: [payload-types.ts:2888](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **transactionId**: `string` \| `null`
 
-Defined in: [payload-types.ts:2891](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2891)
+Defined in: [payload-types.ts:2895](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2895)
 
 ***
 
@@ -136,4 +136,4 @@ Defined in: [payload-types.ts:2891](https://github.com/n-for-all/amerta/blob/mai
 
 > **updatedAt**: `string`
 
-Defined in: [payload-types.ts:2905](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2905)
+Defined in: [payload-types.ts:2909](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2909)

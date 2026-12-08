@@ -13,7 +13,7 @@ layout: docs
 
 > **getFilterProductOptions**(): `Promise`\<[`ProductOption`](../../../../../payload-types/interfaces/ProductOption.md)[]\>
 
-Defined in: [amerta/theme/utilities/get-product-options.ts:97](https://github.com/n-for-all/amerta/blob/main/src/amerta/theme/utilities/get-product-options.ts#L97)
+Defined in: [amerta/theme/utilities/get-product-options.ts:108](https://github.com/n-for-all/amerta/blob/main/src/amerta/theme/utilities/get-product-options.ts#L108)
 
 Fetches product options that are shown in filters
 

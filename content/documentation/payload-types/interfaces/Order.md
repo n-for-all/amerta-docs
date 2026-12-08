@@ -11,7 +11,7 @@ layout: docs
 
 # Interface: Order
 
-Defined in: [payload-types.ts:2415](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2415)
+Defined in: [payload-types.ts:2410](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2410)
 
 This interface was referenced by `Config`'s JSON-Schema
 via the `definition` "orders".
@@ -22,7 +22,7 @@ via the `definition` "orders".
 
 > **address**: \{ `address`: `string`; `apartment`: `string`; `building?`: `string` \| `null`; `city`: `string`; `country`: `string` \| [`Country`](Country.md); `countryName?`: `string` \| `null`; `firstName`: `string`; `floor?`: `string` \| `null`; `isDefaultBilling?`: `boolean` \| `null`; `isDefaultShipping?`: `boolean` \| `null`; `lastName`: `string`; `lat?`: `number` \| `null`; `lng?`: `number` \| `null`; `phone?`: `number` \| `null`; `phoneCountryCode?`: `string` \| `null`; `postalCode?`: `string` \| `null`; `state?`: `string` \| `null`; `street`: `string`; `title?`: `string` \| `null`; `type?`: `"0"` \| `"1"` \| `"2"` \| `null`; \}
 
-Defined in: [payload-types.ts:2499](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2499)
+Defined in: [payload-types.ts:2502](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2502)
 
 #### address
 
@@ -112,7 +112,7 @@ Country code (e.g., +1)
 
 > **billingAddress**: \{ `address`: `string`; `apartment`: `string`; `building?`: `string` \| `null`; `city`: `string`; `country`: `string` \| [`Country`](Country.md); `countryName?`: `string` \| `null`; `firstName`: `string`; `floor?`: `string` \| `null`; `isDefaultBilling?`: `boolean` \| `null`; `isDefaultShipping?`: `boolean` \| `null`; `lastName`: `string`; `lat?`: `number` \| `null`; `lng?`: `number` \| `null`; `phone?`: `number` \| `null`; `phoneCountryCode?`: `string` \| `null`; `postalCode?`: `string` \| `null`; `state?`: `string` \| `null`; `street`: `string`; `title?`: `string` \| `null`; `type?`: `"0"` \| `"1"` \| `"2"` \| `null`; \}
 
-Defined in: [payload-types.ts:2524](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2524)
+Defined in: [payload-types.ts:2527](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2527)
 
 #### address
 
@@ -202,7 +202,7 @@ Country code (e.g., +1)
 
 > `optional` **couponCode**: `string` \| `null`
 
-Defined in: [payload-types.ts:2441](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2441)
+Defined in: [payload-types.ts:2436](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2436)
 
 Coupon code used for discount
 
@@ -212,7 +212,7 @@ Coupon code used for discount
 
 > **createdAt**: `string`
 
-Defined in: [payload-types.ts:2550](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2550)
+Defined in: [payload-types.ts:2553](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2553)
 
 ***
 
@@ -220,7 +220,7 @@ Defined in: [payload-types.ts:2550](https://github.com/n-for-all/amerta/blob/mai
 
 > **customerCurrency**: `string` \| [`Currency`](Currency.md)
 
-Defined in: [payload-types.ts:2461](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2461)
+Defined in: [payload-types.ts:2456](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2456)
 
 Currency shown to user (e.g. USD)
 
@@ -230,7 +230,7 @@ Currency shown to user (e.g. USD)
 
 > **customerTotal**: `number`
 
-Defined in: [payload-types.ts:2457](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2457)
+Defined in: [payload-types.ts:2452](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2452)
 
 Amount shown to user (e.g. 100.00)
 
@@ -240,7 +240,7 @@ Amount shown to user (e.g. 100.00)
 
 > `optional` **discountTotal**: `number` \| `null`
 
-Defined in: [payload-types.ts:2437](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2437)
+Defined in: [payload-types.ts:2432](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2432)
 
 Discount amount applied to this order
 
@@ -250,7 +250,7 @@ Discount amount applied to this order
 
 > **exchangeRate**: `number`
 
-Defined in: [payload-types.ts:2465](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2465)
+Defined in: [payload-types.ts:2460](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2460)
 
 Exchange rate from sales channel currency to customer currency at the time of order
 
@@ -260,7 +260,7 @@ Exchange rate from sales channel currency to customer currency at the time of or
 
 > **id**: `string`
 
-Defined in: [payload-types.ts:2416](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2416)
+Defined in: [payload-types.ts:2411](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2411)
 
 ***
 
@@ -268,7 +268,7 @@ Defined in: [payload-types.ts:2416](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **isFreeShipping**: `boolean` \| `null`
 
-Defined in: [payload-types.ts:2445](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2445)
+Defined in: [payload-types.ts:2440](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2440)
 
 Whether free shipping was applied to this order
 
@@ -278,7 +278,7 @@ Whether free shipping was applied to this order
 
 > `optional` **items**: \{ `id?`: `string` \| `null`; `image?`: `string` \| [`ProductMedia`](ProductMedia.md) \| `null`; `metaData?`: `string` \| `number` \| `boolean` \| `unknown`[] \| \{\[`k`: `string`\]: `unknown`; \} \| `null`; `price`: `number`; `product`: `string` \| [`Product`](Product.md); `productName?`: `string` \| `null`; `productSKU?`: `string` \| `null`; `quantity?`: `number` \| `null`; `variant?`: `string` \| `null`; `variantText?`: `string` \| `null`; \}[] \| `null`
 
-Defined in: [payload-types.ts:2471](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2471)
+Defined in: [payload-types.ts:2474](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2474)
 
 ***
 
@@ -286,7 +286,7 @@ Defined in: [payload-types.ts:2471](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **orderCounter**: `number` \| `null`
 
-Defined in: [payload-types.ts:2421](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2421)
+Defined in: [payload-types.ts:2416](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2416)
 
 ***
 
@@ -294,7 +294,7 @@ Defined in: [payload-types.ts:2421](https://github.com/n-for-all/amerta/blob/mai
 
 > **orderedBy**: `string` \| [`Customer`](Customer.md)
 
-Defined in: [payload-types.ts:2422](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2422)
+Defined in: [payload-types.ts:2417](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2417)
 
 ***
 
@@ -302,7 +302,7 @@ Defined in: [payload-types.ts:2422](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **orderId**: `string` \| `null`
 
-Defined in: [payload-types.ts:2420](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2420)
+Defined in: [payload-types.ts:2415](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2415)
 
 Automatically generated order ID
 
@@ -312,7 +312,7 @@ Automatically generated order ID
 
 > `optional` **orderNote**: `string` \| `null`
 
-Defined in: [payload-types.ts:2428](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2428)
+Defined in: [payload-types.ts:2423](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2423)
 
 Customer's notes or special instructions for this order
 
@@ -322,7 +322,7 @@ Customer's notes or special instructions for this order
 
 > `optional` **paidAt**: `string` \| `null`
 
-Defined in: [payload-types.ts:2470](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2470)
+Defined in: [payload-types.ts:2473](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2473)
 
 ***
 
@@ -330,7 +330,7 @@ Defined in: [payload-types.ts:2470](https://github.com/n-for-all/amerta/blob/mai
 
 > **paymentMethod**: `string` \| [`PaymentMethod`](PaymentMethod.md)
 
-Defined in: [payload-types.ts:2467](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2467)
+Defined in: [payload-types.ts:2462](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2462)
 
 ***
 
@@ -338,7 +338,7 @@ Defined in: [payload-types.ts:2467](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **paymentMethodName**: `string` \| `null`
 
-Defined in: [payload-types.ts:2469](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2469)
+Defined in: [payload-types.ts:2464](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2464)
 
 ***
 
@@ -346,7 +346,17 @@ Defined in: [payload-types.ts:2469](https://github.com/n-for-all/amerta/blob/mai
 
 > **salesChannel**: `string` \| [`SalesChannel`](SalesChannel.md)
 
-Defined in: [payload-types.ts:2423](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2423)
+Defined in: [payload-types.ts:2418](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2418)
+
+***
+
+### shippingCarrier?
+
+> `optional` **shippingCarrier**: `string` \| `null`
+
+Defined in: [payload-types.ts:2472](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2472)
+
+Shipping carrier for this order (e.g. UPS, FedEx)
 
 ***
 
@@ -354,7 +364,7 @@ Defined in: [payload-types.ts:2423](https://github.com/n-for-all/amerta/blob/mai
 
 > **shippingMethod**: `string` \| [`Shipping`](Shipping.md)
 
-Defined in: [payload-types.ts:2466](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2466)
+Defined in: [payload-types.ts:2461](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2461)
 
 ***
 
@@ -362,7 +372,7 @@ Defined in: [payload-types.ts:2466](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **shippingMethodName**: `string` \| `null`
 
-Defined in: [payload-types.ts:2468](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2468)
+Defined in: [payload-types.ts:2463](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2463)
 
 ***
 
@@ -370,15 +380,25 @@ Defined in: [payload-types.ts:2468](https://github.com/n-for-all/amerta/blob/mai
 
 > **shippingTotal**: `number`
 
-Defined in: [payload-types.ts:2433](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2433)
+Defined in: [payload-types.ts:2428](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2428)
+
+***
+
+### shippingTrackingNumber?
+
+> `optional` **shippingTrackingNumber**: `string` \| `null`
+
+Defined in: [payload-types.ts:2468](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2468)
+
+Shipping tracking number for this order
 
 ***
 
 ### status?
 
-> `optional` **status**: `"pending"` \| `"refunded"` \| `"processing"` \| `"shipped"` \| `"completed"` \| `"cancelled"` \| `"on-hold"` \| `null`
+> `optional` **status**: `"pending"` \| `"refunded"` \| `"processing"` \| `"completed"` \| `"shipped"` \| `"cancelled"` \| `"on-hold"` \| `null`
 
-Defined in: [payload-types.ts:2424](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2424)
+Defined in: [payload-types.ts:2419](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2419)
 
 ***
 
@@ -386,7 +406,7 @@ Defined in: [payload-types.ts:2424](https://github.com/n-for-all/amerta/blob/mai
 
 > **subtotal**: `number`
 
-Defined in: [payload-types.ts:2432](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2432)
+Defined in: [payload-types.ts:2427](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2427)
 
 Automatically calculated from items
 
@@ -396,7 +416,7 @@ Automatically calculated from items
 
 > **tax**: `number`
 
-Defined in: [payload-types.ts:2453](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2453)
+Defined in: [payload-types.ts:2448](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2448)
 
 Taxes applied to this order
 
@@ -406,7 +426,7 @@ Taxes applied to this order
 
 > **total**: `number`
 
-Defined in: [payload-types.ts:2449](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2449)
+Defined in: [payload-types.ts:2444](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2444)
 
 Automatically calculated: subtotal - discount + shipping
 
@@ -416,4 +436,4 @@ Automatically calculated: subtotal - discount + shipping
 
 > **updatedAt**: `string`
 
-Defined in: [payload-types.ts:2549](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2549)
+Defined in: [payload-types.ts:2552](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2552)

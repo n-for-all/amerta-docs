@@ -11,7 +11,7 @@ layout: docs
 
 # Interface: Post
 
-Defined in: [payload-types.ts:1035](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1035)
+Defined in: [payload-types.ts:1029](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1029)
 
 This interface was referenced by `Config`'s JSON-Schema
 via the `definition` "posts".
@@ -22,7 +22,7 @@ via the `definition` "posts".
 
 > `optional` **\_status**: `"draft"` \| `"published"` \| `null`
 
-Defined in: [payload-types.ts:1086](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1086)
+Defined in: [payload-types.ts:1080](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1080)
 
 ***
 
@@ -30,7 +30,7 @@ Defined in: [payload-types.ts:1086](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **authors**: (`string` \| [`User`](User.md))[] \| `null`
 
-Defined in: [payload-types.ts:1072](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1072)
+Defined in: [payload-types.ts:1066](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1066)
 
 ***
 
@@ -38,7 +38,7 @@ Defined in: [payload-types.ts:1072](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **categories**: (`string` \| [`Category`](Category.md))[] \| `null`
 
-Defined in: [payload-types.ts:1073](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1073)
+Defined in: [payload-types.ts:1067](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1067)
 
 ***
 
@@ -46,7 +46,7 @@ Defined in: [payload-types.ts:1073](https://github.com/n-for-all/amerta/blob/mai
 
 > **content**: \{\[`k`: `string`\]: `unknown`; `root`: \{ `children`: \{\[`k`: `string`\]: `unknown`; `type`: `any`; `version`: `number`; \}[]; `direction`: `"rtl"` \| `"ltr"` \| `null`; `format`: `""` \| `"center"` \| `"left"` \| `"start"` \| `"right"` \| `"end"` \| `"justify"`; `indent`: `number`; `type`: `string`; `version`: `number`; \}; \}
 
-Defined in: [payload-types.ts:1048](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1048)
+Defined in: [payload-types.ts:1042](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1042)
 
 #### Index Signature
 
@@ -90,7 +90,7 @@ Defined in: [payload-types.ts:1048](https://github.com/n-for-all/amerta/blob/mai
 
 > **createdAt**: `string`
 
-Defined in: [payload-types.ts:1084](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1084)
+Defined in: [payload-types.ts:1078](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1078)
 
 ***
 
@@ -98,7 +98,7 @@ Defined in: [payload-types.ts:1084](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **deletedAt**: `string` \| `null`
 
-Defined in: [payload-types.ts:1085](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1085)
+Defined in: [payload-types.ts:1079](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1079)
 
 ***
 
@@ -106,7 +106,7 @@ Defined in: [payload-types.ts:1085](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **excerpt**: `string` \| `null`
 
-Defined in: [payload-types.ts:1041](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1041)
+Defined in: [payload-types.ts:1035](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1035)
 
 A short summary or excerpt of the blog post.
 
@@ -116,7 +116,7 @@ A short summary or excerpt of the blog post.
 
 > `optional` **featured**: `boolean` \| `null`
 
-Defined in: [payload-types.ts:1045](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1045)
+Defined in: [payload-types.ts:1039](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1039)
 
 Mark this post as featured to highlight it in special sections.
 
@@ -126,7 +126,7 @@ Mark this post as featured to highlight it in special sections.
 
 > `optional` **heroImage**: `string` \| [`Media`](Media.md) \| `null`
 
-Defined in: [payload-types.ts:1046](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1046)
+Defined in: [payload-types.ts:1040](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1040)
 
 ***
 
@@ -134,7 +134,7 @@ Defined in: [payload-types.ts:1046](https://github.com/n-for-all/amerta/blob/mai
 
 > **id**: `string`
 
-Defined in: [payload-types.ts:1036](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1036)
+Defined in: [payload-types.ts:1030](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1030)
 
 ***
 
@@ -142,7 +142,7 @@ Defined in: [payload-types.ts:1036](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **meta**: \{ `description?`: `string` \| `null`; `image?`: `string` \| [`Media`](Media.md) \| `null`; `title?`: `string` \| `null`; \}
 
-Defined in: [payload-types.ts:1063](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1063)
+Defined in: [payload-types.ts:1057](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1057)
 
 #### description?
 
@@ -164,7 +164,7 @@ Maximum upload file size: 12MB. Recommended file size for images is <500KB.
 
 > `optional` **populatedAuthors**: \{ `id?`: `string` \| `null`; `name?`: `string` \| `null`; \}[] \| `null`
 
-Defined in: [payload-types.ts:1075](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1075)
+Defined in: [payload-types.ts:1069](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1069)
 
 ***
 
@@ -172,7 +172,7 @@ Defined in: [payload-types.ts:1075](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **publishedAt**: `string` \| `null`
 
-Defined in: [payload-types.ts:1071](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1071)
+Defined in: [payload-types.ts:1065](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1065)
 
 ***
 
@@ -180,7 +180,7 @@ Defined in: [payload-types.ts:1071](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **relatedPosts**: (`string` \| `Post`)[] \| `null`
 
-Defined in: [payload-types.ts:1047](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1047)
+Defined in: [payload-types.ts:1041](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1041)
 
 ***
 
@@ -188,7 +188,7 @@ Defined in: [payload-types.ts:1047](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **slug**: `string` \| `null`
 
-Defined in: [payload-types.ts:1081](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1081)
+Defined in: [payload-types.ts:1075](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1075)
 
 ***
 
@@ -196,7 +196,7 @@ Defined in: [payload-types.ts:1081](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **slugLock**: `boolean` \| `null`
 
-Defined in: [payload-types.ts:1082](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1082)
+Defined in: [payload-types.ts:1076](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1076)
 
 ***
 
@@ -204,7 +204,7 @@ Defined in: [payload-types.ts:1082](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **tags**: (`string` \| [`Tag`](Tag.md))[] \| `null`
 
-Defined in: [payload-types.ts:1074](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1074)
+Defined in: [payload-types.ts:1068](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1068)
 
 ***
 
@@ -212,7 +212,7 @@ Defined in: [payload-types.ts:1074](https://github.com/n-for-all/amerta/blob/mai
 
 > **title**: `string`
 
-Defined in: [payload-types.ts:1037](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1037)
+Defined in: [payload-types.ts:1031](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1031)
 
 ***
 
@@ -220,4 +220,4 @@ Defined in: [payload-types.ts:1037](https://github.com/n-for-all/amerta/blob/mai
 
 > **updatedAt**: `string`
 
-Defined in: [payload-types.ts:1083](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1083)
+Defined in: [payload-types.ts:1077](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1077)

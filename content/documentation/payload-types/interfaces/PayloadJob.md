@@ -11,7 +11,7 @@ layout: docs
 
 # Interface: PayloadJob
 
-Defined in: [payload-types.ts:3307](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3307)
+Defined in: [payload-types.ts:3275](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3275)
 
 This interface was referenced by `Config`'s JSON-Schema
 via the `definition` "payload-jobs".
@@ -22,7 +22,7 @@ via the `definition` "payload-jobs".
 
 > `optional` **completedAt**: `string` \| `null`
 
-Defined in: [payload-types.ts:3330](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3330)
+Defined in: [payload-types.ts:3298](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3298)
 
 ***
 
@@ -30,7 +30,7 @@ Defined in: [payload-types.ts:3330](https://github.com/n-for-all/amerta/blob/mai
 
 > **createdAt**: `string`
 
-Defined in: [payload-types.ts:3393](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3393)
+Defined in: [payload-types.ts:3361](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3361)
 
 ***
 
@@ -38,7 +38,7 @@ Defined in: [payload-types.ts:3393](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **error**: `string` \| `number` \| `boolean` \| `unknown`[] \| \{\[`k`: `string`\]: `unknown`; \} \| `null`
 
-Defined in: [payload-types.ts:3339](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3339)
+Defined in: [payload-types.ts:3307](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3307)
 
 If hasError is true, this is the error that caused it
 
@@ -48,7 +48,7 @@ If hasError is true, this is the error that caused it
 
 > `optional` **hasError**: `boolean` \| `null`
 
-Defined in: [payload-types.ts:3335](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3335)
+Defined in: [payload-types.ts:3303](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3303)
 
 If hasError is true this job will not be retried
 
@@ -58,7 +58,7 @@ If hasError is true this job will not be retried
 
 > **id**: `string`
 
-Defined in: [payload-types.ts:3308](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3308)
+Defined in: [payload-types.ts:3276](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3276)
 
 ***
 
@@ -66,7 +66,7 @@ Defined in: [payload-types.ts:3308](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **input**: `string` \| `number` \| `boolean` \| `unknown`[] \| \{\[`k`: `string`\]: `unknown`; \} \| `null`
 
-Defined in: [payload-types.ts:3312](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3312)
+Defined in: [payload-types.ts:3280](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3280)
 
 Input data provided to the job
 
@@ -76,7 +76,7 @@ Input data provided to the job
 
 > `optional` **log**: \{ `completedAt`: `string`; `error?`: `string` \| `number` \| `boolean` \| `unknown`[] \| \{\[`k`: `string`\]: `unknown`; \} \| `null`; `executedAt`: `string`; `id?`: `string` \| `null`; `input?`: `string` \| `number` \| `boolean` \| `unknown`[] \| \{\[`k`: `string`\]: `unknown`; \} \| `null`; `output?`: `string` \| `number` \| `boolean` \| `unknown`[] \| \{\[`k`: `string`\]: `unknown`; \} \| `null`; `state`: `"failed"` \| `"succeeded"`; `taskID`: `string`; `taskSlug`: `"schedulePublish"` \| `"inline"`; \}[] \| `null`
 
-Defined in: [payload-types.ts:3351](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3351)
+Defined in: [payload-types.ts:3319](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3319)
 
 Task execution log
 
@@ -86,7 +86,7 @@ Task execution log
 
 > `optional` **processing**: `boolean` \| `null`
 
-Defined in: [payload-types.ts:3391](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3391)
+Defined in: [payload-types.ts:3359](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3359)
 
 ***
 
@@ -94,7 +94,7 @@ Defined in: [payload-types.ts:3391](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **queue**: `string` \| `null`
 
-Defined in: [payload-types.ts:3389](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3389)
+Defined in: [payload-types.ts:3357](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3357)
 
 ***
 
@@ -102,7 +102,7 @@ Defined in: [payload-types.ts:3389](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **taskSlug**: `"schedulePublish"` \| `"inline"` \| `null`
 
-Defined in: [payload-types.ts:3388](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3388)
+Defined in: [payload-types.ts:3356](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3356)
 
 ***
 
@@ -110,7 +110,7 @@ Defined in: [payload-types.ts:3388](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **taskStatus**: `string` \| `number` \| `boolean` \| `unknown`[] \| \{\[`k`: `string`\]: `unknown`; \} \| `null`
 
-Defined in: [payload-types.ts:3321](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3321)
+Defined in: [payload-types.ts:3289](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3289)
 
 ***
 
@@ -118,7 +118,7 @@ Defined in: [payload-types.ts:3321](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **totalTried**: `number` \| `null`
 
-Defined in: [payload-types.ts:3331](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3331)
+Defined in: [payload-types.ts:3299](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3299)
 
 ***
 
@@ -126,7 +126,7 @@ Defined in: [payload-types.ts:3331](https://github.com/n-for-all/amerta/blob/mai
 
 > **updatedAt**: `string`
 
-Defined in: [payload-types.ts:3392](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3392)
+Defined in: [payload-types.ts:3360](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3360)
 
 ***
 
@@ -134,4 +134,4 @@ Defined in: [payload-types.ts:3392](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **waitUntil**: `string` \| `null`
 
-Defined in: [payload-types.ts:3390](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3390)
+Defined in: [payload-types.ts:3358](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3358)

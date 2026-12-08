@@ -11,7 +11,7 @@ layout: docs
 
 # Interface: TaxRateSelect\<T\>
 
-Defined in: [payload-types.ts:4875](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4875)
+Defined in: [payload-types.ts:4841](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4841)
 
 This interface was referenced by `Config`'s JSON-Schema
 via the `definition` "tax-rate_select".
@@ -28,7 +28,7 @@ via the `definition` "tax-rate_select".
 
 > `optional` **code**: `T`
 
-Defined in: [payload-types.ts:4880](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4880)
+Defined in: [payload-types.ts:4846](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4846)
 
 ***
 
@@ -36,7 +36,7 @@ Defined in: [payload-types.ts:4880](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **countries**: `T`
 
-Defined in: [payload-types.ts:4878](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4878)
+Defined in: [payload-types.ts:4844](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4844)
 
 ***
 
@@ -44,7 +44,7 @@ Defined in: [payload-types.ts:4878](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **createdAt**: `T`
 
-Defined in: [payload-types.ts:4881](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4881)
+Defined in: [payload-types.ts:4847](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4847)
 
 ***
 
@@ -52,7 +52,7 @@ Defined in: [payload-types.ts:4881](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **name**: `T`
 
-Defined in: [payload-types.ts:4876](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4876)
+Defined in: [payload-types.ts:4842](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4842)
 
 ***
 
@@ -60,7 +60,7 @@ Defined in: [payload-types.ts:4876](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **rate**: `T`
 
-Defined in: [payload-types.ts:4879](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4879)
+Defined in: [payload-types.ts:4845](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4845)
 
 ***
 
@@ -68,7 +68,7 @@ Defined in: [payload-types.ts:4879](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **taxType**: `T`
 
-Defined in: [payload-types.ts:4877](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4877)
+Defined in: [payload-types.ts:4843](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4843)
 
 ***
 
@@ -76,4 +76,4 @@ Defined in: [payload-types.ts:4877](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **updatedAt**: `T`
 
-Defined in: [payload-types.ts:4882](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4882)
+Defined in: [payload-types.ts:4848](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4848)

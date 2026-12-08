@@ -11,7 +11,7 @@ layout: docs
 
 # Interface: PayloadJobsSelect\<T\>
 
-Defined in: [payload-types.ts:5284](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5284)
+Defined in: [payload-types.ts:5233](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5233)
 
 This interface was referenced by `Config`'s JSON-Schema
 via the `definition` "payload-jobs_select".
@@ -28,7 +28,7 @@ via the `definition` "payload-jobs_select".
 
 > `optional` **completedAt**: `T`
 
-Defined in: [payload-types.ts:5287](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5287)
+Defined in: [payload-types.ts:5236](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5236)
 
 ***
 
@@ -36,7 +36,7 @@ Defined in: [payload-types.ts:5287](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **createdAt**: `T`
 
-Defined in: [payload-types.ts:5309](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5309)
+Defined in: [payload-types.ts:5258](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5258)
 
 ***
 
@@ -44,7 +44,7 @@ Defined in: [payload-types.ts:5309](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **error**: `T`
 
-Defined in: [payload-types.ts:5290](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5290)
+Defined in: [payload-types.ts:5239](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5239)
 
 ***
 
@@ -52,7 +52,7 @@ Defined in: [payload-types.ts:5290](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **hasError**: `T`
 
-Defined in: [payload-types.ts:5289](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5289)
+Defined in: [payload-types.ts:5238](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5238)
 
 ***
 
@@ -60,7 +60,7 @@ Defined in: [payload-types.ts:5289](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **input**: `T`
 
-Defined in: [payload-types.ts:5285](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5285)
+Defined in: [payload-types.ts:5234](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5234)
 
 ***
 
@@ -68,7 +68,7 @@ Defined in: [payload-types.ts:5285](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **log**: `T` \| \{ `completedAt?`: `T`; `error?`: `T`; `executedAt?`: `T`; `id?`: `T`; `input?`: `T`; `output?`: `T`; `state?`: `T`; `taskID?`: `T`; `taskSlug?`: `T`; \}
 
-Defined in: [payload-types.ts:5291](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5291)
+Defined in: [payload-types.ts:5240](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5240)
 
 ***
 
@@ -76,7 +76,7 @@ Defined in: [payload-types.ts:5291](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **processing**: `T`
 
-Defined in: [payload-types.ts:5307](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5307)
+Defined in: [payload-types.ts:5256](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5256)
 
 ***
 
@@ -84,7 +84,7 @@ Defined in: [payload-types.ts:5307](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **queue**: `T`
 
-Defined in: [payload-types.ts:5305](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5305)
+Defined in: [payload-types.ts:5254](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5254)
 
 ***
 
@@ -92,7 +92,7 @@ Defined in: [payload-types.ts:5305](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **taskSlug**: `T`
 
-Defined in: [payload-types.ts:5304](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5304)
+Defined in: [payload-types.ts:5253](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5253)
 
 ***
 
@@ -100,7 +100,7 @@ Defined in: [payload-types.ts:5304](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **taskStatus**: `T`
 
-Defined in: [payload-types.ts:5286](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5286)
+Defined in: [payload-types.ts:5235](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5235)
 
 ***
 
@@ -108,7 +108,7 @@ Defined in: [payload-types.ts:5286](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **totalTried**: `T`
 
-Defined in: [payload-types.ts:5288](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5288)
+Defined in: [payload-types.ts:5237](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5237)
 
 ***
 
@@ -116,7 +116,7 @@ Defined in: [payload-types.ts:5288](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **updatedAt**: `T`
 
-Defined in: [payload-types.ts:5308](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5308)
+Defined in: [payload-types.ts:5257](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5257)
 
 ***
 
@@ -124,4 +124,4 @@ Defined in: [payload-types.ts:5308](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **waitUntil**: `T`
 
-Defined in: [payload-types.ts:5306](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5306)
+Defined in: [payload-types.ts:5255](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5255)

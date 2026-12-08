@@ -11,7 +11,7 @@ layout: docs
 
 # Function: getProductsCollections()
 
-> **getProductsCollections**(`collectionId?`, `isDraftMode?`): `Promise`\<`Collection`[]\>
+> **getProductsCollections**(`collectionId?`, `isDraftMode?`): `Promise`\<[`Collection`](../../../../../payload-types/interfaces/Collection.md)[]\>
 
 Defined in: [amerta/theme/utilities/get-products-collections.ts:4](https://github.com/n-for-all/amerta/blob/main/src/amerta/theme/utilities/get-products-collections.ts#L4)
 
@@ -24,4 +24,4 @@ Defined in: [amerta/theme/utilities/get-products-collections.ts:4](https://githu
 
 ## Returns
 
-`Promise`\<`Collection`[]\>
+`Promise`\<[`Collection`](../../../../../payload-types/interfaces/Collection.md)[]\>

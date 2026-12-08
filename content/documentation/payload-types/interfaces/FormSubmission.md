@@ -11,7 +11,7 @@ layout: docs
 
 # Interface: FormSubmission
 
-Defined in: [payload-types.ts:3273](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3273)
+Defined in: [payload-types.ts:3241](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3241)
 
 This interface was referenced by `Config`'s JSON-Schema
 via the `definition` "form-submissions".
@@ -22,7 +22,7 @@ via the `definition` "form-submissions".
 
 > **createdAt**: `string`
 
-Defined in: [payload-types.ts:3284](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3284)
+Defined in: [payload-types.ts:3252](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3252)
 
 ***
 
@@ -30,7 +30,7 @@ Defined in: [payload-types.ts:3284](https://github.com/n-for-all/amerta/blob/mai
 
 > **form**: `string` \| [`Form`](Form.md)
 
-Defined in: [payload-types.ts:3275](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3275)
+Defined in: [payload-types.ts:3243](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3243)
 
 ***
 
@@ -38,7 +38,7 @@ Defined in: [payload-types.ts:3275](https://github.com/n-for-all/amerta/blob/mai
 
 > **id**: `string`
 
-Defined in: [payload-types.ts:3274](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3274)
+Defined in: [payload-types.ts:3242](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3242)
 
 ***
 
@@ -46,7 +46,7 @@ Defined in: [payload-types.ts:3274](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **submissionData**: \{ `field`: `string`; `id?`: `string` \| `null`; `value`: `string`; \}[] \| `null`
 
-Defined in: [payload-types.ts:3276](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3276)
+Defined in: [payload-types.ts:3244](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3244)
 
 ***
 
@@ -54,4 +54,4 @@ Defined in: [payload-types.ts:3276](https://github.com/n-for-all/amerta/blob/mai
 
 > **updatedAt**: `string`
 
-Defined in: [payload-types.ts:3283](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3283)
+Defined in: [payload-types.ts:3251](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3251)

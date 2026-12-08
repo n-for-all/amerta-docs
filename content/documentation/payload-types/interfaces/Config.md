@@ -41,7 +41,7 @@ Defined in: [payload-types.ts:100](https://github.com/n-for-all/amerta/blob/main
 
 ### collections
 
-> **collections**: \{ `cart`: [`Cart`](Cart.md); `cart-rules`: [`CartRule`](CartRule.md); `categories`: [`Category`](Category.md); `collections`: [`Collection`](Collection.md); `country`: [`Country`](Country.md); `coupons`: [`Coupon`](Coupon.md); `currency`: [`Currency`](Currency.md); `customer-groups`: [`CustomerGroup`](CustomerGroup.md); `customer-tags`: [`CustomerTag`](CustomerTag.md); `customers`: [`Customer`](Customer.md); `email-templates`: [`EmailTemplate`](EmailTemplate.md); `form-submissions`: [`FormSubmission`](FormSubmission.md); `forms`: [`Form`](Form.md); `media`: [`Media`](Media.md); `menu`: [`Menu`](Menu.md); `orders`: [`Order`](Order.md); `pages`: [`Page`](Page.md); `payload-jobs`: [`PayloadJob`](PayloadJob.md); `payload-kv`: [`PayloadKv`](PayloadKv.md); `payload-locked-documents`: [`PayloadLockedDocument`](PayloadLockedDocument.md); `payload-migrations`: [`PayloadMigration`](PayloadMigration.md); `payload-preferences`: [`PayloadPreference`](PayloadPreference.md); `payment-method`: [`PaymentMethod`](PaymentMethod.md); `payments`: [`Payment`](Payment.md); `posts`: [`Post`](Post.md); `product-brands`: [`ProductBrand`](ProductBrand.md); `product-media`: [`ProductMedia`](ProductMedia.md); `product-options`: [`ProductOption`](ProductOption.md); `product-reviews`: [`ProductReview`](ProductReview.md); `product-tags`: [`ProductTag`](ProductTag.md); `products`: [`Product`](Product.md); `redirects`: [`Redirect`](Redirect.md); `sales-channel`: [`SalesChannel`](SalesChannel.md); `shipping`: [`Shipping`](Shipping.md); `store`: [`Store`](Store.md); `tags`: [`Tag`](Tag.md); `tax-rate`: [`TaxRate`](TaxRate.md); `translations`: [`Translation`](Translation.md); `users`: [`User`](User.md); `wishlist`: [`Wishlist`](Wishlist.md); \}
+> **collections**: \{ `cart`: [`Cart`](Cart.md); `cart-rules`: [`CartRule`](CartRule.md); `categories`: [`Category`](Category.md); `collections`: [`Collection`](Collection.md); `country`: [`Country`](Country.md); `coupons`: [`Coupon`](Coupon.md); `currency`: [`Currency`](Currency.md); `customer-groups`: [`CustomerGroup`](CustomerGroup.md); `customer-tags`: [`CustomerTag`](CustomerTag.md); `customers`: [`Customer`](Customer.md); `email-templates`: [`EmailTemplate`](EmailTemplate.md); `form-submissions`: [`FormSubmission`](FormSubmission.md); `forms`: [`Form`](Form.md); `media`: [`Media`](Media.md); `menu`: [`Menu`](Menu.md); `orders`: [`Order`](Order.md); `pages`: [`Page`](Page.md); `payload-jobs`: [`PayloadJob`](PayloadJob.md); `payload-kv`: [`PayloadKv`](PayloadKv.md); `payload-locked-documents`: [`PayloadLockedDocument`](PayloadLockedDocument.md); `payload-migrations`: [`PayloadMigration`](PayloadMigration.md); `payload-preferences`: [`PayloadPreference`](PayloadPreference.md); `payment-method`: [`PaymentMethod`](PaymentMethod.md); `payments`: [`Payment`](Payment.md); `posts`: [`Post`](Post.md); `product-brands`: [`ProductBrand`](ProductBrand.md); `product-media`: [`ProductMedia`](ProductMedia.md); `product-options`: [`ProductOption`](ProductOption.md); `product-reviews`: [`ProductReview`](ProductReview.md); `product-tags`: [`ProductTag`](ProductTag.md); `products`: [`Product`](Product.md); `sales-channel`: [`SalesChannel`](SalesChannel.md); `shipping`: [`Shipping`](Shipping.md); `store`: [`Store`](Store.md); `tags`: [`Tag`](Tag.md); `tax-rate`: [`TaxRate`](TaxRate.md); `translations`: [`Translation`](Translation.md); `users`: [`User`](User.md); `wishlist`: [`Wishlist`](Wishlist.md); \}
 
 Defined in: [payload-types.ts:101](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L101)
 
@@ -169,10 +169,6 @@ Defined in: [payload-types.ts:101](https://github.com/n-for-all/amerta/blob/main
 
 > **products**: [`Product`](Product.md)
 
-#### redirects
-
-> **redirects**: [`Redirect`](Redirect.md)
-
 #### sales-channel
 
 > **sales-channel**: [`SalesChannel`](SalesChannel.md)
@@ -211,15 +207,15 @@ Defined in: [payload-types.ts:101](https://github.com/n-for-all/amerta/blob/main
 
 > **collectionsJoins**: \{ \}
 
-Defined in: [payload-types.ts:143](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L143)
+Defined in: [payload-types.ts:142](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L142)
 
 ***
 
 ### collectionsSelect
 
-> **collectionsSelect**: \{ `cart`: [`CartSelect`](CartSelect.md)\<`false`\> \| [`CartSelect`](CartSelect.md)\<`true`\>; `cart-rules`: [`CartRulesSelect`](CartRulesSelect.md)\<`false`\> \| [`CartRulesSelect`](CartRulesSelect.md)\<`true`\>; `categories`: [`CategoriesSelect`](CategoriesSelect.md)\<`false`\> \| [`CategoriesSelect`](CategoriesSelect.md)\<`true`\>; `collections`: [`CollectionsSelect`](CollectionsSelect.md)\<`false`\> \| [`CollectionsSelect`](CollectionsSelect.md)\<`true`\>; `country`: [`CountrySelect`](CountrySelect.md)\<`false`\> \| [`CountrySelect`](CountrySelect.md)\<`true`\>; `coupons`: [`CouponsSelect`](CouponsSelect.md)\<`false`\> \| [`CouponsSelect`](CouponsSelect.md)\<`true`\>; `currency`: [`CurrencySelect`](CurrencySelect.md)\<`false`\> \| [`CurrencySelect`](CurrencySelect.md)\<`true`\>; `customer-groups`: [`CustomerGroupsSelect`](CustomerGroupsSelect.md)\<`false`\> \| [`CustomerGroupsSelect`](CustomerGroupsSelect.md)\<`true`\>; `customer-tags`: [`CustomerTagsSelect`](CustomerTagsSelect.md)\<`false`\> \| [`CustomerTagsSelect`](CustomerTagsSelect.md)\<`true`\>; `customers`: [`CustomersSelect`](CustomersSelect.md)\<`false`\> \| [`CustomersSelect`](CustomersSelect.md)\<`true`\>; `email-templates`: [`EmailTemplatesSelect`](EmailTemplatesSelect.md)\<`false`\> \| [`EmailTemplatesSelect`](EmailTemplatesSelect.md)\<`true`\>; `form-submissions`: [`FormSubmissionsSelect`](FormSubmissionsSelect.md)\<`false`\> \| [`FormSubmissionsSelect`](FormSubmissionsSelect.md)\<`true`\>; `forms`: [`FormsSelect`](FormsSelect.md)\<`false`\> \| [`FormsSelect`](FormsSelect.md)\<`true`\>; `media`: [`MediaSelect`](MediaSelect.md)\<`false`\> \| [`MediaSelect`](MediaSelect.md)\<`true`\>; `menu`: [`MenuSelect`](MenuSelect.md)\<`false`\> \| [`MenuSelect`](MenuSelect.md)\<`true`\>; `orders`: [`OrdersSelect`](OrdersSelect.md)\<`false`\> \| [`OrdersSelect`](OrdersSelect.md)\<`true`\>; `pages`: [`PagesSelect`](PagesSelect.md)\<`false`\> \| [`PagesSelect`](PagesSelect.md)\<`true`\>; `payload-jobs`: [`PayloadJobsSelect`](PayloadJobsSelect.md)\<`false`\> \| [`PayloadJobsSelect`](PayloadJobsSelect.md)\<`true`\>; `payload-kv`: [`PayloadKvSelect`](PayloadKvSelect.md)\<`false`\> \| [`PayloadKvSelect`](PayloadKvSelect.md)\<`true`\>; `payload-locked-documents`: [`PayloadLockedDocumentsSelect`](PayloadLockedDocumentsSelect.md)\<`false`\> \| [`PayloadLockedDocumentsSelect`](PayloadLockedDocumentsSelect.md)\<`true`\>; `payload-migrations`: [`PayloadMigrationsSelect`](PayloadMigrationsSelect.md)\<`false`\> \| [`PayloadMigrationsSelect`](PayloadMigrationsSelect.md)\<`true`\>; `payload-preferences`: [`PayloadPreferencesSelect`](PayloadPreferencesSelect.md)\<`false`\> \| [`PayloadPreferencesSelect`](PayloadPreferencesSelect.md)\<`true`\>; `payment-method`: [`PaymentMethodSelect`](PaymentMethodSelect.md)\<`false`\> \| [`PaymentMethodSelect`](PaymentMethodSelect.md)\<`true`\>; `payments`: [`PaymentsSelect`](PaymentsSelect.md)\<`false`\> \| [`PaymentsSelect`](PaymentsSelect.md)\<`true`\>; `posts`: [`PostsSelect`](PostsSelect.md)\<`false`\> \| [`PostsSelect`](PostsSelect.md)\<`true`\>; `product-brands`: [`ProductBrandsSelect`](ProductBrandsSelect.md)\<`false`\> \| [`ProductBrandsSelect`](ProductBrandsSelect.md)\<`true`\>; `product-media`: [`ProductMediaSelect`](ProductMediaSelect.md)\<`false`\> \| [`ProductMediaSelect`](ProductMediaSelect.md)\<`true`\>; `product-options`: [`ProductOptionsSelect`](ProductOptionsSelect.md)\<`false`\> \| [`ProductOptionsSelect`](ProductOptionsSelect.md)\<`true`\>; `product-reviews`: [`ProductReviewsSelect`](ProductReviewsSelect.md)\<`false`\> \| [`ProductReviewsSelect`](ProductReviewsSelect.md)\<`true`\>; `product-tags`: [`ProductTagsSelect`](ProductTagsSelect.md)\<`false`\> \| [`ProductTagsSelect`](ProductTagsSelect.md)\<`true`\>; `products`: [`ProductsSelect`](ProductsSelect.md)\<`false`\> \| [`ProductsSelect`](ProductsSelect.md)\<`true`\>; `redirects`: [`RedirectsSelect`](RedirectsSelect.md)\<`false`\> \| [`RedirectsSelect`](RedirectsSelect.md)\<`true`\>; `sales-channel`: [`SalesChannelSelect`](SalesChannelSelect.md)\<`false`\> \| [`SalesChannelSelect`](SalesChannelSelect.md)\<`true`\>; `shipping`: [`ShippingSelect`](ShippingSelect.md)\<`false`\> \| [`ShippingSelect`](ShippingSelect.md)\<`true`\>; `store`: [`StoreSelect`](StoreSelect.md)\<`false`\> \| [`StoreSelect`](StoreSelect.md)\<`true`\>; `tags`: [`TagsSelect`](TagsSelect.md)\<`false`\> \| [`TagsSelect`](TagsSelect.md)\<`true`\>; `tax-rate`: [`TaxRateSelect`](TaxRateSelect.md)\<`false`\> \| [`TaxRateSelect`](TaxRateSelect.md)\<`true`\>; `translations`: [`TranslationsSelect`](TranslationsSelect.md)\<`false`\> \| [`TranslationsSelect`](TranslationsSelect.md)\<`true`\>; `users`: [`UsersSelect`](UsersSelect.md)\<`false`\> \| [`UsersSelect`](UsersSelect.md)\<`true`\>; `wishlist`: [`WishlistSelect`](WishlistSelect.md)\<`false`\> \| [`WishlistSelect`](WishlistSelect.md)\<`true`\>; \}
+> **collectionsSelect**: \{ `cart`: [`CartSelect`](CartSelect.md)\<`false`\> \| [`CartSelect`](CartSelect.md)\<`true`\>; `cart-rules`: [`CartRulesSelect`](CartRulesSelect.md)\<`false`\> \| [`CartRulesSelect`](CartRulesSelect.md)\<`true`\>; `categories`: [`CategoriesSelect`](CategoriesSelect.md)\<`false`\> \| [`CategoriesSelect`](CategoriesSelect.md)\<`true`\>; `collections`: [`CollectionsSelect`](CollectionsSelect.md)\<`false`\> \| [`CollectionsSelect`](CollectionsSelect.md)\<`true`\>; `country`: [`CountrySelect`](CountrySelect.md)\<`false`\> \| [`CountrySelect`](CountrySelect.md)\<`true`\>; `coupons`: [`CouponsSelect`](CouponsSelect.md)\<`false`\> \| [`CouponsSelect`](CouponsSelect.md)\<`true`\>; `currency`: [`CurrencySelect`](CurrencySelect.md)\<`false`\> \| [`CurrencySelect`](CurrencySelect.md)\<`true`\>; `customer-groups`: [`CustomerGroupsSelect`](CustomerGroupsSelect.md)\<`false`\> \| [`CustomerGroupsSelect`](CustomerGroupsSelect.md)\<`true`\>; `customer-tags`: [`CustomerTagsSelect`](CustomerTagsSelect.md)\<`false`\> \| [`CustomerTagsSelect`](CustomerTagsSelect.md)\<`true`\>; `customers`: [`CustomersSelect`](CustomersSelect.md)\<`false`\> \| [`CustomersSelect`](CustomersSelect.md)\<`true`\>; `email-templates`: [`EmailTemplatesSelect`](EmailTemplatesSelect.md)\<`false`\> \| [`EmailTemplatesSelect`](EmailTemplatesSelect.md)\<`true`\>; `form-submissions`: [`FormSubmissionsSelect`](FormSubmissionsSelect.md)\<`false`\> \| [`FormSubmissionsSelect`](FormSubmissionsSelect.md)\<`true`\>; `forms`: [`FormsSelect`](FormsSelect.md)\<`false`\> \| [`FormsSelect`](FormsSelect.md)\<`true`\>; `media`: [`MediaSelect`](MediaSelect.md)\<`false`\> \| [`MediaSelect`](MediaSelect.md)\<`true`\>; `menu`: [`MenuSelect`](MenuSelect.md)\<`false`\> \| [`MenuSelect`](MenuSelect.md)\<`true`\>; `orders`: [`OrdersSelect`](OrdersSelect.md)\<`false`\> \| [`OrdersSelect`](OrdersSelect.md)\<`true`\>; `pages`: [`PagesSelect`](PagesSelect.md)\<`false`\> \| [`PagesSelect`](PagesSelect.md)\<`true`\>; `payload-jobs`: [`PayloadJobsSelect`](PayloadJobsSelect.md)\<`false`\> \| [`PayloadJobsSelect`](PayloadJobsSelect.md)\<`true`\>; `payload-kv`: [`PayloadKvSelect`](PayloadKvSelect.md)\<`false`\> \| [`PayloadKvSelect`](PayloadKvSelect.md)\<`true`\>; `payload-locked-documents`: [`PayloadLockedDocumentsSelect`](PayloadLockedDocumentsSelect.md)\<`false`\> \| [`PayloadLockedDocumentsSelect`](PayloadLockedDocumentsSelect.md)\<`true`\>; `payload-migrations`: [`PayloadMigrationsSelect`](PayloadMigrationsSelect.md)\<`false`\> \| [`PayloadMigrationsSelect`](PayloadMigrationsSelect.md)\<`true`\>; `payload-preferences`: [`PayloadPreferencesSelect`](PayloadPreferencesSelect.md)\<`false`\> \| [`PayloadPreferencesSelect`](PayloadPreferencesSelect.md)\<`true`\>; `payment-method`: [`PaymentMethodSelect`](PaymentMethodSelect.md)\<`false`\> \| [`PaymentMethodSelect`](PaymentMethodSelect.md)\<`true`\>; `payments`: [`PaymentsSelect`](PaymentsSelect.md)\<`false`\> \| [`PaymentsSelect`](PaymentsSelect.md)\<`true`\>; `posts`: [`PostsSelect`](PostsSelect.md)\<`false`\> \| [`PostsSelect`](PostsSelect.md)\<`true`\>; `product-brands`: [`ProductBrandsSelect`](ProductBrandsSelect.md)\<`false`\> \| [`ProductBrandsSelect`](ProductBrandsSelect.md)\<`true`\>; `product-media`: [`ProductMediaSelect`](ProductMediaSelect.md)\<`false`\> \| [`ProductMediaSelect`](ProductMediaSelect.md)\<`true`\>; `product-options`: [`ProductOptionsSelect`](ProductOptionsSelect.md)\<`false`\> \| [`ProductOptionsSelect`](ProductOptionsSelect.md)\<`true`\>; `product-reviews`: [`ProductReviewsSelect`](ProductReviewsSelect.md)\<`false`\> \| [`ProductReviewsSelect`](ProductReviewsSelect.md)\<`true`\>; `product-tags`: [`ProductTagsSelect`](ProductTagsSelect.md)\<`false`\> \| [`ProductTagsSelect`](ProductTagsSelect.md)\<`true`\>; `products`: [`ProductsSelect`](ProductsSelect.md)\<`false`\> \| [`ProductsSelect`](ProductsSelect.md)\<`true`\>; `sales-channel`: [`SalesChannelSelect`](SalesChannelSelect.md)\<`false`\> \| [`SalesChannelSelect`](SalesChannelSelect.md)\<`true`\>; `shipping`: [`ShippingSelect`](ShippingSelect.md)\<`false`\> \| [`ShippingSelect`](ShippingSelect.md)\<`true`\>; `store`: [`StoreSelect`](StoreSelect.md)\<`false`\> \| [`StoreSelect`](StoreSelect.md)\<`true`\>; `tags`: [`TagsSelect`](TagsSelect.md)\<`false`\> \| [`TagsSelect`](TagsSelect.md)\<`true`\>; `tax-rate`: [`TaxRateSelect`](TaxRateSelect.md)\<`false`\> \| [`TaxRateSelect`](TaxRateSelect.md)\<`true`\>; `translations`: [`TranslationsSelect`](TranslationsSelect.md)\<`false`\> \| [`TranslationsSelect`](TranslationsSelect.md)\<`true`\>; `users`: [`UsersSelect`](UsersSelect.md)\<`false`\> \| [`UsersSelect`](UsersSelect.md)\<`true`\>; `wishlist`: [`WishlistSelect`](WishlistSelect.md)\<`false`\> \| [`WishlistSelect`](WishlistSelect.md)\<`true`\>; \}
 
-Defined in: [payload-types.ts:144](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L144)
+Defined in: [payload-types.ts:143](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L143)
 
 #### cart
 
@@ -345,10 +341,6 @@ Defined in: [payload-types.ts:144](https://github.com/n-for-all/amerta/blob/main
 
 > **products**: [`ProductsSelect`](ProductsSelect.md)\<`false`\> \| [`ProductsSelect`](ProductsSelect.md)\<`true`\>
 
-#### redirects
-
-> **redirects**: [`RedirectsSelect`](RedirectsSelect.md)\<`false`\> \| [`RedirectsSelect`](RedirectsSelect.md)\<`true`\>
-
 #### sales-channel
 
 > **sales-channel**: [`SalesChannelSelect`](SalesChannelSelect.md)\<`false`\> \| [`SalesChannelSelect`](SalesChannelSelect.md)\<`true`\>
@@ -387,7 +379,7 @@ Defined in: [payload-types.ts:144](https://github.com/n-for-all/amerta/blob/main
 
 > **db**: \{ `defaultIDType`: `string`; \}
 
-Defined in: [payload-types.ts:186](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L186)
+Defined in: [payload-types.ts:184](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L184)
 
 #### defaultIDType
 
@@ -399,15 +391,15 @@ Defined in: [payload-types.ts:186](https://github.com/n-for-all/amerta/blob/main
 
 > **fallbackLocale**: `false` \| `"en"` \| `"es"` \| `"zh"` \| `"ja"` \| `"ko"` \| `"fr"` \| `"de"` \| `"it"` \| `"pt"` \| `"nl"` \| `"ru"` \| `"pl"` \| `"tr"` \| `"cs"` \| `"el"` \| `"ar"` \| `"hi"` \| `"id"` \| `"th"` \| `"vi"` \| `"ms"` \| `"sv"` \| `"da"` \| `"no"` \| `"fi"` \| `"false"` \| `"none"` \| `"null"` \| (`"en"` \| `"es"` \| `"zh"` \| `"ja"` \| `"ko"` \| `"fr"` \| `"de"` \| `"it"` \| `"pt"` \| `"nl"` \| `"ru"` \| `"pl"` \| `"tr"` \| `"cs"` \| `"el"` \| `"ar"` \| `"hi"` \| `"id"` \| `"th"` \| `"vi"` \| `"ms"` \| `"sv"` \| `"da"` \| `"no"` \| `"fi"`)[] \| `null`
 
-Defined in: [payload-types.ts:189](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L189)
+Defined in: [payload-types.ts:187](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L187)
 
 ***
 
 ### globals
 
-> **globals**: \{ `ecommerce-settings`: [`EcommerceSettings`](EcommerceSettings.md); `footer`: [`Footer`](Footer.md); `header`: [`Header`](Header.md); `settings`: [`Settings`](Settings.md); \}
+> **globals**: \{ `ecommerce-settings`: [`EcommerceSettings`](EcommerceSettings.md); `footer`: [`Footer`](Footer.md); `header`: [`Header`](Header.md); `integrations`: [`Integrations`](Integrations.md); `settings`: [`Settings`](Settings.md); \}
 
-Defined in: [payload-types.ts:247](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L247)
+Defined in: [payload-types.ts:245](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L245)
 
 #### ecommerce-settings
 
@@ -421,6 +413,10 @@ Defined in: [payload-types.ts:247](https://github.com/n-for-all/amerta/blob/main
 
 > **header**: [`Header`](Header.md)
 
+#### integrations
+
+> **integrations**: [`Integrations`](Integrations.md)
+
 #### settings
 
 > **settings**: [`Settings`](Settings.md)
@@ -429,9 +425,9 @@ Defined in: [payload-types.ts:247](https://github.com/n-for-all/amerta/blob/main
 
 ### globalsSelect
 
-> **globalsSelect**: \{ `ecommerce-settings`: [`EcommerceSettingsSelect`](EcommerceSettingsSelect.md)\<`false`\> \| [`EcommerceSettingsSelect`](EcommerceSettingsSelect.md)\<`true`\>; `footer`: [`FooterSelect`](FooterSelect.md)\<`false`\> \| [`FooterSelect`](FooterSelect.md)\<`true`\>; `header`: [`HeaderSelect`](HeaderSelect.md)\<`false`\> \| [`HeaderSelect`](HeaderSelect.md)\<`true`\>; `settings`: [`SettingsSelect`](SettingsSelect.md)\<`false`\> \| [`SettingsSelect`](SettingsSelect.md)\<`true`\>; \}
+> **globalsSelect**: \{ `ecommerce-settings`: [`EcommerceSettingsSelect`](EcommerceSettingsSelect.md)\<`false`\> \| [`EcommerceSettingsSelect`](EcommerceSettingsSelect.md)\<`true`\>; `footer`: [`FooterSelect`](FooterSelect.md)\<`false`\> \| [`FooterSelect`](FooterSelect.md)\<`true`\>; `header`: [`HeaderSelect`](HeaderSelect.md)\<`false`\> \| [`HeaderSelect`](HeaderSelect.md)\<`true`\>; `integrations`: [`IntegrationsSelect`](IntegrationsSelect.md)\<`false`\> \| [`IntegrationsSelect`](IntegrationsSelect.md)\<`true`\>; `settings`: [`SettingsSelect`](SettingsSelect.md)\<`false`\> \| [`SettingsSelect`](SettingsSelect.md)\<`true`\>; \}
 
-Defined in: [payload-types.ts:253](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L253)
+Defined in: [payload-types.ts:252](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L252)
 
 #### ecommerce-settings
 
@@ -445,6 +441,10 @@ Defined in: [payload-types.ts:253](https://github.com/n-for-all/amerta/blob/main
 
 > **header**: [`HeaderSelect`](HeaderSelect.md)\<`false`\> \| [`HeaderSelect`](HeaderSelect.md)\<`true`\>
 
+#### integrations
+
+> **integrations**: [`IntegrationsSelect`](IntegrationsSelect.md)\<`false`\> \| [`IntegrationsSelect`](IntegrationsSelect.md)\<`true`\>
+
 #### settings
 
 > **settings**: [`SettingsSelect`](SettingsSelect.md)\<`false`\> \| [`SettingsSelect`](SettingsSelect.md)\<`true`\>
@@ -455,7 +455,7 @@ Defined in: [payload-types.ts:253](https://github.com/n-for-all/amerta/blob/main
 
 > **jobs**: \{ `tasks`: \{ `inline`: \{ `input`: `unknown`; `output`: `unknown`; \}; `schedulePublish`: [`TaskSchedulePublish`](TaskSchedulePublish.md); \}; `workflows`: `unknown`; \}
 
-Defined in: [payload-types.ts:292](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L292)
+Defined in: [payload-types.ts:286](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L286)
 
 #### tasks
 
@@ -493,6 +493,6 @@ Defined in: [payload-types.ts:259](https://github.com/n-for-all/amerta/blob/main
 
 ### user
 
-> **user**: [`Customer`](Customer.md) & \{ `collection`: `"customers"`; \} \| [`User`](User.md) & \{ `collection`: `"users"`; \}
+> **user**: [`User`](User.md) \| [`Customer`](Customer.md)
 
 Defined in: [payload-types.ts:285](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L285)

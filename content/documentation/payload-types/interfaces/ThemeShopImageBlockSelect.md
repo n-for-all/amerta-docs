@@ -11,7 +11,7 @@ layout: docs
 
 # Interface: ThemeShopImageBlockSelect\<T\>
 
-Defined in: [payload-types.ts:4125](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4125)
+Defined in: [payload-types.ts:4089](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4089)
 
 This interface was referenced by `Config`'s JSON-Schema
 via the `definition` "ThemeShopImageBlock_select".
@@ -28,7 +28,7 @@ via the `definition` "ThemeShopImageBlock_select".
 
 > `optional` **blockName**: `T`
 
-Defined in: [payload-types.ts:4138](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4138)
+Defined in: [payload-types.ts:4102](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4102)
 
 ***
 
@@ -36,7 +36,7 @@ Defined in: [payload-types.ts:4138](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **contentSettings**: `T` \| \{ `overlayOpacity?`: `T`; `position?`: `T`; `text?`: `T`; \}
 
-Defined in: [payload-types.ts:4130](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4130)
+Defined in: [payload-types.ts:4094](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4094)
 
 ***
 
@@ -44,7 +44,7 @@ Defined in: [payload-types.ts:4130](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **enableParallax**: `T`
 
-Defined in: [payload-types.ts:4128](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4128)
+Defined in: [payload-types.ts:4092](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4092)
 
 ***
 
@@ -52,7 +52,7 @@ Defined in: [payload-types.ts:4128](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **height**: `T`
 
-Defined in: [payload-types.ts:4129](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4129)
+Defined in: [payload-types.ts:4093](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4093)
 
 ***
 
@@ -60,7 +60,7 @@ Defined in: [payload-types.ts:4129](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **hideOnFrontend**: `T`
 
-Defined in: [payload-types.ts:4126](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4126)
+Defined in: [payload-types.ts:4090](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4090)
 
 ***
 
@@ -68,7 +68,7 @@ Defined in: [payload-types.ts:4126](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **id**: `T`
 
-Defined in: [payload-types.ts:4137](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4137)
+Defined in: [payload-types.ts:4101](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4101)
 
 ***
 
@@ -76,4 +76,4 @@ Defined in: [payload-types.ts:4137](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **image**: `T`
 
-Defined in: [payload-types.ts:4127](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4127)
+Defined in: [payload-types.ts:4091](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4091)

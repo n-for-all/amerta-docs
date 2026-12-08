@@ -13,7 +13,7 @@ layout: docs
 
 > **getAllProductOptions**(`locale?`): `Promise`\<[`ProductOption`](../../../../../payload-types/interfaces/ProductOption.md)[]\>
 
-Defined in: [amerta/theme/utilities/get-product-options.ts:60](https://github.com/n-for-all/amerta/blob/main/src/amerta/theme/utilities/get-product-options.ts#L60)
+Defined in: [amerta/theme/utilities/get-product-options.ts:63](https://github.com/n-for-all/amerta/blob/main/src/amerta/theme/utilities/get-product-options.ts#L63)
 
 Fetches all product options
 

@@ -11,7 +11,7 @@ layout: docs
 
 # Interface: SalesChannel
 
-Defined in: [payload-types.ts:1255](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1255)
+Defined in: [payload-types.ts:1250](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1250)
 
 This interface was referenced by `Config`'s JSON-Schema
 via the `definition` "sales-channel".
@@ -22,7 +22,7 @@ via the `definition` "sales-channel".
 
 > **createdAt**: `string`
 
-Defined in: [payload-types.ts:1273](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1273)
+Defined in: [payload-types.ts:1268](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1268)
 
 ***
 
@@ -30,7 +30,7 @@ Defined in: [payload-types.ts:1273](https://github.com/n-for-all/amerta/blob/mai
 
 > **currencies**: \{ `currency?`: `string` \| [`Currency`](Currency.md) \| `null`; `exchangeRate?`: `number` \| `null`; `id?`: `string` \| `null`; `isDefault?`: `boolean` \| `null`; \}[]
 
-Defined in: [payload-types.ts:1259](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1259)
+Defined in: [payload-types.ts:1254](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1254)
 
 #### currency?
 
@@ -56,7 +56,7 @@ Exchange rate relative to USD (Important), it will automatically convert the pri
 
 > `optional` **description**: `string` \| `null`
 
-Defined in: [payload-types.ts:1268](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1268)
+Defined in: [payload-types.ts:1263](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1263)
 
 ***
 
@@ -64,7 +64,7 @@ Defined in: [payload-types.ts:1268](https://github.com/n-for-all/amerta/blob/mai
 
 > **enabled**: `"0"` \| `"1"`
 
-Defined in: [payload-types.ts:1258](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1258)
+Defined in: [payload-types.ts:1253](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1253)
 
 ***
 
@@ -72,7 +72,7 @@ Defined in: [payload-types.ts:1258](https://github.com/n-for-all/amerta/blob/mai
 
 > **id**: `string`
 
-Defined in: [payload-types.ts:1256](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1256)
+Defined in: [payload-types.ts:1251](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1251)
 
 ***
 
@@ -80,7 +80,7 @@ Defined in: [payload-types.ts:1256](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **isDefault**: `boolean` \| `null`
 
-Defined in: [payload-types.ts:1272](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1272)
+Defined in: [payload-types.ts:1267](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1267)
 
 Only one sales channel can be marked as default
 
@@ -90,7 +90,7 @@ Only one sales channel can be marked as default
 
 > **name**: `string`
 
-Defined in: [payload-types.ts:1257](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1257)
+Defined in: [payload-types.ts:1252](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1252)
 
 ***
 
@@ -98,4 +98,4 @@ Defined in: [payload-types.ts:1257](https://github.com/n-for-all/amerta/blob/mai
 
 > **updatedAt**: `string`
 
-Defined in: [payload-types.ts:1274](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1274)
+Defined in: [payload-types.ts:1269](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1269)

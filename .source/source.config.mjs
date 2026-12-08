@@ -1,5 +1,5 @@
 // source.config.ts
-import { defineDocs, defineConfig } from "fumadocs-mdx/config";
+import { defineDocs, defineConfig, applyMdxPreset } from "fumadocs-mdx/config";
 import { z } from "zod";
 var docs = defineDocs({
   dir: "content",
@@ -12,9 +12,11 @@ var docs = defineDocs({
       "**/*.{md,mdx}",
       "!**/app/layout/README"
     ],
-    mdxOptions: {
+    // Collection-level options replace Fumadocs' defaults, so apply the preset
+    // explicitly to keep GFM tables, code highlighting and heading anchors.
+    mdxOptions: applyMdxPreset({
       format: "mdx"
-    }
+    })
   }
 });
 var source_config_default = defineConfig();

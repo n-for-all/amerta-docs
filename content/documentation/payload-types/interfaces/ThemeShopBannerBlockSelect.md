@@ -11,7 +11,7 @@ layout: docs
 
 # Interface: ThemeShopBannerBlockSelect\<T\>
 
-Defined in: [payload-types.ts:3918](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3918)
+Defined in: [payload-types.ts:3882](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3882)
 
 This interface was referenced by `Config`'s JSON-Schema
 via the `definition` "ThemeShopBannerBlock_select".
@@ -28,7 +28,7 @@ via the `definition` "ThemeShopBannerBlock_select".
 
 > `optional` **blockName**: `T`
 
-Defined in: [payload-types.ts:3923](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3923)
+Defined in: [payload-types.ts:3887](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3887)
 
 ***
 
@@ -36,7 +36,7 @@ Defined in: [payload-types.ts:3923](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **content**: `T`
 
-Defined in: [payload-types.ts:3921](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3921)
+Defined in: [payload-types.ts:3885](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3885)
 
 ***
 
@@ -44,7 +44,7 @@ Defined in: [payload-types.ts:3921](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **hideOnFrontend**: `T`
 
-Defined in: [payload-types.ts:3919](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3919)
+Defined in: [payload-types.ts:3883](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3883)
 
 ***
 
@@ -52,7 +52,7 @@ Defined in: [payload-types.ts:3919](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **id**: `T`
 
-Defined in: [payload-types.ts:3922](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3922)
+Defined in: [payload-types.ts:3886](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3886)
 
 ***
 
@@ -60,4 +60,4 @@ Defined in: [payload-types.ts:3922](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **style**: `T`
 
-Defined in: [payload-types.ts:3920](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3920)
+Defined in: [payload-types.ts:3884](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3884)

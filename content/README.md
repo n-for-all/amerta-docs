@@ -1,68 +1,43 @@
 ---
-title: Overview
+title: Amerta Documentation
+description: Guides and code reference for Amerta, the e-commerce skeleton built on Payload CMS and Next.js.
 layout: docs
 ---
 
-# Amerta Documentation
+Amerta is an e-commerce skeleton built on **Payload CMS 3** and **Next.js 16**. Each shop gets its own look from a **theme**, the files in `src/theme`, and never edits Amerta itself. That keeps every shop able to take Amerta's updates.
 
-![Version](https://img.shields.io/github/v/release/n-for-all/amerta?style=flat-square)
-![License](https://img.shields.io/github/license/n-for-all/amerta?style=flat-square)
-![Stars](https://img.shields.io/github/stars/n-for-all/amerta?style=flat-square)
+## First: where does the store run?
 
-Welcome to the official technical reference for **Amerta**, the high-performance e-commerce engine built on **Payload CMS** and **Next.js**. 
+There are two ways to run an Amerta store, and they are built differently. Pick yours before following any guide.
 
-This documentation covers our modular architecture, API endpoints, and the integration patterns used to drive a modern shopping experience.
+| | **On the Amerta platform** | **Self-hosted** |
+|---|---|---|
+| What it is | A store created at [amerta.io](https://amerta.io). Amerta runs the server, the database, the builds and the updates. | You run Amerta on your own server, with your own MongoDB. |
+| What you work on | Only the theme, in `src/theme` | The whole project: theme, `.env`, server, updates |
+| Start with | [Themes on the Amerta platform](/guides/amerta-platform.md) | [Installation](/guides/installation.md) |
+| Then | [Theme files](/guides/building-sites.md) | [Configuration](/guides/configuration.md), [Theme files](/guides/building-sites.md), [Deployment](/guides/deployment.md) |
+| Quick start | `npm install -g @amerta-dev/cli`, then `amerta dev` in an empty folder | `npx create-amerta-app my-store`, then `npm run dev` |
 
----
+A folder made by `amerta dev` has a `.amerta-dev.json` file. If yours has one, the store is on the platform: change only `src/theme`, and ignore everything in these docs about `.env`, MongoDB, servers, deployment and `npm run system:upgrade`. [Themes on the Amerta platform](/guides/amerta-platform.md#for-ai-assistants) lists the rules.
 
-## 🚀 Quick Navigation
+The feature guides below (catalog, checkout, content, integrations) apply to both. Where one tells you to set something in `.env`, a store on the platform already has it set by Amerta.
 
-<div className="grid grid-cols-1 md:grid-cols-2 gap-4 my-8">
-  <div className="p-4 border rounded-lg hover:bg-fd-accent transition-colors">
-    ### [View Documentation](/documentation)
-    Browse the full guide on setup, configuration, and Payload CMS integration.
-  </div>
-  <div className="p-4 border rounded-lg hover:bg-fd-accent transition-colors">
-    ### [Building sites on Amerta](/guides/building-sites.md)
-    Create a client site, give it its own theme, override any page, and keep receiving updates.
-  </div>
-  <div className="p-4 border rounded-lg hover:bg-fd-accent transition-colors">
-    ### [GitHub Repository](https://github.com/n-for-all/amerta)
-    Access the source code, contribute, or report issues directly on GitHub.
-  </div>
-</div>
+The docs have two tabs:
 
----
+- **Guides** explain how to build, run and update a shop.
+- **Reference** is generated from the source code and lists every function, collection and type.
 
-## 🏗 Modular Architecture
+## Guides by topic
 
-Amerta is organized into specialized modules to ensure a clean separation between the store logic and the customer experience.
+| Topic | Guides |
+|---|---|
+| Amerta platform | [Themes on the Amerta platform](/guides/amerta-platform.md) |
+| Catalog | [Products](/guides/products.md), [Offers and coupons](/guides/offers-and-coupons.md) |
+| Checkout | [Currencies](/guides/currencies.md), [Payments](/guides/payments.md), [Shipping and tax](/guides/shipping-and-tax.md), [Orders and emails](/guides/orders-and-emails.md), [Customers](/guides/customers.md) |
+| Content | [Pages, blog and menus](/guides/content.md), [Translations](/guides/translations.md), [SEO](/guides/seo.md) |
+| Integrations | [Apps](/guides/apps.md), [Analytics](/guides/analytics.md), [MCP](/guides/mcp.md) |
+| Themes | [Theme files](/guides/building-sites.md) |
+| Self-hosting | [Installation](/guides/installation.md), [Configuration](/guides/configuration.md), [Deployment](/guides/deployment.md), [Project structure](/guides/project-structure.md) |
+| Code | [Reference](/documentation/readme.md) |
 
-
-
-### ﹙customer﹚
-Handles the entire user lifecycle, including:
-* **Authentication:** Secure login/register flows.
-* **Profile Management:** Address books and user preferences.
-* **Orders:** Real-time tracking and purchase history.
-
-### ﹙ecommerce﹚
-The engine driving the sales funnel:
-* **Cart Logic:** Persistent server-side and client-side cart synchronization.
-* **Checkout:** Multi-step secure payment processing.
-* **Products:** Dynamic routing for Payload-managed collections.
-
-### ﹙admin﹚
-Extensions for the Payload CMS dashboard:
-* Custom UI components for store managers.
-* Advanced SEO and metadata controls.
-* Webhook configurations for inventory sync.
-
----
-
-## 🛠 Developer Setup
-
-To start building with the Amerta template, use our CLI to clone the latest stable build:
-
-```bash
-npx create-amerta-app@latest
+The source code is on [GitHub](https://github.com/n-for-all/amerta). Report bugs in [GitHub issues](https://github.com/n-for-all/amerta/issues). For a store on the platform, ask us from [your account](https://admin.amerta.io) or on [Discord](https://discord.gg/GMDCny785D).

@@ -11,7 +11,7 @@ layout: docs
 
 # Interface: Shipping
 
-Defined in: [payload-types.ts:2618](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2618)
+Defined in: [payload-types.ts:2622](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2622)
 
 This interface was referenced by `Config`'s JSON-Schema
 via the `definition` "shipping".
@@ -22,7 +22,7 @@ via the `definition` "shipping".
 
 > `optional` **active**: `boolean` \| `null`
 
-Defined in: [payload-types.ts:2703](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2703)
+Defined in: [payload-types.ts:2707](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2707)
 
 Enable or disable this shipping method
 
@@ -32,7 +32,7 @@ Enable or disable this shipping method
 
 > **citiesType**: `"all"` \| `"specific"`
 
-Defined in: [payload-types.ts:2639](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2639)
+Defined in: [payload-types.ts:2643](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2643)
 
 Choose whether this applies to all cities or specific ones
 
@@ -42,7 +42,7 @@ Choose whether this applies to all cities or specific ones
 
 > **cost**: `number`
 
-Defined in: [payload-types.ts:2679](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2679)
+Defined in: [payload-types.ts:2683](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2683)
 
 Shipping cost in currency units (e.g., 5.00 for $5)
 
@@ -52,7 +52,7 @@ Shipping cost in currency units (e.g., 5.00 for $5)
 
 > **country**: `string` \| [`Country`](Country.md)
 
-Defined in: [payload-types.ts:2635](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2635)
+Defined in: [payload-types.ts:2639](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2639)
 
 Select the country this shipping method applies to
 
@@ -62,7 +62,7 @@ Select the country this shipping method applies to
 
 > **createdAt**: `string`
 
-Defined in: [payload-types.ts:2712](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2712)
+Defined in: [payload-types.ts:2716](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2716)
 
 ***
 
@@ -70,7 +70,7 @@ Defined in: [payload-types.ts:2712](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **description**: `string` \| `null`
 
-Defined in: [payload-types.ts:2631](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2631)
+Defined in: [payload-types.ts:2635](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2635)
 
 Optional description of the shipping method
 
@@ -80,7 +80,7 @@ Optional description of the shipping method
 
 > **estimatedDaysMax**: `number`
 
-Defined in: [payload-types.ts:2687](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2687)
+Defined in: [payload-types.ts:2691](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2691)
 
 Maximum delivery days
 
@@ -90,7 +90,7 @@ Maximum delivery days
 
 > **estimatedDaysMin**: `number`
 
-Defined in: [payload-types.ts:2683](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2683)
+Defined in: [payload-types.ts:2687](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2687)
 
 Minimum delivery days
 
@@ -100,7 +100,7 @@ Minimum delivery days
 
 > `optional` **freeThreshold**: `number` \| `null`
 
-Defined in: [payload-types.ts:2699](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2699)
+Defined in: [payload-types.ts:2703](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2703)
 
 Order amount above which shipping is free (leave empty for no free shipping)
 
@@ -110,7 +110,7 @@ Order amount above which shipping is free (leave empty for no free shipping)
 
 > **id**: `string`
 
-Defined in: [payload-types.ts:2619](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2619)
+Defined in: [payload-types.ts:2623](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2623)
 
 ***
 
@@ -118,7 +118,7 @@ Defined in: [payload-types.ts:2619](https://github.com/n-for-all/amerta/blob/mai
 
 > **label**: `string`
 
-Defined in: [payload-types.ts:2627](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2627)
+Defined in: [payload-types.ts:2631](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2631)
 
 Label displayed to customers (e.g., 'Standard - 5-7 days')
 
@@ -128,7 +128,7 @@ Label displayed to customers (e.g., 'Standard - 5-7 days')
 
 > **name**: `string`
 
-Defined in: [payload-types.ts:2623](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2623)
+Defined in: [payload-types.ts:2627](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2627)
 
 e.g., Standard Shipping, Express Delivery
 
@@ -138,7 +138,7 @@ e.g., Standard Shipping, Express Delivery
 
 > **salesChannel**: `string` \| [`SalesChannel`](SalesChannel.md)
 
-Defined in: [payload-types.ts:2707](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2707)
+Defined in: [payload-types.ts:2711](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2711)
 
 This shipping method will only be available in the selected sales channels.
 
@@ -148,7 +148,7 @@ This shipping method will only be available in the selected sales channels.
 
 > `optional` **sortOrder**: `number` \| `null`
 
-Defined in: [payload-types.ts:2711](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2711)
+Defined in: [payload-types.ts:2715](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2715)
 
 Order in which to display shipping options
 
@@ -158,7 +158,7 @@ Order in which to display shipping options
 
 > `optional` **specificCities**: \{ `active?`: `boolean` \| `null`; `city`: `string`; `code`: `string`; `cost`: `number`; `estimatedDaysMax`: `number`; `estimatedDaysMin`: `number`; `freeThreshold?`: `number` \| `null`; `id?`: `string` \| `null`; \}[] \| `null`
 
-Defined in: [payload-types.ts:2643](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2643)
+Defined in: [payload-types.ts:2647](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2647)
 
 Define specific cities for this shipping method
 
@@ -168,7 +168,7 @@ Define specific cities for this shipping method
 
 > `optional` **taxable**: `boolean` \| `null`
 
-Defined in: [payload-types.ts:2691](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2691)
+Defined in: [payload-types.ts:2695](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2695)
 
 Whether this shipping cost is subject to tax
 
@@ -178,7 +178,7 @@ Whether this shipping cost is subject to tax
 
 > `optional` **taxRate**: `number` \| `null`
 
-Defined in: [payload-types.ts:2695](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2695)
+Defined in: [payload-types.ts:2699](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2699)
 
 Tax rate as percentage (e.g., 8.7 for 8.7%)
 
@@ -188,4 +188,4 @@ Tax rate as percentage (e.g., 8.7 for 8.7%)
 
 > **updatedAt**: `string`
 
-Defined in: [payload-types.ts:2713](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2713)
+Defined in: [payload-types.ts:2717](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2717)

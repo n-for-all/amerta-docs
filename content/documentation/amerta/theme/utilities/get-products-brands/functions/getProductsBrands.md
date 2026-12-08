@@ -11,7 +11,7 @@ layout: docs
 
 # Function: getProductsBrands()
 
-> **getProductsBrands**(`collectionId?`, `isDraftMode?`): `Promise`\<`ProductBrand`[]\>
+> **getProductsBrands**(`collectionId?`, `isDraftMode?`): `Promise`\<[`ProductBrand`](../../../../../payload-types/interfaces/ProductBrand.md)[]\>
 
 Defined in: [amerta/theme/utilities/get-products-brands.ts:4](https://github.com/n-for-all/amerta/blob/main/src/amerta/theme/utilities/get-products-brands.ts#L4)
 
@@ -24,4 +24,4 @@ Defined in: [amerta/theme/utilities/get-products-brands.ts:4](https://github.com
 
 ## Returns
 
-`Promise`\<`ProductBrand`[]\>
+`Promise`\<[`ProductBrand`](../../../../../payload-types/interfaces/ProductBrand.md)[]\>

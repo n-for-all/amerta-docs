@@ -11,7 +11,7 @@ layout: docs
 
 # Interface: ThemeShopImageBlock
 
-Defined in: [payload-types.ts:2233](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2233)
+Defined in: [payload-types.ts:2228](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2228)
 
 This interface was referenced by `Config`'s JSON-Schema
 via the `definition` "ThemeShopImageBlock".
@@ -22,7 +22,7 @@ via the `definition` "ThemeShopImageBlock".
 
 > `optional` **blockName**: `string` \| `null`
 
-Defined in: [payload-types.ts:2261](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2261)
+Defined in: [payload-types.ts:2256](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2256)
 
 ***
 
@@ -30,7 +30,7 @@ Defined in: [payload-types.ts:2261](https://github.com/n-for-all/amerta/blob/mai
 
 > **blockType**: `"themeShopImageBlock"`
 
-Defined in: [payload-types.ts:2262](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2262)
+Defined in: [payload-types.ts:2257](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2257)
 
 ***
 
@@ -38,7 +38,7 @@ Defined in: [payload-types.ts:2262](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **contentSettings**: \{ `overlayOpacity?`: `"0"` \| `"20"` \| `"50"` \| `"80"` \| `null`; `position?`: `"center"` \| `"left"` \| `"right"` \| `null`; `text?`: \{\[`k`: `string`\]: `unknown`; `root`: \{ `children`: \{\[`k`: `string`\]: `unknown`; `type`: `any`; `version`: `number`; \}[]; `direction`: `"rtl"` \| `"ltr"` \| `null`; `format`: `""` \| `"center"` \| `"left"` \| `"start"` \| `"right"` \| `"end"` \| `"justify"`; `indent`: `number`; `type`: `string`; `version`: `number`; \}; \} \| `null`; \}
 
-Defined in: [payload-types.ts:2241](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2241)
+Defined in: [payload-types.ts:2236](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2236)
 
 #### overlayOpacity?
 
@@ -58,7 +58,7 @@ Defined in: [payload-types.ts:2241](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **enableParallax**: `boolean` \| `null`
 
-Defined in: [payload-types.ts:2239](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2239)
+Defined in: [payload-types.ts:2234](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2234)
 
 ***
 
@@ -66,7 +66,7 @@ Defined in: [payload-types.ts:2239](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **height**: `"small"` \| `"medium"` \| `"large"` \| `"screen"` \| `null`
 
-Defined in: [payload-types.ts:2240](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2240)
+Defined in: [payload-types.ts:2235](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2235)
 
 ***
 
@@ -74,7 +74,7 @@ Defined in: [payload-types.ts:2240](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **hideOnFrontend**: `boolean` \| `null`
 
-Defined in: [payload-types.ts:2237](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2237)
+Defined in: [payload-types.ts:2232](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2232)
 
 Toggle to hide this section from the live website.
 
@@ -84,7 +84,7 @@ Toggle to hide this section from the live website.
 
 > `optional` **id**: `string` \| `null`
 
-Defined in: [payload-types.ts:2260](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2260)
+Defined in: [payload-types.ts:2255](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2255)
 
 ***
 
@@ -92,4 +92,4 @@ Defined in: [payload-types.ts:2260](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **image**: `string` \| [`Media`](Media.md) \| `null`
 
-Defined in: [payload-types.ts:2238](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2238)
+Defined in: [payload-types.ts:2233](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2233)

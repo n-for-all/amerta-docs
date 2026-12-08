@@ -4,11 +4,16 @@ const withMDX = createMDX();
 
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  reactStrictMode: true,
-  turbopack: {
-    root: __dirname,
-  },
-  pageExtensions: ['js', 'jsx', 'ts', 'tsx', 'md', 'mdx'],
+    output: "standalone" as const,
+    reactStrictMode: true,
+    trailingSlash: true,
+    images: {
+        unoptimized: true, // This stops the 'blocks/images' requirement during build
+    },
+    turbopack: {
+        root: __dirname,
+    },
+    pageExtensions: ["js", "jsx", "ts", "tsx", "md", "mdx"],
 };
 
 export default withMDX(nextConfig); //

@@ -13,4 +13,4 @@ layout: docs
 
 > `const` **ProductOptions**: `CollectionConfig`
 
-Defined in: [amerta/payload/collections/Products/ProductOptions.ts:9](https://github.com/n-for-all/amerta/blob/main/src/amerta/payload/collections/Products/ProductOptions.ts#L9)
+Defined in: [amerta/payload/collections/Products/ProductOptions.ts:10](https://github.com/n-for-all/amerta/blob/main/src/amerta/payload/collections/Products/ProductOptions.ts#L10)

@@ -11,7 +11,7 @@ layout: docs
 
 # Interface: SalesChannelSelect\<T\>
 
-Defined in: [payload-types.ts:4505](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4505)
+Defined in: [payload-types.ts:4469](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4469)
 
 This interface was referenced by `Config`'s JSON-Schema
 via the `definition` "sales-channel_select".
@@ -28,7 +28,7 @@ via the `definition` "sales-channel_select".
 
 > `optional` **createdAt**: `T`
 
-Defined in: [payload-types.ts:4518](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4518)
+Defined in: [payload-types.ts:4482](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4482)
 
 ***
 
@@ -36,7 +36,7 @@ Defined in: [payload-types.ts:4518](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **currencies**: `T` \| \{ `currency?`: `T`; `exchangeRate?`: `T`; `id?`: `T`; `isDefault?`: `T`; \}
 
-Defined in: [payload-types.ts:4508](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4508)
+Defined in: [payload-types.ts:4472](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4472)
 
 ***
 
@@ -44,7 +44,7 @@ Defined in: [payload-types.ts:4508](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **description**: `T`
 
-Defined in: [payload-types.ts:4516](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4516)
+Defined in: [payload-types.ts:4480](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4480)
 
 ***
 
@@ -52,7 +52,7 @@ Defined in: [payload-types.ts:4516](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **enabled**: `T`
 
-Defined in: [payload-types.ts:4507](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4507)
+Defined in: [payload-types.ts:4471](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4471)
 
 ***
 
@@ -60,7 +60,7 @@ Defined in: [payload-types.ts:4507](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **isDefault**: `T`
 
-Defined in: [payload-types.ts:4517](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4517)
+Defined in: [payload-types.ts:4481](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4481)
 
 ***
 
@@ -68,7 +68,7 @@ Defined in: [payload-types.ts:4517](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **name**: `T`
 
-Defined in: [payload-types.ts:4506](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4506)
+Defined in: [payload-types.ts:4470](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4470)
 
 ***
 
@@ -76,4 +76,4 @@ Defined in: [payload-types.ts:4506](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **updatedAt**: `T`
 
-Defined in: [payload-types.ts:4519](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4519)
+Defined in: [payload-types.ts:4483](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4483)

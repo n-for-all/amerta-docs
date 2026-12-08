@@ -11,7 +11,7 @@ layout: docs
 
 # Function: getBlogPostByHandle()
 
-> **getBlogPostByHandle**(`handle`, `locale?`): `Promise`\<`Post` \| `null`\>
+> **getBlogPostByHandle**(`handle`, `locale?`): `Promise`\<[`Post`](../../../../../payload-types/interfaces/Post.md) \| `null`\>
 
 Defined in: [amerta/theme/utilities/blog.ts:14](https://github.com/n-for-all/amerta/blob/main/src/amerta/theme/utilities/blog.ts#L14)
 
@@ -26,7 +26,7 @@ Retrieves a single blog post by its slug handle.
 
 ## Returns
 
-`Promise`\<`Post` \| `null`\>
+`Promise`\<[`Post`](../../../../../payload-types/interfaces/Post.md) \| `null`\>
 
 The blog post or null if not found.
 

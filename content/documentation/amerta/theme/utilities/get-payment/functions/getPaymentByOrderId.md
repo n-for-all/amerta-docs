@@ -11,7 +11,7 @@ layout: docs
 
 # Function: getPaymentByOrderId()
 
-> **getPaymentByOrderId**(`orderId`): `Promise`\<`Payment` \| `undefined`\>
+> **getPaymentByOrderId**(`orderId`): `Promise`\<[`Payment`](../../../../../payload-types/interfaces/Payment.md) \| `undefined`\>
 
 Defined in: [amerta/theme/utilities/get-payment.ts:4](https://github.com/n-for-all/amerta/blob/main/src/amerta/theme/utilities/get-payment.ts#L4)
 
@@ -23,4 +23,4 @@ Defined in: [amerta/theme/utilities/get-payment.ts:4](https://github.com/n-for-a
 
 ## Returns
 
-`Promise`\<`Payment` \| `undefined`\>
+`Promise`\<[`Payment`](../../../../../payload-types/interfaces/Payment.md) \| `undefined`\>

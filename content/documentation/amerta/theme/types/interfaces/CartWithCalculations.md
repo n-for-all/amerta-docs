@@ -49,7 +49,7 @@ Defined in: [amerta/theme/types/index.d.ts:13](https://github.com/n-for-all/amer
 
 ### status
 
-> **status**: `"active"` \| `"completed"` \| `"abandoned"`
+> **status**: `"active"` \| `"abandoned"` \| `"completed"`
 
 Defined in: [amerta/theme/types/index.d.ts:18](https://github.com/n-for-all/amerta/blob/main/src/amerta/theme/types/index.d.ts#L18)
 

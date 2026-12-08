@@ -11,7 +11,7 @@ layout: docs
 
 # Interface: ProductReviewsSelect\<T\>
 
-Defined in: [payload-types.ts:4331](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4331)
+Defined in: [payload-types.ts:4295](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4295)
 
 This interface was referenced by `Config`'s JSON-Schema
 via the `definition` "product-reviews_select".
@@ -28,7 +28,7 @@ via the `definition` "product-reviews_select".
 
 > `optional` **author**: `T`
 
-Defined in: [payload-types.ts:4333](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4333)
+Defined in: [payload-types.ts:4297](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4297)
 
 ***
 
@@ -36,7 +36,7 @@ Defined in: [payload-types.ts:4333](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **content**: `T`
 
-Defined in: [payload-types.ts:4336](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4336)
+Defined in: [payload-types.ts:4300](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4300)
 
 ***
 
@@ -44,7 +44,7 @@ Defined in: [payload-types.ts:4336](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **createdAt**: `T`
 
-Defined in: [payload-types.ts:4340](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4340)
+Defined in: [payload-types.ts:4304](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4304)
 
 ***
 
@@ -52,7 +52,7 @@ Defined in: [payload-types.ts:4340](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **deletedAt**: `T`
 
-Defined in: [payload-types.ts:4342](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4342)
+Defined in: [payload-types.ts:4306](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4306)
 
 ***
 
@@ -60,7 +60,7 @@ Defined in: [payload-types.ts:4342](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **email**: `T`
 
-Defined in: [payload-types.ts:4334](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4334)
+Defined in: [payload-types.ts:4298](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4298)
 
 ***
 
@@ -68,7 +68,7 @@ Defined in: [payload-types.ts:4334](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **product**: `T`
 
-Defined in: [payload-types.ts:4332](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4332)
+Defined in: [payload-types.ts:4296](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4296)
 
 ***
 
@@ -76,7 +76,7 @@ Defined in: [payload-types.ts:4332](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **rating**: `T`
 
-Defined in: [payload-types.ts:4335](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4335)
+Defined in: [payload-types.ts:4299](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4299)
 
 ***
 
@@ -84,7 +84,7 @@ Defined in: [payload-types.ts:4335](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **rejectionReason**: `T`
 
-Defined in: [payload-types.ts:4339](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4339)
+Defined in: [payload-types.ts:4303](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4303)
 
 ***
 
@@ -92,7 +92,7 @@ Defined in: [payload-types.ts:4339](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **status**: `T`
 
-Defined in: [payload-types.ts:4338](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4338)
+Defined in: [payload-types.ts:4302](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4302)
 
 ***
 
@@ -100,7 +100,7 @@ Defined in: [payload-types.ts:4338](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **updatedAt**: `T`
 
-Defined in: [payload-types.ts:4341](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4341)
+Defined in: [payload-types.ts:4305](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4305)
 
 ***
 
@@ -108,4 +108,4 @@ Defined in: [payload-types.ts:4341](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **verified**: `T`
 
-Defined in: [payload-types.ts:4337](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4337)
+Defined in: [payload-types.ts:4301](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4301)

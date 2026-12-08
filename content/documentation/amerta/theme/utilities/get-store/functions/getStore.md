@@ -11,7 +11,7 @@ layout: docs
 
 # Function: getStore()
 
-> **getStore**(`enabledOnly?`): `Promise`\<`Store` \| `undefined`\>
+> **getStore**(`enabledOnly?`): `Promise`\<[`Store`](../../../../../payload-types/interfaces/Store.md) \| `undefined`\>
 
 Defined in: [amerta/theme/utilities/get-store.ts:4](https://github.com/n-for-all/amerta/blob/main/src/amerta/theme/utilities/get-store.ts#L4)
 
@@ -23,4 +23,4 @@ Defined in: [amerta/theme/utilities/get-store.ts:4](https://github.com/n-for-all
 
 ## Returns
 
-`Promise`\<`Store` \| `undefined`\>
+`Promise`\<[`Store`](../../../../../payload-types/interfaces/Store.md) \| `undefined`\>

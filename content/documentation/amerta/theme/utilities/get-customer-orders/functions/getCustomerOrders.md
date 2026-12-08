@@ -11,7 +11,7 @@ layout: docs
 
 # Function: getCustomerOrders()
 
-> **getCustomerOrders**(`customerId`, `options?`): `Promise`\<`PaginatedDocs`\<`Order`\>\>
+> **getCustomerOrders**(`customerId`, `options?`): `Promise`\<`PaginatedDocs`\<[`Order`](../../../../../payload-types/interfaces/Order.md)\>\>
 
 Defined in: [amerta/theme/utilities/get-customer-orders.ts:4](https://github.com/n-for-all/amerta/blob/main/src/amerta/theme/utilities/get-customer-orders.ts#L4)
 
@@ -27,4 +27,4 @@ Defined in: [amerta/theme/utilities/get-customer-orders.ts:4](https://github.com
 
 ## Returns
 
-`Promise`\<`PaginatedDocs`\<`Order`\>\>
+`Promise`\<`PaginatedDocs`\<[`Order`](../../../../../payload-types/interfaces/Order.md)\>\>

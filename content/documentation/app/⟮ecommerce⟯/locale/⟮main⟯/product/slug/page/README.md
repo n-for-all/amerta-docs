@@ -18,5 +18,4 @@ layout: docs
 ## Functions
 
 - [generateMetadata](functions/generateMetadata.md)
-- [generateStaticParams](functions/generateStaticParams.md)
 - [ProductPage](functions/ProductPage.md)

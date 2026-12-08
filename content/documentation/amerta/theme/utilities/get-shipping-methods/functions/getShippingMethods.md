@@ -11,7 +11,7 @@ layout: docs
 
 # Function: getShippingMethods()
 
-> **getShippingMethods**(`countryId`, `cityName?`, `req?`): `Promise`\<`Shipping`[]\>
+> **getShippingMethods**(`countryId`, `cityName?`, `req?`): `Promise`\<[`Shipping`](../../../../../payload-types/interfaces/Shipping.md)[]\>
 
 Defined in: [amerta/theme/utilities/get-shipping-methods.ts:5](https://github.com/n-for-all/amerta/blob/main/src/amerta/theme/utilities/get-shipping-methods.ts#L5)
 
@@ -25,4 +25,4 @@ Defined in: [amerta/theme/utilities/get-shipping-methods.ts:5](https://github.co
 
 ## Returns
 
-`Promise`\<`Shipping`[]\>
+`Promise`\<[`Shipping`](../../../../../payload-types/interfaces/Shipping.md)[]\>

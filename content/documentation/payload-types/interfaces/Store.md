@@ -11,7 +11,7 @@ layout: docs
 
 # Interface: Store
 
-Defined in: [payload-types.ts:2305](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2305)
+Defined in: [payload-types.ts:2300](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2300)
 
 This interface was referenced by `Config`'s JSON-Schema
 via the `definition` "store".
@@ -22,7 +22,7 @@ via the `definition` "store".
 
 > **createdAt**: `string`
 
-Defined in: [payload-types.ts:2321](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2321)
+Defined in: [payload-types.ts:2316](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2316)
 
 ***
 
@@ -30,7 +30,7 @@ Defined in: [payload-types.ts:2321](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **defaultLocationId**: `string` \| [`Country`](Country.md) \| `null`
 
-Defined in: [payload-types.ts:2310](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2310)
+Defined in: [payload-types.ts:2305](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2305)
 
 ***
 
@@ -38,7 +38,7 @@ Defined in: [payload-types.ts:2310](https://github.com/n-for-all/amerta/blob/mai
 
 > **defaultSalesChannelId**: `string` \| [`SalesChannel`](SalesChannel.md)
 
-Defined in: [payload-types.ts:2309](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2309)
+Defined in: [payload-types.ts:2304](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2304)
 
 ***
 
@@ -46,7 +46,7 @@ Defined in: [payload-types.ts:2309](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **description**: `string` \| `null`
 
-Defined in: [payload-types.ts:2311](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2311)
+Defined in: [payload-types.ts:2306](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2306)
 
 ***
 
@@ -54,7 +54,7 @@ Defined in: [payload-types.ts:2311](https://github.com/n-for-all/amerta/blob/mai
 
 > **enabled**: `"0"` \| `"1"`
 
-Defined in: [payload-types.ts:2308](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2308)
+Defined in: [payload-types.ts:2303](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2303)
 
 ***
 
@@ -62,7 +62,7 @@ Defined in: [payload-types.ts:2308](https://github.com/n-for-all/amerta/blob/mai
 
 > **id**: `string`
 
-Defined in: [payload-types.ts:2306](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2306)
+Defined in: [payload-types.ts:2301](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2301)
 
 ***
 
@@ -70,7 +70,7 @@ Defined in: [payload-types.ts:2306](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **metadata**: `string` \| `number` \| `boolean` \| `unknown`[] \| \{\[`k`: `string`\]: `unknown`; \} \| `null`
 
-Defined in: [payload-types.ts:2312](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2312)
+Defined in: [payload-types.ts:2307](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2307)
 
 ***
 
@@ -78,7 +78,7 @@ Defined in: [payload-types.ts:2312](https://github.com/n-for-all/amerta/blob/mai
 
 > **name**: `string`
 
-Defined in: [payload-types.ts:2307](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2307)
+Defined in: [payload-types.ts:2302](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2302)
 
 ***
 
@@ -86,4 +86,4 @@ Defined in: [payload-types.ts:2307](https://github.com/n-for-all/amerta/blob/mai
 
 > **updatedAt**: `string`
 
-Defined in: [payload-types.ts:2322](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2322)
+Defined in: [payload-types.ts:2317](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2317)

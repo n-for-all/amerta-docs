@@ -11,7 +11,7 @@ layout: docs
 
 # Interface: PayloadKvSelect\<T\>
 
-Defined in: [payload-types.ts:5276](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5276)
+Defined in: [payload-types.ts:5225](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5225)
 
 This interface was referenced by `Config`'s JSON-Schema
 via the `definition` "payload-kv_select".
@@ -28,7 +28,7 @@ via the `definition` "payload-kv_select".
 
 > `optional` **data**: `T`
 
-Defined in: [payload-types.ts:5278](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5278)
+Defined in: [payload-types.ts:5227](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5227)
 
 ***
 
@@ -36,4 +36,4 @@ Defined in: [payload-types.ts:5278](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **key**: `T`
 
-Defined in: [payload-types.ts:5277](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5277)
+Defined in: [payload-types.ts:5226](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5226)

@@ -11,7 +11,7 @@ layout: docs
 
 # Interface: ThemeShopSpacerBlock
 
-Defined in: [payload-types.ts:2268](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2268)
+Defined in: [payload-types.ts:2263](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2263)
 
 This interface was referenced by `Config`'s JSON-Schema
 via the `definition` "ThemeShopSpacerBlock".
@@ -22,7 +22,7 @@ via the `definition` "ThemeShopSpacerBlock".
 
 > `optional` **blockName**: `string` \| `null`
 
-Defined in: [payload-types.ts:2282](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2282)
+Defined in: [payload-types.ts:2277](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2277)
 
 ***
 
@@ -30,7 +30,7 @@ Defined in: [payload-types.ts:2282](https://github.com/n-for-all/amerta/blob/mai
 
 > **blockType**: `"themeShopSpacerBlock"`
 
-Defined in: [payload-types.ts:2283](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2283)
+Defined in: [payload-types.ts:2278](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2278)
 
 ***
 
@@ -38,7 +38,7 @@ Defined in: [payload-types.ts:2283](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **hideOnFrontend**: `boolean` \| `null`
 
-Defined in: [payload-types.ts:2272](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2272)
+Defined in: [payload-types.ts:2267](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2267)
 
 Toggle to hide this section from the live website.
 
@@ -48,7 +48,7 @@ Toggle to hide this section from the live website.
 
 > `optional` **id**: `string` \| `null`
 
-Defined in: [payload-types.ts:2281](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2281)
+Defined in: [payload-types.ts:2276](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2276)
 
 ***
 
@@ -56,7 +56,7 @@ Defined in: [payload-types.ts:2281](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **responsive**: \{ `mobileSize?`: `"hidden"` \| `"small"` \| `"medium"` \| `"large"` \| `null`; `tabletSize?`: `"hidden"` \| `"small"` \| `"medium"` \| `"large"` \| `null`; \}
 
-Defined in: [payload-types.ts:2277](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2277)
+Defined in: [payload-types.ts:2272](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2272)
 
 Leave blank to inherit the Desktop Size behavior.
 
@@ -74,4 +74,4 @@ Leave blank to inherit the Desktop Size behavior.
 
 > **size**: `"small"` \| `"medium"` \| `"large"` \| `"xlarge"`
 
-Defined in: [payload-types.ts:2273](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2273)
+Defined in: [payload-types.ts:2268](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2268)

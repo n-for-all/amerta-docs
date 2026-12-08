@@ -11,7 +11,7 @@ layout: docs
 
 # Interface: CustomerTagsSelect\<T\>
 
-Defined in: [payload-types.ts:4689](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4689)
+Defined in: [payload-types.ts:4655](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4655)
 
 This interface was referenced by `Config`'s JSON-Schema
 via the `definition` "customer-tags_select".
@@ -28,7 +28,7 @@ via the `definition` "customer-tags_select".
 
 > `optional` **createdAt**: `T`
 
-Defined in: [payload-types.ts:4693](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4693)
+Defined in: [payload-types.ts:4659](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4659)
 
 ***
 
@@ -36,7 +36,7 @@ Defined in: [payload-types.ts:4693](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **description**: `T`
 
-Defined in: [payload-types.ts:4691](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4691)
+Defined in: [payload-types.ts:4657](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4657)
 
 ***
 
@@ -44,7 +44,7 @@ Defined in: [payload-types.ts:4691](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **name**: `T`
 
-Defined in: [payload-types.ts:4690](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4690)
+Defined in: [payload-types.ts:4656](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4656)
 
 ***
 
@@ -52,4 +52,4 @@ Defined in: [payload-types.ts:4690](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **updatedAt**: `T`
 
-Defined in: [payload-types.ts:4692](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4692)
+Defined in: [payload-types.ts:4658](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4658)

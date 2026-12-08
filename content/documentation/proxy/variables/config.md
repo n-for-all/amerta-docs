@@ -13,7 +13,7 @@ layout: docs
 
 > `const` **config**: \{ `matcher`: `string`[]; \}
 
-Defined in: [proxy.ts:109](https://github.com/n-for-all/amerta/blob/main/src/proxy.ts#L109)
+Defined in: [proxy.ts:108](https://github.com/n-for-all/amerta/blob/main/src/proxy.ts#L108)
 
 ## Type Declaration
 

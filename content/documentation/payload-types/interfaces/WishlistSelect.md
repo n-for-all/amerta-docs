@@ -11,7 +11,7 @@ layout: docs
 
 # Interface: WishlistSelect\<T\>
 
-Defined in: [payload-types.ts:5052](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5052)
+Defined in: [payload-types.ts:5018](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5018)
 
 This interface was referenced by `Config`'s JSON-Schema
 via the `definition` "wishlist_select".
@@ -28,7 +28,7 @@ via the `definition` "wishlist_select".
 
 > `optional` **createdAt**: `T`
 
-Defined in: [payload-types.ts:5064](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5064)
+Defined in: [payload-types.ts:5030](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5030)
 
 ***
 
@@ -36,7 +36,7 @@ Defined in: [payload-types.ts:5064](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **customer**: `T`
 
-Defined in: [payload-types.ts:5054](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5054)
+Defined in: [payload-types.ts:5020](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5020)
 
 ***
 
@@ -44,7 +44,7 @@ Defined in: [payload-types.ts:5054](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **items**: `T` \| \{ `addedAt?`: `T`; `id?`: `T`; `product?`: `T`; \}
 
-Defined in: [payload-types.ts:5056](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5056)
+Defined in: [payload-types.ts:5022](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5022)
 
 ***
 
@@ -52,7 +52,7 @@ Defined in: [payload-types.ts:5056](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **sessionId**: `T`
 
-Defined in: [payload-types.ts:5055](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5055)
+Defined in: [payload-types.ts:5021](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5021)
 
 ***
 
@@ -60,7 +60,7 @@ Defined in: [payload-types.ts:5055](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **updatedAt**: `T`
 
-Defined in: [payload-types.ts:5063](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5063)
+Defined in: [payload-types.ts:5029](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5029)
 
 ***
 
@@ -68,4 +68,4 @@ Defined in: [payload-types.ts:5063](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **wishlistId**: `T`
 
-Defined in: [payload-types.ts:5053](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5053)
+Defined in: [payload-types.ts:5019](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5019)

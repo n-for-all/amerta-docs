@@ -13,4 +13,4 @@ layout: docs
 
 > `const` **populateOrderData**: `CollectionBeforeChangeHook`
 
-Defined in: [amerta/payload/collections/Orders/hooks/populateOrderData.ts:9](https://github.com/n-for-all/amerta/blob/main/src/amerta/payload/collections/Orders/hooks/populateOrderData.ts#L9)
+Defined in: [amerta/payload/collections/Orders/hooks/populateOrderData.ts:11](https://github.com/n-for-all/amerta/blob/main/src/amerta/payload/collections/Orders/hooks/populateOrderData.ts#L11)

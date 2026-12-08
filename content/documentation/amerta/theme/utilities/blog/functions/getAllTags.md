@@ -11,9 +11,9 @@ layout: docs
 
 # Function: getAllTags()
 
-> **getAllTags**(`locale?`): `Promise`\<`Tag`[]\>
+> **getAllTags**(`locale?`): `Promise`\<[`Tag`](../../../../../payload-types/interfaces/Tag.md)[]\>
 
-Defined in: [amerta/theme/utilities/blog.ts:209](https://github.com/n-for-all/amerta/blob/main/src/amerta/theme/utilities/blog.ts#L209)
+Defined in: [amerta/theme/utilities/blog.ts:214](https://github.com/n-for-all/amerta/blob/main/src/amerta/theme/utilities/blog.ts#L214)
 
 Retrieves all published tags.
 
@@ -25,7 +25,7 @@ Retrieves all published tags.
 
 ## Returns
 
-`Promise`\<`Tag`[]\>
+`Promise`\<[`Tag`](../../../../../payload-types/interfaces/Tag.md)[]\>
 
 Array of all tags.
 

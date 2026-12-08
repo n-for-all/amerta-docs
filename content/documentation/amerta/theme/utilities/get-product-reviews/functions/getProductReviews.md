@@ -11,7 +11,7 @@ layout: docs
 
 # Function: getProductReviews()
 
-> **getProductReviews**(`productId`, `page?`, `limit?`): `Promise`\<`ProductReview`[]\>
+> **getProductReviews**(`productId`, `page?`, `limit?`): `Promise`\<[`ProductReview`](../../../../../payload-types/interfaces/ProductReview.md)[]\>
 
 Defined in: [amerta/theme/utilities/get-product-reviews.ts:4](https://github.com/n-for-all/amerta/blob/main/src/amerta/theme/utilities/get-product-reviews.ts#L4)
 
@@ -25,4 +25,4 @@ Defined in: [amerta/theme/utilities/get-product-reviews.ts:4](https://github.com
 
 ## Returns
 
-`Promise`\<`ProductReview`[]\>
+`Promise`\<[`ProductReview`](../../../../../payload-types/interfaces/ProductReview.md)[]\>

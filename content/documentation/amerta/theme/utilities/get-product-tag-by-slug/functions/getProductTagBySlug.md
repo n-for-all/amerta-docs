@@ -11,7 +11,7 @@ layout: docs
 
 # Function: getProductTagBySlug()
 
-> **getProductTagBySlug**(`slug`, `locale`, `enabled?`): `Promise`\<`ProductTag` \| `null`\>
+> **getProductTagBySlug**(`slug`, `locale`, `enabled?`): `Promise`\<[`ProductTag`](../../../../../payload-types/interfaces/ProductTag.md) \| `null`\>
 
 Defined in: [amerta/theme/utilities/get-product-tag-by-slug.ts:5](https://github.com/n-for-all/amerta/blob/main/src/amerta/theme/utilities/get-product-tag-by-slug.ts#L5)
 
@@ -25,4 +25,4 @@ Defined in: [amerta/theme/utilities/get-product-tag-by-slug.ts:5](https://github
 
 ## Returns
 
-`Promise`\<`ProductTag` \| `null`\>
+`Promise`\<[`ProductTag`](../../../../../payload-types/interfaces/ProductTag.md) \| `null`\>

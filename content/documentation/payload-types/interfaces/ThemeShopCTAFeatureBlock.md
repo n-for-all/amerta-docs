@@ -11,7 +11,7 @@ layout: docs
 
 # Interface: ThemeShopCTAFeatureBlock
 
-Defined in: [payload-types.ts:1357](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1357)
+Defined in: [payload-types.ts:1352](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1352)
 
 This interface was referenced by `Config`'s JSON-Schema
 via the `definition` "ThemeShopCTAFeatureBlock".
@@ -22,7 +22,7 @@ via the `definition` "ThemeShopCTAFeatureBlock".
 
 > `optional` **backgroundColor**: `"white"` \| `"off-white"` \| `"light-gray"` \| `null`
 
-Defined in: [payload-types.ts:1424](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1424)
+Defined in: [payload-types.ts:1419](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1419)
 
 ***
 
@@ -30,7 +30,7 @@ Defined in: [payload-types.ts:1424](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **blockName**: `string` \| `null`
 
-Defined in: [payload-types.ts:1426](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1426)
+Defined in: [payload-types.ts:1421](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1421)
 
 ***
 
@@ -38,7 +38,7 @@ Defined in: [payload-types.ts:1426](https://github.com/n-for-all/amerta/blob/mai
 
 > **blockType**: `"themeShopCtaFeature"`
 
-Defined in: [payload-types.ts:1427](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1427)
+Defined in: [payload-types.ts:1422](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1422)
 
 ***
 
@@ -46,7 +46,7 @@ Defined in: [payload-types.ts:1427](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **className**: `string` \| `null`
 
-Defined in: [payload-types.ts:1423](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1423)
+Defined in: [payload-types.ts:1418](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1418)
 
 Additional Tailwind classes for custom styling
 
@@ -56,7 +56,7 @@ Additional Tailwind classes for custom styling
 
 > `optional` **description**: `string` \| `null`
 
-Defined in: [payload-types.ts:1369](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1369)
+Defined in: [payload-types.ts:1364](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1364)
 
 Detailed description text
 
@@ -66,7 +66,7 @@ Detailed description text
 
 > `optional` **hideOnFrontend**: `boolean` \| `null`
 
-Defined in: [payload-types.ts:1361](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1361)
+Defined in: [payload-types.ts:1356](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1356)
 
 Toggle to hide this section from the live website.
 
@@ -76,7 +76,7 @@ Toggle to hide this section from the live website.
 
 > `optional` **id**: `string` \| `null`
 
-Defined in: [payload-types.ts:1425](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1425)
+Defined in: [payload-types.ts:1420](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1420)
 
 ***
 
@@ -84,7 +84,7 @@ Defined in: [payload-types.ts:1425](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **leftImage**: `string` \| [`Media`](Media.md) \| `null`
 
-Defined in: [payload-types.ts:1415](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1415)
+Defined in: [payload-types.ts:1410](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1410)
 
 Main feature image on left side (recommended: 325x335px or similar 3:4 ratio)
 
@@ -94,7 +94,7 @@ Main feature image on left side (recommended: 325x335px or similar 3:4 ratio)
 
 > `optional` **link**: \{ `appearance?`: `"default"` \| `"link"` \| `"outline"` \| `"destructive"` \| `"ghost"` \| `"secondary"` \| `null`; `label?`: `string` \| `null`; `newTab?`: `boolean` \| `null`; `reference?`: \{ `relationTo`: `"pages"`; `value`: `string` \| [`Page`](Page.md); \} \| \{ `relationTo`: `"posts"`; `value`: `string` \| [`Post`](Post.md); \} \| \{ `relationTo`: `"categories"`; `value`: `string` \| [`Category`](Category.md); \} \| \{ `relationTo`: `"products"`; `value`: `string` \| [`Product`](Product.md); \} \| \{ `relationTo`: `"collections"`; `value`: `string` \| [`Collection`](Collection.md); \} \| \{ `relationTo`: `"product-brands"`; `value`: `string` \| [`ProductBrand`](ProductBrand.md); \} \| `null`; `size?`: `"default"` \| `"sm"` \| `"lg"` \| `"xs"` \| `null`; `type?`: `"custom"` \| `"reference"` \| `null`; `url?`: `string` \| `null`; \}
 
-Defined in: [payload-types.ts:1370](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1370)
+Defined in: [payload-types.ts:1365](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1365)
 
 #### appearance?
 
@@ -136,7 +136,7 @@ use {locale} to insert the current locale code into the URL
 
 > `optional` **rightImage**: `string` \| [`Media`](Media.md) \| `null`
 
-Defined in: [payload-types.ts:1419](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1419)
+Defined in: [payload-types.ts:1414](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1414)
 
 Large feature image on right side (recommended: 495x530px)
 
@@ -146,6 +146,6 @@ Large feature image on right side (recommended: 495x530px)
 
 > `optional` **title**: `string` \| `null`
 
-Defined in: [payload-types.ts:1365](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1365)
+Defined in: [payload-types.ts:1360](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1360)
 
 Main headline for the CTA section

@@ -11,9 +11,9 @@ layout: docs
 
 # Function: getBlogPosts()
 
-> **getBlogPosts**(`limit`): `Promise`\<`PaginatedDocs`\<`Post`\>\>
+> **getBlogPosts**(`limit`): `Promise`\<`PaginatedDocs`\<[`Post`](../../../../../payload-types/interfaces/Post.md)\>\>
 
-Defined in: [amerta/theme/utilities/blog.ts:37](https://github.com/n-for-all/amerta/blob/main/src/amerta/theme/utilities/blog.ts#L37)
+Defined in: [amerta/theme/utilities/blog.ts:42](https://github.com/n-for-all/amerta/blob/main/src/amerta/theme/utilities/blog.ts#L42)
 
 Retrieves a paginated list of published blog posts.
 
@@ -30,7 +30,7 @@ Retrieves a paginated list of published blog posts.
 
 ## Returns
 
-`Promise`\<`PaginatedDocs`\<`Post`\>\>
+`Promise`\<`PaginatedDocs`\<[`Post`](../../../../../payload-types/interfaces/Post.md)\>\>
 
 Paginated posts result.
 

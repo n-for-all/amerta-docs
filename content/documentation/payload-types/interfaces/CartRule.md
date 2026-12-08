@@ -11,7 +11,7 @@ layout: docs
 
 # Interface: CartRule
 
-Defined in: [payload-types.ts:3046](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3046)
+Defined in: [payload-types.ts:3050](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3050)
 
 This interface was referenced by `Config`'s JSON-Schema
 via the `definition` "cart-rules".
@@ -22,7 +22,7 @@ via the `definition` "cart-rules".
 
 > `optional` **activeMessage**: `string` \| `null`
 
-Defined in: [payload-types.ts:3139](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3139)
+Defined in: [payload-types.ts:3143](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3143)
 
 Message shown when rule is active (e.g., 'You qualify for free delivery!')
 
@@ -32,7 +32,7 @@ Message shown when rule is active (e.g., 'You qualify for free delivery!')
 
 > **applicability**: `"all"` \| `"specific_customers"` \| `"customer_groups"`
 
-Defined in: [payload-types.ts:3067](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3067)
+Defined in: [payload-types.ts:3071](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3071)
 
 Who this rule applies to
 
@@ -42,7 +42,7 @@ Who this rule applies to
 
 > `optional` **buyXGetYBuyProduct**: `string` \| [`Product`](Product.md) \| `null`
 
-Defined in: [payload-types.ts:3103](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3103)
+Defined in: [payload-types.ts:3107](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3107)
 
 Product to buy
 
@@ -52,7 +52,7 @@ Product to buy
 
 > `optional` **buyXGetYBuyQuantity**: `number` \| `null`
 
-Defined in: [payload-types.ts:3099](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3099)
+Defined in: [payload-types.ts:3103](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3103)
 
 Buy quantity
 
@@ -62,7 +62,7 @@ Buy quantity
 
 > `optional` **buyXGetYDiscountType**: `"fixed"` \| `"percentage"` \| `"free"` \| `null`
 
-Defined in: [payload-types.ts:3115](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3115)
+Defined in: [payload-types.ts:3119](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3119)
 
 Discount type for the get product
 
@@ -72,7 +72,7 @@ Discount type for the get product
 
 > `optional` **buyXGetYDiscountValue**: `number` \| `null`
 
-Defined in: [payload-types.ts:3119](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3119)
+Defined in: [payload-types.ts:3123](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3123)
 
 Discount amount or percentage
 
@@ -82,7 +82,7 @@ Discount amount or percentage
 
 > `optional` **buyXGetYGetProduct**: `string` \| [`Product`](Product.md) \| `null`
 
-Defined in: [payload-types.ts:3111](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3111)
+Defined in: [payload-types.ts:3115](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3115)
 
 Product to get
 
@@ -92,7 +92,7 @@ Product to get
 
 > `optional` **buyXGetYGetQuantity**: `number` \| `null`
 
-Defined in: [payload-types.ts:3107](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3107)
+Defined in: [payload-types.ts:3111](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3111)
 
 Get quantity (discount or free)
 
@@ -102,7 +102,7 @@ Get quantity (discount or free)
 
 > **createdAt**: `string`
 
-Defined in: [payload-types.ts:3161](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3161)
+Defined in: [payload-types.ts:3165](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3165)
 
 ***
 
@@ -110,7 +110,7 @@ Defined in: [payload-types.ts:3161](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **customerGroups**: (`string` \| [`CustomerGroup`](CustomerGroup.md))[] \| `null`
 
-Defined in: [payload-types.ts:3127](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3127)
+Defined in: [payload-types.ts:3131](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3131)
 
 Select customer groups
 
@@ -120,7 +120,7 @@ Select customer groups
 
 > `optional` **customers**: (`string` \| [`User`](User.md))[] \| `null`
 
-Defined in: [payload-types.ts:3123](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3123)
+Defined in: [payload-types.ts:3127](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3127)
 
 Select specific customers
 
@@ -130,7 +130,7 @@ Select specific customers
 
 > `optional` **description**: `string` \| `null`
 
-Defined in: [payload-types.ts:3055](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3055)
+Defined in: [payload-types.ts:3059](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3059)
 
 Description shown to customers
 
@@ -140,7 +140,7 @@ Description shown to customers
 
 > `optional` **discountType**: `"fixed"` \| `"percentage"` \| `null`
 
-Defined in: [payload-types.ts:3083](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3083)
+Defined in: [payload-types.ts:3087](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3087)
 
 Type of discount
 
@@ -150,7 +150,7 @@ Type of discount
 
 > `optional` **discountValue**: `number` \| `null`
 
-Defined in: [payload-types.ts:3087](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3087)
+Defined in: [payload-types.ts:3091](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3091)
 
 Discount amount or percentage
 
@@ -160,7 +160,7 @@ Discount amount or percentage
 
 > `optional` **expiryDate**: `string` \| `null`
 
-Defined in: [payload-types.ts:3151](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3151)
+Defined in: [payload-types.ts:3155](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3155)
 
 Date when rule expires (leave empty for no expiry)
 
@@ -170,7 +170,7 @@ Date when rule expires (leave empty for no expiry)
 
 > `optional` **freeGiftProduct**: `string` \| [`Product`](Product.md) \| `null`
 
-Defined in: [payload-types.ts:3091](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3091)
+Defined in: [payload-types.ts:3095](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3095)
 
 Product to give for free
 
@@ -180,7 +180,7 @@ Product to give for free
 
 > `optional` **freeGiftQuantity**: `number` \| `null`
 
-Defined in: [payload-types.ts:3095](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3095)
+Defined in: [payload-types.ts:3099](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3099)
 
 Quantity of gift to give
 
@@ -190,7 +190,7 @@ Quantity of gift to give
 
 > **id**: `string`
 
-Defined in: [payload-types.ts:3047](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3047)
+Defined in: [payload-types.ts:3051](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3051)
 
 ***
 
@@ -198,7 +198,7 @@ Defined in: [payload-types.ts:3047](https://github.com/n-for-all/amerta/blob/mai
 
 > **name**: `string`
 
-Defined in: [payload-types.ts:3051](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3051)
+Defined in: [payload-types.ts:3055](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3055)
 
 Internal name for this rule (e.g., Free Delivery Over $50)
 
@@ -208,7 +208,7 @@ Internal name for this rule (e.g., Free Delivery Over $50)
 
 > **priority**: `number`
 
-Defined in: [payload-types.ts:3131](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3131)
+Defined in: [payload-types.ts:3135](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3135)
 
 Higher priority rules are applied first (0 = lowest)
 
@@ -218,7 +218,7 @@ Higher priority rules are applied first (0 = lowest)
 
 > **ruleType**: `"free_delivery"` \| `"discount"` \| `"free_gift"` \| `"buy_x_get_y"`
 
-Defined in: [payload-types.ts:3059](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3059)
+Defined in: [payload-types.ts:3063](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3063)
 
 Type of cart rule
 
@@ -228,7 +228,7 @@ Type of cart rule
 
 > **startDate**: `string`
 
-Defined in: [payload-types.ts:3147](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3147)
+Defined in: [payload-types.ts:3151](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3151)
 
 Date when rule becomes active
 
@@ -238,7 +238,7 @@ Date when rule becomes active
 
 > **status**: `"active"` \| `"inactive"` \| `"expired"`
 
-Defined in: [payload-types.ts:3143](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3143)
+Defined in: [payload-types.ts:3147](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3147)
 
 Rule status
 
@@ -248,7 +248,7 @@ Rule status
 
 > **timesUsed**: `number`
 
-Defined in: [payload-types.ts:3159](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3159)
+Defined in: [payload-types.ts:3163](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3163)
 
 Number of times this rule has been used
 
@@ -258,7 +258,7 @@ Number of times this rule has been used
 
 > `optional` **triggerCollection**: (`string` \| [`Collection`](Collection.md))[] \| `null`
 
-Defined in: [payload-types.ts:3079](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3079)
+Defined in: [payload-types.ts:3083](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3083)
 
 Select categories that trigger this rule
 
@@ -268,7 +268,7 @@ Select categories that trigger this rule
 
 > `optional` **triggerProducts**: (`string` \| [`Product`](Product.md))[] \| `null`
 
-Defined in: [payload-types.ts:3075](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3075)
+Defined in: [payload-types.ts:3079](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3079)
 
 Select specific products that trigger this rule
 
@@ -278,7 +278,7 @@ Select specific products that trigger this rule
 
 > **triggerType**: `"collection"` \| `"min_amount"` \| `"min_quantity"` \| `"specific_product"`
 
-Defined in: [payload-types.ts:3063](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3063)
+Defined in: [payload-types.ts:3067](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3067)
 
 What triggers this rule
 
@@ -288,7 +288,7 @@ What triggers this rule
 
 > `optional` **triggerValue**: `number` \| `null`
 
-Defined in: [payload-types.ts:3071](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3071)
+Defined in: [payload-types.ts:3075](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3075)
 
 Minimum amount or quantity required
 
@@ -298,7 +298,7 @@ Minimum amount or quantity required
 
 > **updatedAt**: `string`
 
-Defined in: [payload-types.ts:3160](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3160)
+Defined in: [payload-types.ts:3164](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3164)
 
 ***
 
@@ -306,7 +306,7 @@ Defined in: [payload-types.ts:3160](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **upsellMessage**: `string` \| `null`
 
-Defined in: [payload-types.ts:3135](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3135)
+Defined in: [payload-types.ts:3139](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3139)
 
 Message shown to encourage customers (e.g., 'Add $X more to get free delivery')
 
@@ -316,6 +316,6 @@ Message shown to encourage customers (e.g., 'Add $X more to get free delivery')
 
 > `optional` **usageLimit**: `number` \| `null`
 
-Defined in: [payload-types.ts:3155](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3155)
+Defined in: [payload-types.ts:3159](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3159)
 
 Total usage limit (leave empty for unlimited)

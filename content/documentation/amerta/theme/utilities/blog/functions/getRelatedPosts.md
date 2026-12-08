@@ -13,7 +13,7 @@ layout: docs
 
 > **getRelatedPosts**(`postId`, `limit?`, `locale?`): `Promise`\<[`Post`](../../../../../payload-types/interfaces/Post.md)[]\>
 
-Defined in: [amerta/theme/utilities/blog.ts:121](https://github.com/n-for-all/amerta/blob/main/src/amerta/theme/utilities/blog.ts#L121)
+Defined in: [amerta/theme/utilities/blog.ts:126](https://github.com/n-for-all/amerta/blob/main/src/amerta/theme/utilities/blog.ts#L126)
 
 Retrieves related posts for a given post based on shared categories, with shuffled results.
 

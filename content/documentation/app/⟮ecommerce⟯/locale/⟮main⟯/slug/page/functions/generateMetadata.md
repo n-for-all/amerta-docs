@@ -13,7 +13,7 @@ layout: docs
 
 > **generateMetadata**(`__namedParameters`): `Promise`\<`Metadata`\>
 
-Defined in: [app/(ecommerce)/\[locale\]/(main)/\[slug\]/page.tsx:91](https://github.com/n-for-all/amerta/blob/main/src/app/(ecommerce)/[locale]/(main)/[slug]/page.tsx#L91)
+Defined in: [app/(ecommerce)/\[locale\]/(main)/\[slug\]/page.tsx:87](https://github.com/n-for-all/amerta/blob/main/src/app/(ecommerce)/[locale]/(main)/[slug]/page.tsx#L87)
 
 ## Parameters
 

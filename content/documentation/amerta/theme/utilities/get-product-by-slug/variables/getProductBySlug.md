@@ -11,7 +11,7 @@ layout: docs
 
 # Variable: getProductBySlug()
 
-> `const` **getProductBySlug**: (`__namedParameters`) => `Promise`\<`Product` \| `null`\>
+> `const` **getProductBySlug**: (`__namedParameters`) => `Promise`\<[`Product`](../../../../../payload-types/interfaces/Product.md) \| `null`\>
 
 Defined in: [amerta/theme/utilities/get-product-by-slug.ts:7](https://github.com/n-for-all/amerta/blob/main/src/amerta/theme/utilities/get-product-by-slug.ts#L7)
 
@@ -25,4 +25,4 @@ Defined in: [amerta/theme/utilities/get-product-by-slug.ts:7](https://github.com
 
 ## Returns
 
-`Promise`\<`Product` \| `null`\>
+`Promise`\<[`Product`](../../../../../payload-types/interfaces/Product.md) \| `null`\>

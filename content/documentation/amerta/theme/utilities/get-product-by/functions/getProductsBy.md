@@ -11,7 +11,7 @@ layout: docs
 
 # Function: getProductsBy()
 
-> **getProductsBy**(`__namedParameters`): `Promise`\<`PaginatedDocs`\<`Product`\>\>
+> **getProductsBy**(`__namedParameters`): `Promise`\<`PaginatedDocs`\<[`Product`](../../../../../payload-types/interfaces/Product.md)\>\>
 
 Defined in: [amerta/theme/utilities/get-product-by.ts:6](https://github.com/n-for-all/amerta/blob/main/src/amerta/theme/utilities/get-product-by.ts#L6)
 
@@ -28,4 +28,4 @@ Defined in: [amerta/theme/utilities/get-product-by.ts:6](https://github.com/n-fo
 
 ## Returns
 
-`Promise`\<`PaginatedDocs`\<`Product`\>\>
+`Promise`\<`PaginatedDocs`\<[`Product`](../../../../../payload-types/interfaces/Product.md)\>\>

@@ -13,4 +13,4 @@ layout: docs
 
 > `const` **metadata**: `Metadata`
 
-Defined in: [app/(ecommerce)/(default)/layout.tsx:38](https://github.com/n-for-all/amerta/blob/main/src/app/(ecommerce)/(default)/layout.tsx#L38)
+Defined in: [app/(ecommerce)/(default)/layout.tsx:42](https://github.com/n-for-all/amerta/blob/main/src/app/(ecommerce)/(default)/layout.tsx#L42)

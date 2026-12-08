@@ -11,7 +11,7 @@ layout: docs
 
 # Interface: ThemeShopNewsletterBlockSelect\<T\>
 
-Defined in: [payload-types.ts:3966](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3966)
+Defined in: [payload-types.ts:3930](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3930)
 
 This interface was referenced by `Config`'s JSON-Schema
 via the `definition` "ThemeShopNewsletterBlock_select".
@@ -28,7 +28,7 @@ via the `definition` "ThemeShopNewsletterBlock_select".
 
 > `optional` **baseForm**: `T` \| \{ `description?`: `T`; `form?`: `T`; `title?`: `T`; \}
 
-Defined in: [payload-types.ts:3969](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3969)
+Defined in: [payload-types.ts:3933](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3933)
 
 ***
 
@@ -36,7 +36,7 @@ Defined in: [payload-types.ts:3969](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **blockName**: `T`
 
-Defined in: [payload-types.ts:3978](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3978)
+Defined in: [payload-types.ts:3942](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3942)
 
 ***
 
@@ -44,7 +44,7 @@ Defined in: [payload-types.ts:3978](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **formText**: `T`
 
-Defined in: [payload-types.ts:3976](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3976)
+Defined in: [payload-types.ts:3940](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3940)
 
 ***
 
@@ -52,7 +52,7 @@ Defined in: [payload-types.ts:3976](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **headline**: `T`
 
-Defined in: [payload-types.ts:3968](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3968)
+Defined in: [payload-types.ts:3932](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3932)
 
 ***
 
@@ -60,7 +60,7 @@ Defined in: [payload-types.ts:3968](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **hideOnFrontend**: `T`
 
-Defined in: [payload-types.ts:3967](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3967)
+Defined in: [payload-types.ts:3931](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3931)
 
 ***
 
@@ -68,4 +68,4 @@ Defined in: [payload-types.ts:3967](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **id**: `T`
 
-Defined in: [payload-types.ts:3977](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3977)
+Defined in: [payload-types.ts:3941](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3941)

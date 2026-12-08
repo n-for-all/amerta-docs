@@ -11,7 +11,7 @@ layout: docs
 
 # Interface: Currency
 
-Defined in: [payload-types.ts:1280](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1280)
+Defined in: [payload-types.ts:1275](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1275)
 
 This interface was referenced by `Config`'s JSON-Schema
 via the `definition` "currency".
@@ -22,7 +22,7 @@ via the `definition` "currency".
 
 > `optional` **code**: `string` \| `null`
 
-Defined in: [payload-types.ts:1283](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1283)
+Defined in: [payload-types.ts:1278](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1278)
 
 ***
 
@@ -30,7 +30,7 @@ Defined in: [payload-types.ts:1283](https://github.com/n-for-all/amerta/blob/mai
 
 > **createdAt**: `string`
 
-Defined in: [payload-types.ts:1302](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1302)
+Defined in: [payload-types.ts:1297](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1297)
 
 ***
 
@@ -38,7 +38,7 @@ Defined in: [payload-types.ts:1302](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **decimalDigits**: `number` \| `null`
 
-Defined in: [payload-types.ts:1286](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1286)
+Defined in: [payload-types.ts:1281](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1281)
 
 ***
 
@@ -46,7 +46,7 @@ Defined in: [payload-types.ts:1286](https://github.com/n-for-all/amerta/blob/mai
 
 > **enabled**: `"0"` \| `"1"`
 
-Defined in: [payload-types.ts:1301](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1301)
+Defined in: [payload-types.ts:1296](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1296)
 
 ***
 
@@ -54,7 +54,7 @@ Defined in: [payload-types.ts:1301](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **format**: `string` \| `null`
 
-Defined in: [payload-types.ts:1300](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1300)
+Defined in: [payload-types.ts:1295](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1295)
 
 Use {{amount}} as a placeholder for the amount. E.g. {{amount}} USD
 
@@ -64,7 +64,7 @@ Use {{amount}} as a placeholder for the amount. E.g. {{amount}} USD
 
 > **id**: `string`
 
-Defined in: [payload-types.ts:1281](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1281)
+Defined in: [payload-types.ts:1276](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1276)
 
 ***
 
@@ -72,7 +72,7 @@ Defined in: [payload-types.ts:1281](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **name**: `string` \| `null`
 
-Defined in: [payload-types.ts:1282](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1282)
+Defined in: [payload-types.ts:1277](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1277)
 
 ***
 
@@ -80,7 +80,7 @@ Defined in: [payload-types.ts:1282](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **raw\_rounding**: `string` \| `number` \| `boolean` \| `unknown`[] \| \{\[`k`: `string`\]: `unknown`; \} \| `null`
 
-Defined in: [payload-types.ts:1288](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1288)
+Defined in: [payload-types.ts:1283](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1283)
 
 ***
 
@@ -88,7 +88,7 @@ Defined in: [payload-types.ts:1288](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **rounding**: `number` \| `null`
 
-Defined in: [payload-types.ts:1287](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1287)
+Defined in: [payload-types.ts:1282](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1282)
 
 ***
 
@@ -96,7 +96,7 @@ Defined in: [payload-types.ts:1287](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **symbol**: `string` \| `null`
 
-Defined in: [payload-types.ts:1284](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1284)
+Defined in: [payload-types.ts:1279](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1279)
 
 ***
 
@@ -104,7 +104,7 @@ Defined in: [payload-types.ts:1284](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **symbolNative**: `string` \| `null`
 
-Defined in: [payload-types.ts:1285](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1285)
+Defined in: [payload-types.ts:1280](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1280)
 
 ***
 
@@ -112,4 +112,4 @@ Defined in: [payload-types.ts:1285](https://github.com/n-for-all/amerta/blob/mai
 
 > **updatedAt**: `string`
 
-Defined in: [payload-types.ts:1303](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1303)
+Defined in: [payload-types.ts:1298](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1298)

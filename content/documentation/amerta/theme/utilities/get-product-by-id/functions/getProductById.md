@@ -11,7 +11,7 @@ layout: docs
 
 # Function: getProductById()
 
-> **getProductById**(`__namedParameters`): `Promise`\<`Product` \| `null`\>
+> **getProductById**(`__namedParameters`): `Promise`\<[`Product`](../../../../../payload-types/interfaces/Product.md) \| `null`\>
 
 Defined in: [amerta/theme/utilities/get-product-by-id.ts:5](https://github.com/n-for-all/amerta/blob/main/src/amerta/theme/utilities/get-product-by-id.ts#L5)
 
@@ -25,4 +25,4 @@ Defined in: [amerta/theme/utilities/get-product-by-id.ts:5](https://github.com/n
 
 ## Returns
 
-`Promise`\<`Product` \| `null`\>
+`Promise`\<[`Product`](../../../../../payload-types/interfaces/Product.md) \| `null`\>

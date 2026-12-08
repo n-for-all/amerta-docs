@@ -11,7 +11,7 @@ layout: docs
 
 # Interface: ThemeShopContactUsBlock
 
-Defined in: [payload-types.ts:2119](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2119)
+Defined in: [payload-types.ts:2114](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2114)
 
 This interface was referenced by `Config`'s JSON-Schema
 via the `definition` "ThemeShopContactUsBlock".
@@ -22,7 +22,7 @@ via the `definition` "ThemeShopContactUsBlock".
 
 > `optional` **blockName**: `string` \| `null`
 
-Defined in: [payload-types.ts:2144](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2144)
+Defined in: [payload-types.ts:2139](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2139)
 
 ***
 
@@ -30,7 +30,7 @@ Defined in: [payload-types.ts:2144](https://github.com/n-for-all/amerta/blob/mai
 
 > **blockType**: `"themeShopContactUs"`
 
-Defined in: [payload-types.ts:2145](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2145)
+Defined in: [payload-types.ts:2140](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2140)
 
 ***
 
@@ -38,7 +38,7 @@ Defined in: [payload-types.ts:2145](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **contactDetails**: \{ `address?`: `string` \| `null`; `email?`: `string` \| `null`; `phone?`: `string` \| `null`; \}
 
-Defined in: [payload-types.ts:2127](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2127)
+Defined in: [payload-types.ts:2122](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2122)
 
 #### address?
 
@@ -58,7 +58,7 @@ Defined in: [payload-types.ts:2127](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **form**: `string` \| [`Form`](Form.md) \| `null`
 
-Defined in: [payload-types.ts:2142](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2142)
+Defined in: [payload-types.ts:2137](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2137)
 
 Select the form to display in the contact section
 
@@ -68,7 +68,7 @@ Select the form to display in the contact section
 
 > `optional` **hideOnFrontend**: `boolean` \| `null`
 
-Defined in: [payload-types.ts:2123](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2123)
+Defined in: [payload-types.ts:2118](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2118)
 
 Toggle to hide this section from the live website.
 
@@ -78,7 +78,7 @@ Toggle to hide this section from the live website.
 
 > `optional` **id**: `string` \| `null`
 
-Defined in: [payload-types.ts:2143](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2143)
+Defined in: [payload-types.ts:2138](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2138)
 
 ***
 
@@ -86,7 +86,7 @@ Defined in: [payload-types.ts:2143](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **image**: `string` \| [`Media`](Media.md) \| `null`
 
-Defined in: [payload-types.ts:2126](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2126)
+Defined in: [payload-types.ts:2121](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2121)
 
 ***
 
@@ -94,7 +94,7 @@ Defined in: [payload-types.ts:2126](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **socialLinks**: \{ `id?`: `string` \| `null`; `platform`: `"x"` \| `"facebook"` \| `"instagram"` \| `"github"` \| `"youtube"`; `url`: `string`; \}[] \| `null`
 
-Defined in: [payload-types.ts:2132](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2132)
+Defined in: [payload-types.ts:2127](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2127)
 
 ***
 
@@ -102,7 +102,7 @@ Defined in: [payload-types.ts:2132](https://github.com/n-for-all/amerta/blob/mai
 
 > **titlePrefix**: `string`
 
-Defined in: [payload-types.ts:2124](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2124)
+Defined in: [payload-types.ts:2119](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2119)
 
 ***
 
@@ -110,4 +110,4 @@ Defined in: [payload-types.ts:2124](https://github.com/n-for-all/amerta/blob/mai
 
 > **titleSuffix**: `string`
 
-Defined in: [payload-types.ts:2125](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2125)
+Defined in: [payload-types.ts:2120](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2120)

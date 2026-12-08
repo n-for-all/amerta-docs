@@ -11,7 +11,7 @@ layout: docs
 
 # Interface: ThemeShopCollectionArchiveBlock
 
-Defined in: [payload-types.ts:1876](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1876)
+Defined in: [payload-types.ts:1871](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1871)
 
 This interface was referenced by `Config`'s JSON-Schema
 via the `definition` "ThemeShopCollectionArchiveBlock".
@@ -22,7 +22,7 @@ via the `definition` "ThemeShopCollectionArchiveBlock".
 
 > `optional` **blockName**: `string` \| `null`
 
-Defined in: [payload-types.ts:1951](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1951)
+Defined in: [payload-types.ts:1946](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1946)
 
 ***
 
@@ -30,7 +30,7 @@ Defined in: [payload-types.ts:1951](https://github.com/n-for-all/amerta/blob/mai
 
 > **blockType**: `"themeShopCollectionArchive"`
 
-Defined in: [payload-types.ts:1952](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1952)
+Defined in: [payload-types.ts:1947](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1947)
 
 ***
 
@@ -38,7 +38,7 @@ Defined in: [payload-types.ts:1952](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **buttonPrimary**: \{ `appearance?`: `"default"` \| `"link"` \| `"outline"` \| `"destructive"` \| `"ghost"` \| `"secondary"` \| `null`; `label?`: `string` \| `null`; `newTab?`: `boolean` \| `null`; `reference?`: \{ `relationTo`: `"pages"`; `value`: `string` \| [`Page`](Page.md); \} \| \{ `relationTo`: `"posts"`; `value`: `string` \| [`Post`](Post.md); \} \| \{ `relationTo`: `"categories"`; `value`: `string` \| [`Category`](Category.md); \} \| \{ `relationTo`: `"products"`; `value`: `string` \| [`Product`](Product.md); \} \| \{ `relationTo`: `"collections"`; `value`: `string` \| [`Collection`](Collection.md); \} \| \{ `relationTo`: `"product-brands"`; `value`: `string` \| [`ProductBrand`](ProductBrand.md); \} \| `null`; `size?`: `"default"` \| `"sm"` \| `"lg"` \| `"xs"` \| `null`; `type?`: `"custom"` \| `"reference"` \| `null`; `url?`: `string` \| `null`; \}
 
-Defined in: [payload-types.ts:1885](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1885)
+Defined in: [payload-types.ts:1880](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1880)
 
 #### appearance?
 
@@ -80,7 +80,7 @@ use {locale} to insert the current locale code into the URL
 
 > `optional` **collectionObj**: `string` \| [`Collection`](Collection.md) \| `null`
 
-Defined in: [payload-types.ts:1884](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1884)
+Defined in: [payload-types.ts:1879](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1879)
 
 Select the collection to display products from
 
@@ -90,7 +90,7 @@ Select the collection to display products from
 
 > `optional` **description**: `string` \| `null`
 
-Defined in: [payload-types.ts:1945](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1945)
+Defined in: [payload-types.ts:1940](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1940)
 
 ***
 
@@ -98,7 +98,7 @@ Defined in: [payload-types.ts:1945](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **hideOnFrontend**: `boolean` \| `null`
 
-Defined in: [payload-types.ts:1880](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1880)
+Defined in: [payload-types.ts:1875](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1875)
 
 Toggle to hide this section from the live website.
 
@@ -108,7 +108,7 @@ Toggle to hide this section from the live website.
 
 > `optional` **id**: `string` \| `null`
 
-Defined in: [payload-types.ts:1950](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1950)
+Defined in: [payload-types.ts:1945](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1945)
 
 ***
 
@@ -116,7 +116,7 @@ Defined in: [payload-types.ts:1950](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **limit**: `number` \| `null`
 
-Defined in: [payload-types.ts:1949](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1949)
+Defined in: [payload-types.ts:1944](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1944)
 
 Number of products to show
 
@@ -126,6 +126,6 @@ Number of products to show
 
 > `optional` **title**: \{\[`k`: `string`\]: `unknown`; `root`: \{ `children`: \{\[`k`: `string`\]: `unknown`; `type`: `any`; `version`: `number`; \}[]; `direction`: `"rtl"` \| `"ltr"` \| `null`; `format`: `""` \| `"center"` \| `"left"` \| `"start"` \| `"right"` \| `"end"` \| `"justify"`; `indent`: `number`; `type`: `string`; `version`: `number`; \}; \} \| `null`
 
-Defined in: [payload-types.ts:1930](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1930)
+Defined in: [payload-types.ts:1925](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1925)
 
 Use Bold for 'Dimmed' text and Italic for 'Serif' text.

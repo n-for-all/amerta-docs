@@ -11,7 +11,7 @@ layout: docs
 
 # Interface: Translation
 
-Defined in: [payload-types.ts:2397](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2397)
+Defined in: [payload-types.ts:2392](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2392)
 
 This interface was referenced by `Config`'s JSON-Schema
 via the `definition` "translations".
@@ -22,7 +22,7 @@ via the `definition` "translations".
 
 > **createdAt**: `string`
 
-Defined in: [payload-types.ts:2409](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2409)
+Defined in: [payload-types.ts:2404](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2404)
 
 ***
 
@@ -30,7 +30,7 @@ Defined in: [payload-types.ts:2409](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **domain**: `string` \| `null`
 
-Defined in: [payload-types.ts:2407](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2407)
+Defined in: [payload-types.ts:2402](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2402)
 
 The domain or context for the translation (e.g., "theme", "default")
 
@@ -40,7 +40,7 @@ The domain or context for the translation (e.g., "theme", "default")
 
 > **id**: `string`
 
-Defined in: [payload-types.ts:2398](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2398)
+Defined in: [payload-types.ts:2393](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2393)
 
 ***
 
@@ -48,7 +48,7 @@ Defined in: [payload-types.ts:2398](https://github.com/n-for-all/amerta/blob/mai
 
 > **key**: `string`
 
-Defined in: [payload-types.ts:2402](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2402)
+Defined in: [payload-types.ts:2397](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2397)
 
 The unique ID used in code (e.g., "footer_copyright")
 
@@ -58,7 +58,7 @@ The unique ID used in code (e.g., "footer_copyright")
 
 > **updatedAt**: `string`
 
-Defined in: [payload-types.ts:2408](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2408)
+Defined in: [payload-types.ts:2403](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2403)
 
 ***
 
@@ -66,4 +66,4 @@ Defined in: [payload-types.ts:2408](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **value**: `string` \| `null`
 
-Defined in: [payload-types.ts:2403](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2403)
+Defined in: [payload-types.ts:2398](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2398)

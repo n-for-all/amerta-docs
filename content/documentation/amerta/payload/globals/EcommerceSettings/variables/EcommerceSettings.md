@@ -13,4 +13,4 @@ layout: docs
 
 > `const` **EcommerceSettings**: `GlobalConfig`
 
-Defined in: [amerta/payload/globals/EcommerceSettings/index.ts:6](https://github.com/n-for-all/amerta/blob/main/src/amerta/payload/globals/EcommerceSettings/index.ts#L6)
+Defined in: [amerta/payload/globals/EcommerceSettings/index.ts:7](https://github.com/n-for-all/amerta/blob/main/src/amerta/payload/globals/EcommerceSettings/index.ts#L7)

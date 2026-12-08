@@ -11,7 +11,7 @@ layout: docs
 
 # Interface: PaymentMethod
 
-Defined in: [payload-types.ts:2719](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2719)
+Defined in: [payload-types.ts:2723](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2723)
 
 This interface was referenced by `Config`'s JSON-Schema
 via the `definition` "payment-method".
@@ -22,7 +22,7 @@ via the `definition` "payment-method".
 
 > `optional` **active**: `boolean` \| `null`
 
-Defined in: [payload-types.ts:2773](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2773)
+Defined in: [payload-types.ts:2777](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2777)
 
 Enable or disable this payment method
 
@@ -32,7 +32,7 @@ Enable or disable this payment method
 
 > `optional` **codSettings**: \{ `instructions?`: `string` \| `null`; \}
 
-Defined in: [payload-types.ts:2742](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2742)
+Defined in: [payload-types.ts:2746](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2746)
 
 #### instructions?
 
@@ -46,7 +46,7 @@ Instructions shown to user on the Thank You page
 
 > **createdAt**: `string`
 
-Defined in: [payload-types.ts:2788](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2788)
+Defined in: [payload-types.ts:2792](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2792)
 
 ***
 
@@ -54,7 +54,7 @@ Defined in: [payload-types.ts:2788](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **currencies**: (`string` \| [`Currency`](Currency.md))[] \| `null`
 
-Defined in: [payload-types.ts:2761](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2761)
+Defined in: [payload-types.ts:2765](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2765)
 
 If the sales channel currency is not supported by the payment method, the currency conversion will be handled at checkout using the first supported currency.
 
@@ -64,7 +64,7 @@ If the sales channel currency is not supported by the payment method, the curren
 
 > `optional` **description**: `string` \| `null`
 
-Defined in: [payload-types.ts:2765](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2765)
+Defined in: [payload-types.ts:2769](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2769)
 
 Internal description of this payment method
 
@@ -74,7 +74,7 @@ Internal description of this payment method
 
 > `optional` **icons**: \{ `id?`: `string` \| `null`; `image`: `string` \| [`Media`](Media.md); \}[] \| `null`
 
-Defined in: [payload-types.ts:2781](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2781)
+Defined in: [payload-types.ts:2785](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2785)
 
 Images/icons for this payment method
 
@@ -84,7 +84,7 @@ Images/icons for this payment method
 
 > **id**: `string`
 
-Defined in: [payload-types.ts:2720](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2720)
+Defined in: [payload-types.ts:2724](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2724)
 
 ***
 
@@ -92,7 +92,7 @@ Defined in: [payload-types.ts:2720](https://github.com/n-for-all/amerta/blob/mai
 
 > **label**: `string`
 
-Defined in: [payload-types.ts:2728](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2728)
+Defined in: [payload-types.ts:2732](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2732)
 
 Label visible to customers at checkout
 
@@ -102,7 +102,7 @@ Label visible to customers at checkout
 
 > `optional` **mamoPaySettings**: \{ `liveApiKey?`: `string` \| `null`; `testApiKey?`: `string` \| `null`; `testMode?`: `boolean` \| `null`; `webhookId?`: `string` \| `null`; \}
 
-Defined in: [payload-types.ts:2748](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2748)
+Defined in: [payload-types.ts:2752](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2752)
 
 #### liveApiKey?
 
@@ -126,7 +126,7 @@ Defined in: [payload-types.ts:2748](https://github.com/n-for-all/amerta/blob/mai
 
 > **name**: `string`
 
-Defined in: [payload-types.ts:2724](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2724)
+Defined in: [payload-types.ts:2728](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2728)
 
 Internal name for the payment method (e.g., 'Credit Card', 'PayPal')
 
@@ -136,7 +136,7 @@ Internal name for the payment method (e.g., 'Credit Card', 'PayPal')
 
 > `optional` **order**: `number` \| `null`
 
-Defined in: [payload-types.ts:2777](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2777)
+Defined in: [payload-types.ts:2781](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2781)
 
 Order of this payment method in the list
 
@@ -146,7 +146,7 @@ Order of this payment method in the list
 
 > `optional` **publicDescription**: `string` \| `null`
 
-Defined in: [payload-types.ts:2769](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2769)
+Defined in: [payload-types.ts:2773](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2773)
 
 Description visible to customers
 
@@ -156,7 +156,7 @@ Description visible to customers
 
 > **salesChannels**: (`string` \| [`SalesChannel`](SalesChannel.md))[]
 
-Defined in: [payload-types.ts:2757](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2757)
+Defined in: [payload-types.ts:2761](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2761)
 
 This payment method will only be available in the selected sales channels.
 
@@ -166,7 +166,7 @@ This payment method will only be available in the selected sales channels.
 
 > `optional` **stripeSettings**: \{ `publishableKey`: `string`; `secretKey`: `string`; `webhookId?`: `string` \| `null`; `webhookSecret?`: `string` \| `null`; \}
 
-Defined in: [payload-types.ts:2733](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2733)
+Defined in: [payload-types.ts:2737](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2737)
 
 #### publishableKey
 
@@ -192,7 +192,7 @@ Stripe Secret Key (sk_...)
 
 > **type**: `"stripe"` \| `"cod"` \| `"mamo-pay"`
 
-Defined in: [payload-types.ts:2732](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2732)
+Defined in: [payload-types.ts:2736](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2736)
 
 Type of payment method
 
@@ -202,4 +202,4 @@ Type of payment method
 
 > **updatedAt**: `string`
 
-Defined in: [payload-types.ts:2787](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2787)
+Defined in: [payload-types.ts:2791](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2791)

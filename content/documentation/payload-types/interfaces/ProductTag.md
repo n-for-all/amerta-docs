@@ -11,7 +11,7 @@ layout: docs
 
 # Interface: ProductTag
 
-Defined in: [payload-types.ts:2289](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2289)
+Defined in: [payload-types.ts:2284](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2284)
 
 This interface was referenced by `Config`'s JSON-Schema
 via the `definition` "product-tags".
@@ -22,7 +22,7 @@ via the `definition` "product-tags".
 
 > `optional` **\_status**: `"draft"` \| `"published"` \| `null`
 
-Defined in: [payload-types.ts:2299](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2299)
+Defined in: [payload-types.ts:2294](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2294)
 
 ***
 
@@ -30,7 +30,7 @@ Defined in: [payload-types.ts:2299](https://github.com/n-for-all/amerta/blob/mai
 
 > **createdAt**: `string`
 
-Defined in: [payload-types.ts:2297](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2297)
+Defined in: [payload-types.ts:2292](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2292)
 
 ***
 
@@ -38,7 +38,7 @@ Defined in: [payload-types.ts:2297](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **description**: `string` \| `null`
 
-Defined in: [payload-types.ts:2292](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2292)
+Defined in: [payload-types.ts:2287](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2287)
 
 ***
 
@@ -46,7 +46,7 @@ Defined in: [payload-types.ts:2292](https://github.com/n-for-all/amerta/blob/mai
 
 > **id**: `string`
 
-Defined in: [payload-types.ts:2290](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2290)
+Defined in: [payload-types.ts:2285](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2285)
 
 ***
 
@@ -54,7 +54,7 @@ Defined in: [payload-types.ts:2290](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **image**: `string` \| [`ProductMedia`](ProductMedia.md) \| `null`
 
-Defined in: [payload-types.ts:2293](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2293)
+Defined in: [payload-types.ts:2288](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2288)
 
 ***
 
@@ -62,7 +62,7 @@ Defined in: [payload-types.ts:2293](https://github.com/n-for-all/amerta/blob/mai
 
 > **name**: `string`
 
-Defined in: [payload-types.ts:2291](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2291)
+Defined in: [payload-types.ts:2286](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2286)
 
 ***
 
@@ -70,7 +70,7 @@ Defined in: [payload-types.ts:2291](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **salesChannels**: (`string` \| [`SalesChannel`](SalesChannel.md))[] \| `null`
 
-Defined in: [payload-types.ts:2296](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2296)
+Defined in: [payload-types.ts:2291](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2291)
 
 ***
 
@@ -78,7 +78,7 @@ Defined in: [payload-types.ts:2296](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **slug**: `string` \| `null`
 
-Defined in: [payload-types.ts:2294](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2294)
+Defined in: [payload-types.ts:2289](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2289)
 
 ***
 
@@ -86,7 +86,7 @@ Defined in: [payload-types.ts:2294](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **slugLock**: `boolean` \| `null`
 
-Defined in: [payload-types.ts:2295](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2295)
+Defined in: [payload-types.ts:2290](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2290)
 
 ***
 
@@ -94,4 +94,4 @@ Defined in: [payload-types.ts:2295](https://github.com/n-for-all/amerta/blob/mai
 
 > **updatedAt**: `string`
 
-Defined in: [payload-types.ts:2298](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2298)
+Defined in: [payload-types.ts:2293](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L2293)

@@ -11,7 +11,7 @@ layout: docs
 
 # Function: getProductsTags()
 
-> **getProductsTags**(`__namedParameters`, `salesChannel`, `enabledOnly?`): `Promise`\<`PaginatedDocs`\<`ProductTag`\>\>
+> **getProductsTags**(`__namedParameters`, `salesChannel`, `enabledOnly?`): `Promise`\<`PaginatedDocs`\<[`ProductTag`](../../../../../payload-types/interfaces/ProductTag.md)\>\>
 
 Defined in: [amerta/theme/utilities/get-products-tags.ts:6](https://github.com/n-for-all/amerta/blob/main/src/amerta/theme/utilities/get-products-tags.ts#L6)
 
@@ -28,4 +28,4 @@ Defined in: [amerta/theme/utilities/get-products-tags.ts:6](https://github.com/n
 
 ## Returns
 
-`Promise`\<`PaginatedDocs`\<`ProductTag`\>\>
+`Promise`\<`PaginatedDocs`\<[`ProductTag`](../../../../../payload-types/interfaces/ProductTag.md)\>\>

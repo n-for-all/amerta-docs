@@ -11,7 +11,7 @@ layout: docs
 
 # Interface: FormSubmissionsSelect\<T\>
 
-Defined in: [payload-types.ts:5260](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5260)
+Defined in: [payload-types.ts:5209](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5209)
 
 This interface was referenced by `Config`'s JSON-Schema
 via the `definition` "form-submissions_select".
@@ -28,7 +28,7 @@ via the `definition` "form-submissions_select".
 
 > `optional` **createdAt**: `T`
 
-Defined in: [payload-types.ts:5270](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5270)
+Defined in: [payload-types.ts:5219](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5219)
 
 ***
 
@@ -36,7 +36,7 @@ Defined in: [payload-types.ts:5270](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **form**: `T`
 
-Defined in: [payload-types.ts:5261](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5261)
+Defined in: [payload-types.ts:5210](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5210)
 
 ***
 
@@ -44,7 +44,7 @@ Defined in: [payload-types.ts:5261](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **submissionData**: `T` \| \{ `field?`: `T`; `id?`: `T`; `value?`: `T`; \}
 
-Defined in: [payload-types.ts:5262](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5262)
+Defined in: [payload-types.ts:5211](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5211)
 
 ***
 
@@ -52,4 +52,4 @@ Defined in: [payload-types.ts:5262](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **updatedAt**: `T`
 
-Defined in: [payload-types.ts:5269](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5269)
+Defined in: [payload-types.ts:5218](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5218)

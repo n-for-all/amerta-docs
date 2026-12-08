@@ -11,7 +11,7 @@ layout: docs
 
 # Interface: PayloadPreference
 
-Defined in: [payload-types.ts:3559](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3559)
+Defined in: [payload-types.ts:3523](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3523)
 
 This interface was referenced by `Config`'s JSON-Schema
 via the `definition` "payload-preferences".
@@ -22,7 +22,7 @@ via the `definition` "payload-preferences".
 
 > **createdAt**: `string`
 
-Defined in: [payload-types.ts:3581](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3581)
+Defined in: [payload-types.ts:3545](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3545)
 
 ***
 
@@ -30,7 +30,7 @@ Defined in: [payload-types.ts:3581](https://github.com/n-for-all/amerta/blob/mai
 
 > **id**: `string`
 
-Defined in: [payload-types.ts:3560](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3560)
+Defined in: [payload-types.ts:3524](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3524)
 
 ***
 
@@ -38,7 +38,7 @@ Defined in: [payload-types.ts:3560](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **key**: `string` \| `null`
 
-Defined in: [payload-types.ts:3570](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3570)
+Defined in: [payload-types.ts:3534](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3534)
 
 ***
 
@@ -46,7 +46,7 @@ Defined in: [payload-types.ts:3570](https://github.com/n-for-all/amerta/blob/mai
 
 > **updatedAt**: `string`
 
-Defined in: [payload-types.ts:3580](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3580)
+Defined in: [payload-types.ts:3544](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3544)
 
 ***
 
@@ -54,7 +54,7 @@ Defined in: [payload-types.ts:3580](https://github.com/n-for-all/amerta/blob/mai
 
 > **user**: \{ `relationTo`: `"customers"`; `value`: `string` \| [`Customer`](Customer.md); \} \| \{ `relationTo`: `"users"`; `value`: `string` \| [`User`](User.md); \}
 
-Defined in: [payload-types.ts:3561](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3561)
+Defined in: [payload-types.ts:3525](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3525)
 
 ***
 
@@ -62,4 +62,4 @@ Defined in: [payload-types.ts:3561](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **value**: `string` \| `number` \| `boolean` \| `unknown`[] \| \{\[`k`: `string`\]: `unknown`; \} \| `null`
 
-Defined in: [payload-types.ts:3571](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3571)
+Defined in: [payload-types.ts:3535](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3535)

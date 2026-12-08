@@ -11,7 +11,7 @@ layout: docs
 
 # Interface: ThemeShopBenefitsBlockSelect\<T\>
 
-Defined in: [payload-types.ts:4026](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4026)
+Defined in: [payload-types.ts:3990](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3990)
 
 This interface was referenced by `Config`'s JSON-Schema
 via the `definition` "ThemeShopBenefitsBlock_select".
@@ -28,7 +28,7 @@ via the `definition` "ThemeShopBenefitsBlock_select".
 
 > `optional` **blockName**: `T`
 
-Defined in: [payload-types.ts:4037](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4037)
+Defined in: [payload-types.ts:4001](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4001)
 
 ***
 
@@ -36,7 +36,7 @@ Defined in: [payload-types.ts:4037](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **hideOnFrontend**: `T`
 
-Defined in: [payload-types.ts:4027](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4027)
+Defined in: [payload-types.ts:3991](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3991)
 
 ***
 
@@ -44,7 +44,7 @@ Defined in: [payload-types.ts:4027](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **id**: `T`
 
-Defined in: [payload-types.ts:4036](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4036)
+Defined in: [payload-types.ts:4000](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4000)
 
 ***
 
@@ -52,4 +52,4 @@ Defined in: [payload-types.ts:4036](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **items**: `T` \| \{ `description?`: `T`; `icon?`: `T`; `id?`: `T`; `title?`: `T`; \}
 
-Defined in: [payload-types.ts:4028](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4028)
+Defined in: [payload-types.ts:3992](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3992)

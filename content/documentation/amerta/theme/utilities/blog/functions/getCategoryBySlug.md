@@ -11,9 +11,9 @@ layout: docs
 
 # Function: getCategoryBySlug()
 
-> **getCategoryBySlug**(`slug`, `locale?`): `Promise`\<`Category` \| `null`\>
+> **getCategoryBySlug**(`slug`, `locale?`): `Promise`\<[`Category`](../../../../../payload-types/interfaces/Category.md) \| `null`\>
 
-Defined in: [amerta/theme/utilities/blog.ts:83](https://github.com/n-for-all/amerta/blob/main/src/amerta/theme/utilities/blog.ts#L83)
+Defined in: [amerta/theme/utilities/blog.ts:88](https://github.com/n-for-all/amerta/blob/main/src/amerta/theme/utilities/blog.ts#L88)
 
 Retrieves a category by its slug.
 
@@ -26,7 +26,7 @@ Retrieves a category by its slug.
 
 ## Returns
 
-`Promise`\<`Category` \| `null`\>
+`Promise`\<[`Category`](../../../../../payload-types/interfaces/Category.md) \| `null`\>
 
 The category or null if not found.
 

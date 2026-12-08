@@ -11,7 +11,7 @@ layout: docs
 
 # Interface: ThemeShopCollectionShowcaseBlock
 
-Defined in: [payload-types.ts:1328](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1328)
+Defined in: [payload-types.ts:1323](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1323)
 
 This interface was referenced by `Config`'s JSON-Schema
 via the `definition` "ThemeShopCollectionShowcaseBlock".
@@ -22,7 +22,7 @@ via the `definition` "ThemeShopCollectionShowcaseBlock".
 
 > `optional` **blockName**: `string` \| `null`
 
-Defined in: [payload-types.ts:1350](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1350)
+Defined in: [payload-types.ts:1345](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1345)
 
 ***
 
@@ -30,7 +30,7 @@ Defined in: [payload-types.ts:1350](https://github.com/n-for-all/amerta/blob/mai
 
 > **blockType**: `"themeShopCollectionShowcase"`
 
-Defined in: [payload-types.ts:1351](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1351)
+Defined in: [payload-types.ts:1346](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1346)
 
 ***
 
@@ -38,7 +38,7 @@ Defined in: [payload-types.ts:1351](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **className**: `string` \| `null`
 
-Defined in: [payload-types.ts:1348](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1348)
+Defined in: [payload-types.ts:1343](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1343)
 
 Additional CSS classes for custom styling
 
@@ -48,7 +48,7 @@ Additional CSS classes for custom styling
 
 > `optional` **collections**: (`string` \| [`Collection`](Collection.md))[] \| `null`
 
-Defined in: [payload-types.ts:1344](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1344)
+Defined in: [payload-types.ts:1339](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1339)
 
 Select product collections to display in the carousel
 
@@ -58,7 +58,7 @@ Select product collections to display in the carousel
 
 > `optional` **hideOnFrontend**: `boolean` \| `null`
 
-Defined in: [payload-types.ts:1332](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1332)
+Defined in: [payload-types.ts:1327](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1327)
 
 Toggle to hide this section from the live website.
 
@@ -68,7 +68,7 @@ Toggle to hide this section from the live website.
 
 > `optional` **id**: `string` \| `null`
 
-Defined in: [payload-types.ts:1349](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1349)
+Defined in: [payload-types.ts:1344](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1344)
 
 ***
 
@@ -76,7 +76,7 @@ Defined in: [payload-types.ts:1349](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **subtitle**: `string` \| `null`
 
-Defined in: [payload-types.ts:1340](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1340)
+Defined in: [payload-types.ts:1335](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1335)
 
 Subtitle/description text displayed below title
 
@@ -86,6 +86,6 @@ Subtitle/description text displayed below title
 
 > `optional` **title**: `string` \| `null`
 
-Defined in: [payload-types.ts:1336](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1336)
+Defined in: [payload-types.ts:1331](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1331)
 
 Main heading for the collections showcase section

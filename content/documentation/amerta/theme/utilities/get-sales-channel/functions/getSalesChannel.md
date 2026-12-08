@@ -11,7 +11,7 @@ layout: docs
 
 # Function: getSalesChannel()
 
-> **getSalesChannel**(`isDefault?`, `enabledOnly?`): `Promise`\<`SalesChannel`\>
+> **getSalesChannel**(`isDefault?`, `enabledOnly?`): `Promise`\<[`SalesChannel`](../../../../../payload-types/interfaces/SalesChannel.md)\>
 
 Defined in: [amerta/theme/utilities/get-sales-channel.ts:4](https://github.com/n-for-all/amerta/blob/main/src/amerta/theme/utilities/get-sales-channel.ts#L4)
 
@@ -24,4 +24,4 @@ Defined in: [amerta/theme/utilities/get-sales-channel.ts:4](https://github.com/n
 
 ## Returns
 
-`Promise`\<`SalesChannel`\>
+`Promise`\<[`SalesChannel`](../../../../../payload-types/interfaces/SalesChannel.md)\>

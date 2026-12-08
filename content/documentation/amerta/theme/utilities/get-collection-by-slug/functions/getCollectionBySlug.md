@@ -11,7 +11,7 @@ layout: docs
 
 # Function: getCollectionBySlug()
 
-> **getCollectionBySlug**(`slug`, `locale`, `enabled?`): `Promise`\<`Collection` \| `null`\>
+> **getCollectionBySlug**(`slug`, `locale`, `enabled?`): `Promise`\<[`Collection`](../../../../../payload-types/interfaces/Collection.md) \| `null`\>
 
 Defined in: [amerta/theme/utilities/get-collection-by-slug.ts:5](https://github.com/n-for-all/amerta/blob/main/src/amerta/theme/utilities/get-collection-by-slug.ts#L5)
 
@@ -25,4 +25,4 @@ Defined in: [amerta/theme/utilities/get-collection-by-slug.ts:5](https://github.
 
 ## Returns
 
-`Promise`\<`Collection` \| `null`\>
+`Promise`\<[`Collection`](../../../../../payload-types/interfaces/Collection.md) \| `null`\>

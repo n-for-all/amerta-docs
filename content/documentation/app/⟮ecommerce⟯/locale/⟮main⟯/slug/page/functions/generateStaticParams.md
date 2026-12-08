@@ -13,7 +13,7 @@ layout: docs
 
 > **generateStaticParams**(): `Promise`\<\{ `locale`: `string`; `slug`: `string`; \}[]\>
 
-Defined in: [app/(ecommerce)/\[locale\]/(main)/\[slug\]/page.tsx:57](https://github.com/n-for-all/amerta/blob/main/src/app/(ecommerce)/[locale]/(main)/[slug]/page.tsx#L57)
+Defined in: [app/(ecommerce)/\[locale\]/(main)/\[slug\]/page.tsx:53](https://github.com/n-for-all/amerta/blob/main/src/app/(ecommerce)/[locale]/(main)/[slug]/page.tsx#L53)
 
 ## Returns
 

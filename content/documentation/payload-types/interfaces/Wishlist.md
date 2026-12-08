@@ -11,7 +11,7 @@ layout: docs
 
 # Interface: Wishlist
 
-Defined in: [payload-types.ts:3167](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3167)
+Defined in: [payload-types.ts:3171](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3171)
 
 This interface was referenced by `Config`'s JSON-Schema
 via the `definition` "wishlist".
@@ -22,7 +22,7 @@ via the `definition` "wishlist".
 
 > **createdAt**: `string`
 
-Defined in: [payload-types.ts:3189](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3189)
+Defined in: [payload-types.ts:3193](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3193)
 
 ***
 
@@ -30,7 +30,7 @@ Defined in: [payload-types.ts:3189](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **customer**: `string` \| [`Customer`](Customer.md) \| `null`
 
-Defined in: [payload-types.ts:3176](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3176)
+Defined in: [payload-types.ts:3180](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3180)
 
 Customer linked when logged in
 
@@ -40,7 +40,7 @@ Customer linked when logged in
 
 > **id**: `string`
 
-Defined in: [payload-types.ts:3168](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3168)
+Defined in: [payload-types.ts:3172](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3172)
 
 ***
 
@@ -48,7 +48,7 @@ Defined in: [payload-types.ts:3168](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **items**: \{ `addedAt?`: `string` \| `null`; `id?`: `string` \| `null`; `product`: `string` \| [`Product`](Product.md); \}[] \| `null`
 
-Defined in: [payload-types.ts:3181](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3181)
+Defined in: [payload-types.ts:3185](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3185)
 
 ***
 
@@ -56,7 +56,7 @@ Defined in: [payload-types.ts:3181](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **sessionId**: `string` \| `null`
 
-Defined in: [payload-types.ts:3180](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3180)
+Defined in: [payload-types.ts:3184](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3184)
 
 Session identifier for anonymous wishlists
 
@@ -66,7 +66,7 @@ Session identifier for anonymous wishlists
 
 > **updatedAt**: `string`
 
-Defined in: [payload-types.ts:3188](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3188)
+Defined in: [payload-types.ts:3192](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3192)
 
 ***
 
@@ -74,6 +74,6 @@ Defined in: [payload-types.ts:3188](https://github.com/n-for-all/amerta/blob/mai
 
 > **wishlistId**: `string`
 
-Defined in: [payload-types.ts:3172](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3172)
+Defined in: [payload-types.ts:3176](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L3176)
 
 Unique wishlist identifier for anonymous users

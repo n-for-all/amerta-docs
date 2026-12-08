@@ -11,7 +11,7 @@ layout: docs
 
 # Function: getOrderById()
 
-> **getOrderById**(`__namedParameters`): `Promise`\<`Order` \| `null`\>
+> **getOrderById**(`__namedParameters`): `Promise`\<[`Order`](../../../../../payload-types/interfaces/Order.md) \| `null`\>
 
 Defined in: [amerta/theme/utilities/get-order-by-id.ts:5](https://github.com/n-for-all/amerta/blob/main/src/amerta/theme/utilities/get-order-by-id.ts#L5)
 
@@ -25,4 +25,4 @@ Defined in: [amerta/theme/utilities/get-order-by-id.ts:5](https://github.com/n-f
 
 ## Returns
 
-`Promise`\<`Order` \| `null`\>
+`Promise`\<[`Order`](../../../../../payload-types/interfaces/Order.md) \| `null`\>

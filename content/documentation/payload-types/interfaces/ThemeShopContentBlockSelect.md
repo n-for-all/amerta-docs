@@ -11,7 +11,7 @@ layout: docs
 
 # Interface: ThemeShopContentBlockSelect\<T\>
 
-Defined in: [payload-types.ts:4095](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4095)
+Defined in: [payload-types.ts:4059](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4059)
 
 This interface was referenced by `Config`'s JSON-Schema
 via the `definition` "ThemeShopContentBlock_select".
@@ -28,7 +28,7 @@ via the `definition` "ThemeShopContentBlock_select".
 
 > `optional` **blockName**: `T`
 
-Defined in: [payload-types.ts:4119](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4119)
+Defined in: [payload-types.ts:4083](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4083)
 
 ***
 
@@ -36,7 +36,7 @@ Defined in: [payload-types.ts:4119](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **columns**: `T` \| \{ `className?`: `T`; `enableLink?`: `T`; `id?`: `T`; `link?`: `T` \| \{ `appearance?`: `T`; `label?`: `T`; `newTab?`: `T`; `reference?`: `T`; `size?`: `T`; `type?`: `T`; `url?`: `T`; \}; `richText?`: `T`; `size?`: `T`; \}
 
-Defined in: [payload-types.ts:4097](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4097)
+Defined in: [payload-types.ts:4061](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4061)
 
 ***
 
@@ -44,7 +44,7 @@ Defined in: [payload-types.ts:4097](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **hideOnFrontend**: `T`
 
-Defined in: [payload-types.ts:4096](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4096)
+Defined in: [payload-types.ts:4060](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4060)
 
 ***
 
@@ -52,7 +52,7 @@ Defined in: [payload-types.ts:4096](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **id**: `T`
 
-Defined in: [payload-types.ts:4118](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4118)
+Defined in: [payload-types.ts:4082](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4082)
 
 ***
 
@@ -60,4 +60,4 @@ Defined in: [payload-types.ts:4118](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **removeContainer**: `T`
 
-Defined in: [payload-types.ts:4117](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4117)
+Defined in: [payload-types.ts:4081](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L4081)

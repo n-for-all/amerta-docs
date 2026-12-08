@@ -13,4 +13,4 @@ layout: docs
 
 > `const` **adminsAndUser**: `Access`
 
-Defined in: [amerta/payload/collections/Users/access/adminsAndUser.ts:10](https://github.com/n-for-all/amerta/blob/main/src/amerta/payload/collections/Users/access/adminsAndUser.ts#L10)
+Defined in: [amerta/payload/collections/Users/access/adminsAndUser.ts:11](https://github.com/n-for-all/amerta/blob/main/src/amerta/payload/collections/Users/access/adminsAndUser.ts#L11)

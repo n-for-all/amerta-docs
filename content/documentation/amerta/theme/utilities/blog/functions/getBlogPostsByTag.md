@@ -11,9 +11,9 @@ layout: docs
 
 # Function: getBlogPostsByTag()
 
-> **getBlogPostsByTag**(`limit`): `Promise`\<`PaginatedDocs`\<`Post`\>\>
+> **getBlogPostsByTag**(`limit`): `Promise`\<`PaginatedDocs`\<[`Post`](../../../../../payload-types/interfaces/Post.md)\>\>
 
-Defined in: [amerta/theme/utilities/blog.ts:230](https://github.com/n-for-all/amerta/blob/main/src/amerta/theme/utilities/blog.ts#L230)
+Defined in: [amerta/theme/utilities/blog.ts:235](https://github.com/n-for-all/amerta/blob/main/src/amerta/theme/utilities/blog.ts#L235)
 
 Retrieves blog posts filtered by a specific tag.
 
@@ -29,7 +29,7 @@ Retrieves blog posts filtered by a specific tag.
 
 ## Returns
 
-`Promise`\<`PaginatedDocs`\<`Post`\>\>
+`Promise`\<`PaginatedDocs`\<[`Post`](../../../../../payload-types/interfaces/Post.md)\>\>
 
 Paginated posts result filtered by tag.
 

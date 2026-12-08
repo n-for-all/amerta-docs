@@ -11,7 +11,7 @@ layout: docs
 
 # Interface: CustomerAuthOperations
 
-Defined in: [payload-types.ts:303](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L303)
+Defined in: [payload-types.ts:297](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L297)
 
 ## Properties
 
@@ -19,7 +19,7 @@ Defined in: [payload-types.ts:303](https://github.com/n-for-all/amerta/blob/main
 
 > **forgotPassword**: \{ `email`: `string`; `password`: `string`; \}
 
-Defined in: [payload-types.ts:304](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L304)
+Defined in: [payload-types.ts:298](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L298)
 
 #### email
 
@@ -35,7 +35,7 @@ Defined in: [payload-types.ts:304](https://github.com/n-for-all/amerta/blob/main
 
 > **login**: \{ `email`: `string`; `password`: `string`; \}
 
-Defined in: [payload-types.ts:308](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L308)
+Defined in: [payload-types.ts:302](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L302)
 
 #### email
 
@@ -51,7 +51,7 @@ Defined in: [payload-types.ts:308](https://github.com/n-for-all/amerta/blob/main
 
 > **registerFirstUser**: \{ `email`: `string`; `password`: `string`; \}
 
-Defined in: [payload-types.ts:312](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L312)
+Defined in: [payload-types.ts:306](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L306)
 
 #### email
 
@@ -67,7 +67,7 @@ Defined in: [payload-types.ts:312](https://github.com/n-for-all/amerta/blob/main
 
 > **unlock**: \{ `email`: `string`; `password`: `string`; \}
 
-Defined in: [payload-types.ts:316](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L316)
+Defined in: [payload-types.ts:310](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L310)
 
 #### email
 

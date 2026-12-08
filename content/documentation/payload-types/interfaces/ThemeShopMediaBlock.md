@@ -11,7 +11,7 @@ layout: docs
 
 # Interface: ThemeShopMediaBlock
 
-Defined in: [payload-types.ts:1527](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1527)
+Defined in: [payload-types.ts:1522](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1522)
 
 This interface was referenced by `Config`'s JSON-Schema
 via the `definition` "ThemeShopMediaBlock".
@@ -22,7 +22,7 @@ via the `definition` "ThemeShopMediaBlock".
 
 > `optional` **blockName**: `string` \| `null`
 
-Defined in: [payload-types.ts:1531](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1531)
+Defined in: [payload-types.ts:1526](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1526)
 
 ***
 
@@ -30,7 +30,7 @@ Defined in: [payload-types.ts:1531](https://github.com/n-for-all/amerta/blob/mai
 
 > **blockType**: `"themeShopMediaBlock"`
 
-Defined in: [payload-types.ts:1532](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1532)
+Defined in: [payload-types.ts:1527](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1527)
 
 ***
 
@@ -38,7 +38,7 @@ Defined in: [payload-types.ts:1532](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **id**: `string` \| `null`
 
-Defined in: [payload-types.ts:1530](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1530)
+Defined in: [payload-types.ts:1525](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1525)
 
 ***
 
@@ -46,7 +46,7 @@ Defined in: [payload-types.ts:1530](https://github.com/n-for-all/amerta/blob/mai
 
 > **media**: `string` \| [`Media`](Media.md)
 
-Defined in: [payload-types.ts:1528](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1528)
+Defined in: [payload-types.ts:1523](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1523)
 
 ***
 
@@ -54,4 +54,4 @@ Defined in: [payload-types.ts:1528](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **position**: `number` \| `null`
 
-Defined in: [payload-types.ts:1529](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1529)
+Defined in: [payload-types.ts:1524](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L1524)

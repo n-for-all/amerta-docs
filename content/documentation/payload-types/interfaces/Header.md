@@ -11,7 +11,7 @@ layout: docs
 
 # Interface: Header
 
-Defined in: [payload-types.ts:5435](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5435)
+Defined in: [payload-types.ts:5865](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5865)
 
 This interface was referenced by `Config`'s JSON-Schema
 via the `definition` "header".
@@ -22,7 +22,7 @@ via the `definition` "header".
 
 > `optional` **buttonLink**: \{ `appearance?`: `"default"` \| `"link"` \| `"outline"` \| `"destructive"` \| `"ghost"` \| `"secondary"` \| `null`; `label?`: `string` \| `null`; `newTab?`: `boolean` \| `null`; `reference?`: \{ `relationTo`: `"pages"`; `value`: `string` \| [`Page`](Page.md); \} \| \{ `relationTo`: `"posts"`; `value`: `string` \| [`Post`](Post.md); \} \| \{ `relationTo`: `"categories"`; `value`: `string` \| [`Category`](Category.md); \} \| \{ `relationTo`: `"products"`; `value`: `string` \| [`Product`](Product.md); \} \| \{ `relationTo`: `"collections"`; `value`: `string` \| [`Collection`](Collection.md); \} \| \{ `relationTo`: `"product-brands"`; `value`: `string` \| [`ProductBrand`](ProductBrand.md); \} \| `null`; `size?`: `"default"` \| `"sm"` \| `"lg"` \| `"xs"` \| `null`; `type?`: `"custom"` \| `"reference"` \| `null`; `url?`: `string` \| `null`; \}
 
-Defined in: [payload-types.ts:5465](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5465)
+Defined in: [payload-types.ts:5895](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5895)
 
 #### appearance?
 
@@ -64,7 +64,7 @@ use {locale} to insert the current locale code into the URL
 
 > `optional` **className**: `string` \| `null`
 
-Defined in: [payload-types.ts:5507](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5507)
+Defined in: [payload-types.ts:5937](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5937)
 
 ***
 
@@ -72,7 +72,7 @@ Defined in: [payload-types.ts:5507](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **createdAt**: `string` \| `null`
 
-Defined in: [payload-types.ts:5509](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5509)
+Defined in: [payload-types.ts:5939](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5939)
 
 ***
 
@@ -80,7 +80,7 @@ Defined in: [payload-types.ts:5509](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **defaultTheme**: `"dark"` \| `"light"` \| `"system"` \| `null`
 
-Defined in: [payload-types.ts:5464](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5464)
+Defined in: [payload-types.ts:5894](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5894)
 
 Default theme when users first visit the site
 
@@ -90,7 +90,7 @@ Default theme when users first visit the site
 
 > `optional` **enableThemeSwitch**: `boolean` \| `null`
 
-Defined in: [payload-types.ts:5460](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5460)
+Defined in: [payload-types.ts:5890](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5890)
 
 Allow users to toggle between light and dark mode
 
@@ -100,7 +100,7 @@ Allow users to toggle between light and dark mode
 
 > **id**: `string`
 
-Defined in: [payload-types.ts:5436](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5436)
+Defined in: [payload-types.ts:5866](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5866)
 
 ***
 
@@ -108,7 +108,7 @@ Defined in: [payload-types.ts:5436](https://github.com/n-for-all/amerta/blob/mai
 
 > `optional` **logoClassName**: `string` \| `null`
 
-Defined in: [payload-types.ts:5456](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5456)
+Defined in: [payload-types.ts:5886](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5886)
 
 Custom CSS classes to apply to the logo element
 
@@ -118,7 +118,7 @@ Custom CSS classes to apply to the logo element
 
 > `optional` **logoDark**: `string` \| [`Media`](Media.md) \| `null`
 
-Defined in: [payload-types.ts:5452](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5452)
+Defined in: [payload-types.ts:5882](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5882)
 
 Logo to display in dark mode. SVG recommended for best quality.
 
@@ -128,7 +128,7 @@ Logo to display in dark mode. SVG recommended for best quality.
 
 > `optional` **logoLight**: `string` \| [`Media`](Media.md) \| `null`
 
-Defined in: [payload-types.ts:5448](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5448)
+Defined in: [payload-types.ts:5878](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5878)
 
 Logo to display in light mode. SVG recommended for best quality.
 
@@ -138,7 +138,7 @@ Logo to display in light mode. SVG recommended for best quality.
 
 > `optional` **menu**: `string` \| [`Menu`](Menu.md) \| `null`
 
-Defined in: [payload-types.ts:5440](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5440)
+Defined in: [payload-types.ts:5870](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5870)
 
 Select a menu to display in the header navigation
 
@@ -148,7 +148,7 @@ Select a menu to display in the header navigation
 
 > `optional` **secondary-menu**: `string` \| [`Menu`](Menu.md) \| `null`
 
-Defined in: [payload-types.ts:5444](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5444)
+Defined in: [payload-types.ts:5874](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5874)
 
 Select a menu to display in the header navigation
 
@@ -158,4 +158,4 @@ Select a menu to display in the header navigation
 
 > `optional` **updatedAt**: `string` \| `null`
 
-Defined in: [payload-types.ts:5508](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5508)
+Defined in: [payload-types.ts:5938](https://github.com/n-for-all/amerta/blob/main/src/payload-types.ts#L5938)
