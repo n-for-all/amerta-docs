@@ -4,18 +4,23 @@ description: How a theme in src/theme overrides Amerta's pages, components, bloc
 layout: docs
 ---
 
-Amerta is a **skeleton**. You don't change Amerta to build a shop. Each client site is its own project, created from Amerta and linked back to it, with everything site-specific in a **theme**. Amerta's own files stay untouched, so every site can keep pulling in Amerta updates.
+Amerta is a **skeleton**. You don't change Amerta to build a shop: everything a shop changes lives in its **theme**, the folder `src/theme`. Amerta's own files stay untouched, so every shop keeps receiving Amerta's updates.
 
+This works the same way on the Amerta platform and on a self-hosted site. Only getting the project and getting updates differ.
+
+## 1. Get the project
+
+### On the Amerta platform
+
+```bash
+npm install -g @amerta-dev/cli
+mkdir my-store && cd my-store
+amerta dev
 ```
-Amerta (skeleton)              ← shared code, never edited per client
- ├── client-a (git project)    ← its own src/theme/
- ├── client-b (git project)    ← its own src/theme/
- └── client-c (git project)    ← its own src/theme/
-```
 
-> **On the Amerta platform?** Sections 2 and 3 apply to you as they are. Skip section 1 (`amerta dev` creates the folder) and section 4 (Amerta updates are chosen on the store's page in your account). See [Themes on the Amerta platform](/guides/amerta-platform.md).
+That is all. `amerta dev` signs you in, puts Amerta (at your store's version) and your store's theme in the folder, and runs the shop at `http://localhost:3000`. `src/theme` is already there: edit it, and publish with `amerta publish`. No git, `.env` or database to set up. See [Themes on the Amerta platform](/guides/amerta-platform.md).
 
-## 1. Create a site (self-hosting)
+### Self-hosted
 
 ```bash
 npx create-amerta-app my-shop
@@ -24,11 +29,11 @@ git remote add origin <your-repo-url>
 git push -u origin main
 ```
 
-`create-amerta-app` sets the new project up with Amerta's git history and an `upstream` remote that points at Amerta. That link is what lets updates merge later. It also writes a `.env` with new secrets and a database named after the project.
+`create-amerta-app` sets the new project up with Amerta's git history and an `upstream` remote that points at Amerta. That link is what lets updates merge later. It also writes a `.env` with new secrets and a database named after the project. See [Installation](/guides/installation.md).
 
-## 2. Create the theme
+## 2. The theme folder
 
-Every site keeps its theme in one folder with a fixed name:
+Every shop keeps its theme in one folder with a fixed name:
 
 ```
 src/theme/
@@ -45,7 +50,7 @@ There is nothing to configure: no `tsconfig.json` or other Amerta file to edit. 
 
 so every theme file is looked up in `src/theme/` first, falling back to Amerta's own `src/amerta/theme/` when the site doesn't have its own version. A site with no `src/theme/` folder (or an empty one) is an unchanged Amerta site. You add only the files you want to change.
 
-Restart the dev server after creating `src/theme/` for the first time, so Next.js picks the folder up.
+On a self-hosted site, restart the dev server after creating `src/theme/` for the first time, so Next.js picks the folder up. With `amerta dev` the folder is there from the start.
 
 ### Using the original from inside your override
 
@@ -143,7 +148,13 @@ const extension: ThemeExtension = {
 
 Choose the main language when the site starts: changing it later moves every address (`/` becomes the other language).
 
-## 4. Getting Amerta updates (self-hosting)
+## 4. Getting Amerta updates
+
+### On the Amerta platform
+
+Choose the Amerta version on your store's page in your Amerta account. The store is rebuilt with it, and the next `amerta dev` fetches the same version to your computer. Nothing to merge.
+
+### Self-hosted
 
 ```bash
 git add -A && git commit -m "Site changes"   # commit first
@@ -154,7 +165,7 @@ npm run system:upgrade
 
 - **Files in `src/theme/`** never conflict: Amerta doesn't have them.
 - **Amerta files you didn't override** update normally.
-- **Files you overrode** keep your version. Amerta's improvements to that file **won't reach your copy** automatically. To see what changed in Amerta's original since the last upgrade:
+- **Files you overrode** keep your version (on the platform too). Amerta's improvements to that file **won't reach your copy** automatically. To see what changed in Amerta's original since the last upgrade:
 
   ```bash
   git diff ORIG_HEAD HEAD -- "src/amerta/theme/routes/(ecommerce)/[locale]/(main)/products/page.tsx"
@@ -167,6 +178,6 @@ npm run system:upgrade
 
 1. **Don't edit `src/amerta/`, `src/app/` or `tsconfig.json` in a site.** Override in `src/theme/` instead. If something can't be overridden, add the hook to Amerta itself, so every site gets it.
 2. **Override the smallest thing you can.** Prefer one component over a whole page. You keep receiving Amerta's updates for everything you didn't copy.
-3. **Commit before upgrading.** Git won't merge over uncommitted changes to files Amerta also changed.
-4. **Deploy the theme with the code.** The server runs a production build, so after uploading or pulling `src/theme/` run `npm run build` and restart the site.
-5. **Uploaded files are per project.** Media and product images live in each site's `public/` folders, not in git. Copy them when moving a site to a new server.
+3. **Self-hosted: commit before upgrading.** Git won't merge over uncommitted changes to files Amerta also changed.
+4. **Self-hosted: deploy the theme with the code.** The server runs a production build, so after uploading or pulling `src/theme/` run `npm run build` and restart the site. On the platform, `amerta publish` does this.
+5. **Self-hosted: uploaded files are per project.** Media and product images live in each site's `public/` folders, not in git. Copy them when moving a site to a new server. On the platform they are in the store's own storage.

@@ -87,7 +87,7 @@ If your server runs the site under a process manager, run steps 1 to 4 by hand a
 
 - **Files in `src/theme/`** never conflict, because Amerta has no such folder.
 - **Amerta files you didn't change** take Amerta's new version.
-- **Amerta files you overrode in your theme** keep your copy. Amerta's changes to the original don't reach it. [Theme files](/guides/building-sites.md#4-getting-amerta-updates-self-hosting) shows how to see what changed in the original.
+- **Amerta files you overrode in your theme** keep your copy. Amerta's changes to the original don't reach it. [Theme files](/guides/building-sites.md#4-getting-amerta-updates) shows how to see what changed in the original.
 - **Amerta files you edited directly** are merged by git. If Amerta changed the same lines, the merge stops with a conflict.
 
 This is why site changes belong in `src/theme/`. A site that never edits `src/amerta/`, `src/app/` or `tsconfig.json` gets clean merges. See [Project structure](/guides/project-structure.md#what-a-site-should-never-edit).
