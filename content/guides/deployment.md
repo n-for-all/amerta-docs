@@ -50,7 +50,7 @@ The first start against an empty database creates the default store, sales chann
 
 ### Uploaded files
 
-Uploads are stored on disk, not in the database: site media in `public/media` and product images in `public/products`, in the project folder (also when the server runs from `.next/standalone`). They are not in git. Back them up, and copy them when you move a site to another server.
+Uploads are stored on disk, not in the database: site media in `public/media` and product images in `public/products`, in the project folder (also when the server runs from `.next/standalone`). They are not in git. Back them up, and copy them when you move a site to another server. [`amerta export`](/guides/export.md) puts them and the database in one file.
 
 ## Updating to a newer Amerta
 
