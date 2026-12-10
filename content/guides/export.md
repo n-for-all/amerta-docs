@@ -47,6 +47,29 @@ Two things are **not** in the file:
 
 The file holds customers, orders and password hashes. It is written readable by you only. Keep it private, and out of `public/` and out of git.
 
+## Move it to the Amerta platform
+
+The same file moves the store to a store on the Amerta platform (amerta.io). On any computer that has the file:
+
+```bash
+npx @amerta-dev/cli import amerta-export-shop-2026-12-11.tgz
+```
+
+1. The first time, your browser opens to connect the computer to your Amerta account.
+2. Pick the store to import into. Create one in your account first if you have none.
+3. Type the store's address to confirm. The file is sent, checked and put in place, and the command tells you when the store is ready.
+
+What to expect:
+
+- **It replaces the store's content.** Products, orders, customers, pages and settings become those of the export. What the store held is copied first and kept for 14 days; message us from your account to have it put back.
+- **Sign-ins keep working.** The people in the export sign in to the admin with the passwords they had. The platform store's own admin keeps their sign-in too.
+- **Uploaded files** go into the store's storage. An export made from a store that keeps its files in a bucket has none in it, so its pictures are missing until you add them.
+- **Limits apply.** The export has to fit the store's plan (storage, database size, number of products), and the file can be up to 4 GB. For a larger store, message us and we bring it in for you.
+- **Only the store's owner** can import into it.
+- **Your theme is not part of the file.** It lives in `src/theme`; publish it to the store with `amerta dev` and `amerta publish`, see [Themes on the Amerta platform](/guides/amerta-platform.md).
+
+Keys saved in the old store's admin that were stored encrypted, such as the Google key, have to be entered again.
+
 ## Bring it back on another server
 
 On a server with Amerta installed at the same version or a newer one (see [Deployment and updates](/guides/deployment.md)):
